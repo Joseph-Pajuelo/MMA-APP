@@ -1,0 +1,308 @@
+import 'dart:convert';
+import 'dart:io';
+import 'dart:math';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:octaplay/engine/betting_engine.dart';
+import 'package:octaplay/engine/blitz_engine.dart';
+import 'package:octaplay/engine/daily_seed.dart';
+import 'package:octaplay/engine/higher_lower_engine.dart';
+import 'package:octaplay/models/fight_card.dart';
+import 'package:octaplay/models/fighter.dart';
+import 'package:octaplay/models/news_article.dart';
+import 'package:octaplay/services/news_service.dart';
+import 'package:octaplay/utils/text_utils.dart';
+
+void main() {
+  late List<Fighter> fighters;
+  late List<FightEventCard> upcomingEvents;
+
+  setUpAll(() {
+    final jsonStr = File('assets/data/fighters.json').readAsStringSync();
+    final raw = jsonDecode(jsonStr) as List<dynamic>;
+    fighters = raw.map((e) => Fighter.fromJson(e as Map<String, dynamic>)).toList();
+
+    final cardsStr = File('assets/data/upcoming_cards.json').readAsStringSync();
+    final rawCards = jsonDecode(cardsStr) as List<dynamic>;
+    upcomingEvents = rawCards
+        .map((e) => FightEventCard.fromJson(e as Map<String, dynamic>))
+        .toList();
+  });
+
+  group('datasets integrity', () {
+    test('contains >= 180 fighters with full Top 15 + Champion across all 11 divisions', () {
+      expect(fighters.length, greaterThanOrEqualTo(180));
+      final ids = <String>{};
+      final champsByDiv = <String, int>{};
+      final rankedByDiv = <String, int>{};
+
+      for (final f in fighters) {
+        expect(ids.add(f.id), isTrue, reason: 'Duplicate fighter id ${f.id}');
+        expect(f.name, isNotEmpty);
+        expect(f.countryCode.length, 2);
+        expect(f.divisionWeightLb, isNotEmpty);
+        expect(f.reachCm, greaterThanOrEqualTo(150));
+        expect(f.heightCm, greaterThanOrEqualTo(150));
+        expect(
+          f.koWins + f.subWins + f.decWins,
+          equals(f.wins),
+          reason: 'Win breakdown mismatch for ${f.id}',
+        );
+        expect(f.totalFights, equals(f.wins + f.losses + f.draws));
+        expect(f.signatureMoveEs, isNotEmpty);
+        expect(f.signatureMoveEn, isNotEmpty);
+        if (f.image.hasAsset) {
+          expect(File(f.assetPath).existsSync(), isTrue, reason: 'Missing image asset for ${f.id}');
+        }
+        expect(f.image.type, isNot(equals('ufc_stance')),
+            reason: 'Play Store copyright check failed for ${f.id}');
+        expect((f.image.sourceUrl ?? '').toLowerCase(), isNot(contains('ufc.com')),
+            reason: 'Play Store sourceUrl check failed for ${f.id}');
+        if (f.isCurrentChampion) {
+          champsByDiv[f.division] = (champsByDiv[f.division] ?? 0) + 1;
+        } else if (f.rankNumber != null && f.rankNumber! >= 1 && f.rankNumber! <= 15) {
+          rankedByDiv[f.division] = (rankedByDiv[f.division] ?? 0) + 1;
+        }
+      }
+
+      const expectedDivisions = [
+        'Flyweight',
+        'Bantamweight',
+        'Featherweight',
+        'Lightweight',
+        'Welterweight',
+        'Middleweight',
+        'Light Heavyweight',
+        'Heavyweight',
+        "Women's Strawweight",
+        "Women's Flyweight",
+        "Women's Bantamweight",
+      ];
+      for (final div in expectedDivisions) {
+        expect(champsByDiv[div], equals(1), reason: 'Missing current champion for $div');
+        expect(rankedByDiv[div], equals(15), reason: 'Expected 15 Top-15 contenders for $div');
+      }
+
+      expect(normalizeSearchText('Rodríguez'), equals('rodriguez'));
+    });
+
+    test('all 5 upcoming fight cards include live odds, scouting prep, and valid fighters', () {
+      expect(upcomingEvents.length, 5);
+      final fighterIds = fighters.map((f) => f.id).toSet();
+      for (final ev in upcomingEvents) {
+        expect(ev.bouts, isNotEmpty);
+        for (final bout in ev.bouts) {
+          expect(fighterIds.contains(bout.fighterA.fighterId), isTrue,
+              reason: 'Missing fighterA ${bout.fighterA.fighterId}');
+          expect(fighterIds.contains(bout.fighterB.fighterId), isTrue,
+              reason: 'Missing fighterB ${bout.fighterB.fighterId}');
+          expect(fighterIds.contains(bout.styleAdvantageFighterId), isTrue);
+          expect(bout.fighterA.lastFive.length, 5);
+          expect(bout.fighterB.lastFive.length, 5);
+          expect(bout.fighterA.campPrepEs, isNotEmpty);
+          expect(bout.fighterB.campPrepEn, isNotEmpty);
+          expect(bout.fighterA.layoffEs, isNotEmpty);
+          expect(bout.fighterB.lastFightEs, isNotEmpty);
+          expect(bout.keyFactorsEs.length, 3);
+          expect(bout.keyFactorsEn.length, 3);
+        }
+      }
+      // Verify live Nov 2026 corrections on Vegas 335 main event (Oliveira favorite -165)
+      final vegasMain = upcomingEvents[1].bouts.first;
+      expect(vegasMain.fighterA.fighterId, 'charles-oliveira');
+      expect(vegasMain.fighterA.americanOdds, lessThan(0));
+    });
+  });
+
+  group('dailySeed', () {
+    test('returns deterministic seed utility', () {
+      final a = getDailyFighter(fighters, 'daily-featured', dateKey: '2026-11-24');
+      final b = getDailyFighter(fighters, 'daily-featured', dateKey: '2026-11-24');
+      expect(a.id, equals(b.id));
+      expect(getTodayKey(DateTime(2026, 11, 24)), equals('2026-11-24'));
+    });
+  });
+
+  group('closeDuelEngine (19 Metrics, Lower-Wins & Anti-Repeat)', () {
+    test('supports 19 distinct metrics, lowerWins evaluation, and rotates away from recent metrics', () {
+      expect(higherLowerMetrics.length, 19);
+      expect(difficultyForStreak(0), DuelDifficulty.prelims);
+      expect(difficultyForStreak(3), DuelDifficulty.mainCard);
+      expect(difficultyForStreak(6), DuelDifficulty.titleFight);
+      expect(difficultyForStreak(10), DuelDifficulty.undisputed);
+
+      final recentPairs = <String>{};
+      final recentFighters = <String>[];
+      final recentMetrics = <StatMetricKey>[];
+      final seenKeys = <String>{};
+      final seenMetrics = <StatMetricKey>{};
+
+      for (int i = 0; i < 8; i++) {
+        final duel = pickCloseDuelMatchup(
+          fighters,
+          streak: i * 2,
+          recentPairKeys: recentPairs,
+          recentFighterIds: recentFighters,
+          recentMetrics: recentMetrics,
+          rng: Random(200 + i),
+        );
+        expect(duel.fighterA.id, isNot(equals(duel.fighterB.id)));
+        final pk = pairKeyFor(duel.fighterA.id, duel.fighterB.id, duel.metric.key);
+        expect(seenKeys.add(pk), isTrue, reason: 'Repeated duel pair $pk');
+        seenMetrics.add(duel.metric.key);
+        recentPairs.add(pk);
+        recentFighters.addAll([duel.fighterA.id, duel.fighterB.id]);
+        recentMetrics.add(duel.metric.key);
+        if (recentMetrics.length > 6) recentMetrics.removeAt(0);
+      }
+      expect(seenMetrics.length, greaterThanOrEqualTo(6));
+
+      // Verify lowerWins evaluation (e.g. ageYounger: younger fighter wins)
+      final van = fighters.firstWhere((f) => f.id == 'joshua-van'); // younger
+      final over40 = fighters.firstWhere((f) => f.id == 'glover-teixeira'); // older
+      final ageMetric = higherLowerMetrics.firstWhere((m) => m.key == StatMetricKey.ageYounger);
+      final ageEval = evaluateDuelPick(
+        HigherLowerMatchup(
+          fighterA: over40,
+          fighterB: van,
+          metric: ageMetric,
+          difficulty: DuelDifficulty.prelims,
+          similarityTagEs: '',
+          similarityTagEn: '',
+        ),
+        chosenFighterId: van.id,
+      );
+      expect(ageEval.correct, isTrue);
+      expect(ageEval.winnerId, van.id);
+      expect(ageMetric.formatValue(getMetricValue(van, StatMetricKey.ageYounger)),
+          '${van.age()}');
+    });
+  });
+
+  group('bettingEngine & blitzEngine', () {
+    test('converts odds, computes bout probabilities, parlays, and rotates 12 blitz modes', () {
+      expect(americanToDecimal(150), closeTo(2.50, 0.01));
+      expect(americanToDecimal(-200), closeTo(1.50, 0.01));
+      expect(impliedProbabilityPct(-200), closeTo(66.67, 0.1));
+      expect(blitzQuestionTypesCount, 12);
+
+      final oliveira = fighters.firstWhere((f) => f.id == 'charles-oliveira');
+      final lopes = fighters.firstWhere((f) => f.id == 'diego-lopes');
+      final vegasMain = upcomingEvents[1].bouts.first;
+
+      final analysis = computeBoutAnalysis(oliveira, lopes, vegasMain);
+      expect(analysis.modelProbA + analysis.modelProbB, closeTo(100.0, 0.01));
+      expect(analysis.koProb + analysis.subProb + analysis.decProb, closeTo(100.0, 0.01));
+
+      final parlay = calculateParlay([
+        const BettingSlipSelection(
+          boutId: 'b1',
+          fighterId: 'charles-oliveira',
+          fighterName: 'Charles Oliveira',
+          americanOdds: -165,
+        ),
+        const BettingSlipSelection(
+          boutId: 'b2',
+          fighterId: 'alex-pereira',
+          fighterName: 'Alex Pereira',
+          americanOdds: 175,
+        ),
+      ], 10.0);
+      expect(parlay.decimalOdds, greaterThan(4.0));
+
+      final recent = <String>{};
+      int? lastType;
+      for (int i = 0; i < 10; i++) {
+        final q = generateBlitzQuestion(
+          fighters,
+          recentFighterIds: recent,
+          lastQuestionType: lastType,
+          rng: Random(70 + i),
+        );
+        expect(q.options.length, 4);
+        expect(q.options.any((o) => o.id == q.correctFighterId), isTrue);
+        if (lastType != null) {
+          expect(q.questionType, isNot(equals(lastType)));
+        }
+        lastType = q.questionType;
+        for (final opt in q.options) {
+          recent.add(opt.id);
+        }
+      }
+      expect(recent.length, greaterThanOrEqualTo(20));
+    });
+  });
+
+  group('newsClassifier & fighterTagger', () {
+    test('loads fallback snapshot, deduplicates headlines, classifies personal news, and avoids false Topuria match', () {
+      final fallback = jsonDecode(File('assets/data/news_fallback.json').readAsStringSync())
+          as Map<String, dynamic>;
+      final esRaw = fallback['es'] as List<dynamic>;
+      final enRaw = fallback['en'] as List<dynamic>;
+      expect(esRaw.length, greaterThanOrEqualTo(10));
+      expect(enRaw.length, greaterThanOrEqualTo(10));
+
+      final samplePayload = [
+        {
+          'id': 1,
+          'headline': 'Brian Ortega anunció su retiro tras caer ante Dan Hooker',
+          'description': 'El peleador confirmó su retiro del octágono.',
+          'published': '2026-11-24T12:00:00Z',
+          'type': 'HeadlineNews',
+          'categories': [
+            {'description': 'Brian Ortega'},
+          ],
+        },
+        {
+          'id': 2,
+          'headline': 'Brian Ortega anunció su retiro tras caer ante Dan Hooker',
+          'description': 'Duplicado regional',
+          'published': '2026-11-24T11:00:00Z',
+          'type': 'Media',
+        },
+        {
+          'id': 3,
+          'headline': 'Santiago Luna explica las razones de su triunfo sobre Aleksandre Topuria',
+          'description': 'El peleador mexicano derrotó a Aleksandre Topuria por puntos.',
+          'published': '2026-11-23T18:00:00Z',
+          'type': 'Media',
+          'categories': [
+            {'description': 'Aleksandre Topuria'},
+          ],
+        },
+        {
+          'id': 4,
+          'headline': 'Stirling noquea a otro excampeón en Procházka para coronar UFC Fight Night',
+          'description': 'Navajo Stirling logró victoria por KO en peso semipesado.',
+          'published': '2026-11-22T15:00:00Z',
+          'type': 'dStory',
+          'categories': [
+            {'description': 'Navajo Stirling'},
+          ],
+        },
+      ];
+
+      final parsed = parseAndDedupeEspnArticles(
+        samplePayload,
+        lang: 'es',
+        fighters: fighters,
+      );
+      expect(parsed.length, 3); // deduplicated item #2
+
+      final ortegaStory = parsed[0];
+      expect(ortegaStory.category, NewsCategory.personal);
+      expect(ortegaStory.matchedFighterIds, contains('brian-ortega'));
+
+      final aleksandreStory = parsed[1];
+      expect(
+        aleksandreStory.matchedFighterIds.contains('ilia-topuria'),
+        isFalse,
+        reason: 'Aleksandre Topuria must NOT falsely tag Ilia Topuria',
+      );
+
+      final koStory = parsed[2];
+      expect(koStory.category, NewsCategory.results);
+      expect(koStory.matchedFighterIds, contains('navajo-stirling'));
+      expect(koStory.matchedFighterIds, contains('jiri-prochazka'));
+    });
+  });
+}
