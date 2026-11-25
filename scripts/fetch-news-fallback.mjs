@@ -8,6 +8,7 @@ const OUT_PATH = path.join(ROOT, 'assets', 'data', 'news_fallback.json');
 
 const ENDPOINTS = {
   es: 'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=es&region=mx&limit=25',
+  pt: 'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=pt&region=br&limit=25',
   en: 'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=en&region=us&limit=25',
 };
 
@@ -15,7 +16,7 @@ function dedupeArticles(rawArticles = [], cap = 16) {
   const seen = new Set();
   const out = [];
   for (const a of rawArticles) {
-    const key = (a.headline || '').toLowerCase().replace(/[^a-z0-9áéíóúñ]+/g, ' ').trim();
+    const key = (a.headline || '').toLowerCase().replace(/[^a-z0-9áéíóúñãõâêôç]+/g, ' ').trim();
     if (!key || seen.has(key)) continue;
     seen.add(key);
     out.push(a);

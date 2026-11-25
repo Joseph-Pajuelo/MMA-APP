@@ -65,9 +65,12 @@ class BoutFighterMetrics {
     );
   }
 
-  String campPrep(String lang) => lang == 'es' ? campPrepEs : campPrepEn;
-  String layoff(String lang) => lang == 'es' ? layoffEs : layoffEn;
-  String lastFight(String lang) => lang == 'es' ? lastFightEs : lastFightEn;
+  String campPrep(String lang) =>
+      lang == 'es' ? campPrepEs : (lang == 'pt' ? _adaptEsToPt(campPrepEs) : campPrepEn);
+  String layoff(String lang) =>
+      lang == 'es' ? layoffEs : (lang == 'pt' ? _adaptEsToPt(layoffEs) : layoffEn);
+  String lastFight(String lang) =>
+      lang == 'es' ? lastFightEs : (lang == 'pt' ? _adaptEsToPt(lastFightEs) : lastFightEn);
 }
 
 class FightBout {
@@ -149,14 +152,23 @@ class FightBout {
     );
   }
 
-  String slot(String lang) => lang == 'es' ? slotEs : slotEn;
-  String special(String lang) => lang == 'es' ? isTitleOrSpecialEs : isTitleOrSpecialEn;
-  String styleMatchupTitle(String lang) =>
-      lang == 'es' ? styleMatchupTitleEs : styleMatchupTitleEn;
-  String styleAdvantageReason(String lang) =>
-      lang == 'es' ? styleAdvantageReasonEs : styleAdvantageReasonEn;
-  List<String> keyFactors(String lang) => lang == 'es' ? keyFactorsEs : keyFactorsEn;
-  String tacticalAngle(String lang) => lang == 'es' ? tacticalAngleEs : tacticalAngleEn;
+  String slot(String lang) =>
+      lang == 'es' ? slotEs : (lang == 'pt' ? _adaptEsToPt(slotEs) : slotEn);
+  String special(String lang) => lang == 'es'
+      ? isTitleOrSpecialEs
+      : (lang == 'pt' ? _adaptEsToPt(isTitleOrSpecialEs) : isTitleOrSpecialEn);
+  String styleMatchupTitle(String lang) => lang == 'es'
+      ? styleMatchupTitleEs
+      : (lang == 'pt' ? _adaptEsToPt(styleMatchupTitleEs) : styleMatchupTitleEn);
+  String styleAdvantageReason(String lang) => lang == 'es'
+      ? styleAdvantageReasonEs
+      : (lang == 'pt' ? _adaptEsToPt(styleAdvantageReasonEs) : styleAdvantageReasonEn);
+  List<String> keyFactors(String lang) => lang == 'es'
+      ? keyFactorsEs
+      : (lang == 'pt' ? keyFactorsEs.map(_adaptEsToPt).toList() : keyFactorsEn);
+  String tacticalAngle(String lang) => lang == 'es'
+      ? tacticalAngleEs
+      : (lang == 'pt' ? _adaptEsToPt(tacticalAngleEs) : tacticalAngleEn);
 }
 
 class FightEventCard {
@@ -198,8 +210,34 @@ class FightEventCard {
     );
   }
 
-  String title(String lang) => lang == 'es' ? titleEs : titleEn;
-  String shortTab(String lang) => lang == 'es' ? shortTabEs : shortTabEn;
+  String title(String lang) =>
+      lang == 'es' ? titleEs : (lang == 'pt' ? _adaptEsToPt(titleEs) : titleEn);
+  String shortTab(String lang) =>
+      lang == 'es' ? shortTabEs : (lang == 'pt' ? _adaptEsToPt(shortTabEs) : shortTabEn);
+}
+
+String _adaptEsToPt(String text) {
+  return text
+      .replaceAll('Dic', 'Dez')
+      .replaceAll('Ene', 'Jan')
+      .replaceAll('Riad', 'Riade')
+      .replaceAll('ESTELAR', 'LUTA PRINCIPAL')
+      .replaceAll('CO-ESTELAR', 'CO-LUTA PRINCIPAL')
+      .replaceAll('Campamento completo', 'Camp completo')
+      .replaceAll('Campamento', 'Camp')
+      .replaceAll('últimas peleas', 'últimas lutas')
+      .replaceAll('peleas', 'lutas')
+      .replaceAll('pelea', 'luta')
+      .replaceAll('derribos', 'quedas')
+      .replaceAll('derribo', 'queda')
+      .replaceAll('sumisión', 'finalização')
+      .replaceAll('decisión', 'decisão')
+      .replaceAll('victoria', 'vitória')
+      .replaceAll('golpeo', 'trocação')
+      .replaceAll('alcance', 'envergadura')
+      .replaceAll('meses', 'meses')
+      .replaceAll('mes', 'mês')
+      .replaceAll(' y ', ' e ');
 }
 
 class BettingSlipSelection {

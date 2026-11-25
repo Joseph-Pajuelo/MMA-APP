@@ -158,9 +158,10 @@ class _OctaPlayShellState extends State<_OctaPlayShell> {
     ProgressStore.save(next);
   }
 
-  void _toggleLanguage() {
+  void _selectLanguage(String nextLang) {
+    if (_progress.language == nextLang) return;
     _updateProgress(
-      (prev) => prev.copyWith(language: prev.language == 'es' ? 'en' : 'es'),
+      (prev) => prev.copyWith(language: nextLang),
     );
     _refreshNews();
   }
@@ -291,6 +292,7 @@ class _OctaPlayShellState extends State<_OctaPlayShell> {
           isLive: _newsIsLive,
           lastUpdated: _newsUpdatedAt,
           onRefresh: () => _refreshNews(force: true),
+          onSelectLanguage: _selectLanguage,
         );
       }
       if (_tabIndex == 3) {
@@ -302,7 +304,7 @@ class _OctaPlayShellState extends State<_OctaPlayShell> {
         featuredFighters: featured,
         latestNews: _newsArticles.take(2).toList(),
         rosterCount: _fighters.length,
-        onToggleLanguage: _toggleLanguage,
+        onSelectLanguage: _selectLanguage,
         onToggleSound: _toggleSound,
         onNavigate: (r) => setState(() => _route = r),
         onOpenCardsTab: () => setState(() => _tabIndex = 1),

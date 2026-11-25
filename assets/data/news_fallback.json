@@ -3774,6 +3774,2366 @@
       "premium": false
     }
   ],
+  "pt": [
+    {
+      "id": 17557139,
+      "nowId": "18-17557139-86",
+      "contentKey": "17557139-18-86-26",
+      "dataSourceIdentifier": "62c5818936cf5",
+      "type": "dStory",
+      "headline": "Nikolas Motta mostra rosto desfigurado após derrota no UFC Qatar; veja como ficou",
+      "description": "Lutador não teve bom desempenho e acabou sendo derrotado no UFC Qatar",
+      "lastModified": "2026-11-24T18:38:00Z",
+      "published": "2026-11-24T18:38:00Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "05ab619315312",
+          "id": 17557122,
+          "type": "header",
+          "name": "Nikolas Motta [1296x729]",
+          "caption": "Nikolas Motta",
+          "alt": "Nikolas Motta",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1124/r1750701_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "dde4194dde98c",
+          "id": 17557161,
+          "type": "header",
+          "name": "Nikolas Motta [1296x729]",
+          "caption": "Nikolas Motta",
+          "alt": "Nikolas Motta",
+          "credit": "Reprodução",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1124/r1750705_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "UFC Qatar termina em noite insana que teve brasileiro desfigurado e Prochazka apagado; VEJA",
+          "caption": "Card aconteceu na manhã deste sábado (21)",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag.Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17557139"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17557139"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17557139/ufc-nikolas-motta-mostra-rosto-desfigurado-apos-derrota-no-ufc-qatar-veja-como-ficou"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17557139/ufc-nikolas-motta-mostra-rosto-desfigurado-apos-derrota-no-ufc-qatar-veja-como-ficou"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17557071,
+      "nowId": "18-17557071-86",
+      "contentKey": "17557071-18-86-26",
+      "dataSourceIdentifier": "89874281970d6",
+      "type": "dStory",
+      "headline": "Topuria propõe disputa contra Paddy Pimblett no TUF e provoca McGregor e Gaethje",
+      "description": "Ilia Topuria parece disposto a transformar sua rivalidade com Paddy Pimblett em um dos grandes acontecimentos do UFC em 2027",
+      "lastModified": "2026-11-24T18:17:07Z",
+      "published": "2026-11-24T18:17:07Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "cf7491acad7d7",
+          "id": 15368701,
+          "type": "header",
+          "name": "BR MMA UFC Paddy Pimblett encarada Charles do Bronx 290625 [1296x729]",
+          "caption": "Ilia Topuria e Paddy Pimblett fazem encarada tensa após vitória do espanhol no UFC 317",
+          "alt": "Ilia Topuria e Paddy Pimblett fazem encarada tensa após vitória do espanhol no UFC 317",
+          "credit": "Jeff Bottari/Zuffa LLC/Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2025/0629/r1512638_1296x729_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 187160,
+          "type": "athlete",
+          "uid": "s:3301~a:4350812",
+          "guid": "7c7452e8-f7d0-bfa0-f6dd-61d531ad856e",
+          "description": "Ilia Topuria",
+          "sportId": 3301,
+          "athleteId": 4350812,
+          "athlete": {
+            "id": 4350812,
+            "description": "Ilia Topuria",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4350812/ilia-topuria"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4350812/ilia-topuria"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 155895,
+          "type": "athlete",
+          "uid": "s:3301~a:4008549",
+          "guid": "4a39f861-3d39-4021-ea01-1cb551729329",
+          "description": "Paddy Pimblett",
+          "sportId": 3301,
+          "athleteId": 4008549,
+          "athlete": {
+            "id": 4008549,
+            "description": "Paddy Pimblett",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4008549/paddy-pimblett"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4008549/paddy-pimblett"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag. Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17557071"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17557071"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17557071/topuria-propoe-disputa-paddy-pimblett-tuf-provoca-mcgregor-gaethje"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17557071/topuria-propoe-disputa-paddy-pimblett-tuf-provoca-mcgregor-gaethje"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17557012,
+      "nowId": "18-17557012-86",
+      "contentKey": "17557012-18-86-26",
+      "dataSourceIdentifier": "12e005224b072",
+      "type": "dStory",
+      "headline": "Hokit exige duelo contra Poatan no UFC e muda o tom sobre brasileiro",
+      "description": "Josh Hokit voltou a se manifestar sobre um possível duelo contra o brasileiro Alex 'Poatan' Pereira no UFC",
+      "lastModified": "2026-11-24T18:03:45Z",
+      "published": "2026-11-24T18:03:45Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "e60ab1fe249e5",
+          "id": 16562950,
+          "type": "header",
+          "name": "BR ufc josh hokit vs curtis blaydes ufc 327 getty images 120426 [1296x729]",
+          "caption": "Josh Hokit comemora sua vitória contra Curtis Blaydes, no UFC 327",
+          "alt": "Josh Hokit comemora sua vitória contra Curtis Blaydes, no UFC 327",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/0412/r1642207_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Werdum critica Gane e Hokit e rasga elogios a Poatan: 'Ainda vai se dar muito bem no peso-pesado'",
+          "caption": "Fabrício Werdum falou com exclusividade à ESPN",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/Hu_261120_br_mma_ufc_werdum_sobre_poatan_gane_hokit_interview/Hu_261120_br_mma_ufc_werdum_sobre_poatan_gane_hokit_interview.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 457927,
+          "type": "athlete",
+          "uid": "s:3301~a:4705658",
+          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
+          "description": "Alex Pereira",
+          "sportId": 3301,
+          "athleteId": 4705658,
+          "athlete": {
+            "id": 4705658,
+            "description": "Alex Pereira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4705658/alex-pereira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4705658/alex-pereira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 630789,
+          "type": "athlete",
+          "uid": "s:20~l:28~a:4049391",
+          "guid": "46360795-e619-ebf7-0bda-c5d20a45cea9",
+          "description": "Josh Hokit",
+          "sportId": 28,
+          "athleteId": 4049391,
+          "athlete": {
+            "id": 4049391,
+            "description": "Josh Hokit",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/nfl/jogador/_/id/4049391/josh-hokit"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/nfl/jogador/_/id/4049391/josh-hokit"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag. Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17557012"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17557012"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17557012/hokit-exige-duelo-poatan-ufc-muda-tom-brasileiro"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17557012/hokit-exige-duelo-poatan-ufc-muda-tom-brasileiro"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17556986,
+      "nowId": "18-17556986-86",
+      "contentKey": "17556986-18-86-26",
+      "dataSourceIdentifier": "7b77811cbafbb",
+      "type": "dStory",
+      "headline": "Após mal súbito, Raoni Barcelos revela desejo de voltar a lutar no UFC: 'Fazendo por onde'",
+      "description": "Raoni Barcelos mostrou desejo de voltar a lutar no UFC após assustador mal súbido sofrido durante combate",
+      "lastModified": "2026-11-24T17:52:47Z",
+      "published": "2026-11-24T17:52:47Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "095a29bd3400c",
+          "id": 17308441,
+          "type": "header",
+          "name": "BR mma ufc raoni barcelos apagado luta raul rosas jr 260926 getty [1296x729]",
+          "caption": "Raoni Barcelos ficou apagado no chão no fim da luta contra Raul Rosas Jr",
+          "alt": "Raoni Barcelos ficou apagado no chão no fim da luta contra Raul Rosas Jr",
+          "credit": "Jeff Bottari/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/0927/r1722320_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Raoni Barcelos sofre nocaute brutal de Raul Rosas Jr. e deixa octógono de maca; VEJA",
+          "caption": "Brasileiros perderam nas lutas principais do evento",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/0927/Hu_260927_br_mma_ufc_raoni_barcelos_lesao_contra_raul_rosa_other/Hu_260927_br_mma_ufc_raoni_barcelos_lesao_contra_raul_rosa_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 120943,
+          "type": "athlete",
+          "uid": "s:3301~a:3075570",
+          "guid": "347117b0-775d-c8ad-e354-ef986175f437",
+          "description": "Raoni Barcelos",
+          "sportId": 3301,
+          "athleteId": 3075570,
+          "athlete": {
+            "id": 3075570,
+            "description": "Raoni Barcelos",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/3075570/raoni-barcelos"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/3075570/raoni-barcelos"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag. Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17556986"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17556986"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17556986/mal-subito-raoni-barcelos-desejo-voltar-ufc-fazendo-onde"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17556986/mal-subito-raoni-barcelos-desejo-voltar-ufc-fazendo-onde"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17553148,
+      "nowId": "18-17553148-86",
+      "contentKey": "17553148-18-86-26",
+      "dataSourceIdentifier": "f1dfabc2b5766",
+      "type": "dStory",
+      "headline": "Makhachev defende clã Nurmagomedov após emboscada e briga: 'Não fizeram nada errado'",
+      "description": "Islam Makhachev se colocou alinhado ao segundo grupo, quando questionado sobre a polêmica",
+      "lastModified": "2026-11-23T17:09:05Z",
+      "published": "2026-11-23T17:09:05Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "a62d4d74e9c9d",
+          "id": 15876622,
+          "type": "header",
+          "name": " Islam Makhachev [1296x729]",
+          "caption": "Islam Makhachev tiene 34 años.",
+          "credit": "Jeff Bottari/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2025/1027/r1566809_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Usman Nurmagomedov agride Merab Dvalishvili em hotel em Abu Dhabi; VEJA imagens da confusão",
+          "caption": "Ex-campeão peso-galo do UFC concedia entrevista quando foi surpreendido por trás por campeão da PFL. Imagens: Home of Fight",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1111/Hu_261111_BR_mma_ufc_Nurmagomedov_Dvalishvili_luta_hotel_redes_other/Hu_261111_BR_mma_ufc_Nurmagomedov_Dvalishvili_luta_hotel_redes_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag. Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17553148"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17553148"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17553148/makhachev-nurmagomedov-briga-defende"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17553148/makhachev-nurmagomedov-briga-defende"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17548259,
+      "nowId": "18-17548259-86",
+      "contentKey": "17548259-18-86-26",
+      "dataSourceIdentifier": "b61c949b3d87b",
+      "type": "dStory",
+      "headline": "Xicão pede luta no mesmo card de Valter Walker e crava: 'Mais uma vitória para o Brasil'",
+      "description": "Xicão celebra vitória no UFC Catar e pede luta no mesmo card de Valter Walker",
+      "lastModified": "2026-11-22T14:53:38Z",
+      "published": "2026-11-22T14:53:38Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "790a9257113ec",
+          "id": 14774307,
+          "type": "header",
+          "name": "BR MMA UFC 312 xicao comemora vitoria justin tafa 090225 [1296x729]",
+          "caption": "Tallison Teixeira, o Xicão, comemora após nocautear Justin Tafa no UFC 312, em Sydney, na Austrália",
+          "alt": "Tallison Teixeira, o Xicão, comemora após nocautear Justin Tafa no UFC 312, em Sydney, na Austrália",
+          "credit": "Jeff Bottari/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2025/0209/r1449434_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "UFC Qatar termina em noite insana que teve brasileiro desfigurado e Prochazka apagado; VEJA",
+          "caption": "Card aconteceu na manhã deste sábado (21)",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag. Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17548259"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17548259"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17548259/xicao-valter-walker-luta-mesmo-card-vitoria-brasil"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17548259/xicao-valter-walker-luta-mesmo-card-vitoria-brasil"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17544312,
+      "nowId": "18-17544312-174",
+      "contentKey": "17544312-18-174-26",
+      "dataSourceIdentifier": "dbd3cafdd8cfb",
+      "type": "Media",
+      "headline": "UFC Qatar termina em noite insana que teve brasileiro desfigurado e Prochazka apagado; VEJA",
+      "description": "Card aconteceu na manhã deste sábado (21)",
+      "lastModified": "2026-11-21T21:23:15Z",
+      "published": "2026-11-21T21:23:15Z",
+      "images": [
+        {
+          "name": "UFC Qatar termina em noite insana que teve brasileiro desfigurado e Prochazka apagado; VEJA",
+          "caption": "Card aconteceu na manhã deste sábado (21)",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "links": {
+        "api": {
+          "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/2a28f0ea-afe7-4b3d-bbeb-118c567b0e73"
+          },
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/17544312"
+          }
+        },
+        "sportscenter": {
+          "href": "sportscenter://x-callback-url/showVideo?videoID=17544312&videoDSI=dbd3cafdd8cfb"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/video/clip/_/id/17544312",
+          "self": {
+            "href": "https://www.espn.com.br/video/clip/_/id/17544312",
+            "dsi": {
+              "href": "https://www.espn.com.br/video/clip?id=dbd3cafdd8cfb"
+            }
+          }
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17543009,
+      "nowId": "18-17543009-86",
+      "contentKey": "17543009-18-86-26",
+      "dataSourceIdentifier": "be8e0b014ec22",
+      "type": "dStory",
+      "headline": "Tallison Xicão supera Gaziev, comemora com Valter Walker e volta a vencer no UFC",
+      "description": "Brasileiro fez luta segura, mas aplicou golpes baixos no russo",
+      "lastModified": "2026-11-21T21:25:53Z",
+      "published": "2026-11-21T21:25:53Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "e914ff19964a4",
+          "id": 17543047,
+          "type": "header",
+          "name": "BR MMA UFC tallison xicão teixeira x shamil gaziev 211126 [1296x729]",
+          "caption": "Tallison Xicão venceu Shamil Gaziev no UFC Qatar",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1121/r1749024_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "UFC Qatar termina em noite insana que teve brasileiro desfigurado e Prochazka apagado; VEJA",
+          "caption": "Card aconteceu na manhã deste sábado (21)",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 598120,
+          "type": "athlete",
+          "uid": "s:3301~a:5145498",
+          "guid": "82619343-ddf8-3abb-975d-054450aab345",
+          "description": "Shamil Gaziev",
+          "sportId": 3301,
+          "athleteId": 5145498,
+          "athlete": {
+            "id": 5145498,
+            "description": "Shamil Gaziev",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5145498/shamil-gaziev"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5145498/shamil-gaziev"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 667029,
+          "type": "athlete",
+          "uid": "s:3301~a:5212856",
+          "guid": "501ca0ba-a5c5-32cb-97ea-4cb76b1f2fec",
+          "description": "Tallison Teixeira",
+          "sportId": 3301,
+          "athleteId": 5212856,
+          "athlete": {
+            "id": 5212856,
+            "description": "Tallison Teixeira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5212856/tallison-teixeira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5212856/tallison-teixeira"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag.Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17543009"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17543009"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17543009/tallison-xicao-teixeira-supera-shamil-gaziev-comemora-valter-walker-volta-vencer-ufc"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17543009/tallison-xicao-teixeira-supera-shamil-gaziev-comemora-valter-walker-volta-vencer-ufc"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17544195,
+      "nowId": "18-17544195-86",
+      "contentKey": "17544195-18-86-26",
+      "dataSourceIdentifier": "b0e5cd15f52ff",
+      "type": "dStory",
+      "headline": "Navajo Stirling aplica nocaute brutal em Jiri Prochazka no UFC Qatar",
+      "description": "Tcheco agora se afasta ainda mais de uma disputa pelo cinturão",
+      "lastModified": "2026-11-21T21:26:42Z",
+      "published": "2026-11-21T21:26:42Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "b3624d2dab6f5",
+          "id": 17544266,
+          "type": "header",
+          "name": "Br MMA UFC Navajo Stirling x Jiri Prochazka 211126 [1296x729]",
+          "caption": "Navajo Stirling nocauteou Jiri Prochazka no UFC Qatar",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1121/r1749158_1296x729_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 116366,
+          "type": "athlete",
+          "uid": "s:3301~a:3031559",
+          "guid": "27165ce2-5ad4-ea77-e7aa-bf3bb0d8127d",
+          "description": "Aljamain Sterling",
+          "sportId": 3301,
+          "athleteId": 3031559,
+          "athlete": {
+            "id": 3031559,
+            "description": "Aljamain Sterling",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/3031559/aljamain-sterling"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/3031559/aljamain-sterling"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 598205,
+          "type": "athlete",
+          "uid": "s:3301~a:5145681",
+          "guid": "03201c73-3aab-3f6f-9907-6ebc358a96c1",
+          "description": "Kevin Vallejos",
+          "sportId": 3301,
+          "athleteId": 5145681,
+          "athlete": {
+            "id": 5145681,
+            "description": "Kevin Vallejos",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5145681/kevin-vallejos"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5145681/kevin-vallejos"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 598318,
+          "type": "athlete",
+          "uid": "s:3301~a:5145766",
+          "guid": "15e9d376-f8d9-3a9b-8557-b7c794ec62a8",
+          "description": "Jean Silva",
+          "sportId": 3301,
+          "athleteId": 5145766,
+          "athlete": {
+            "id": 5145766,
+            "description": "Jean Silva",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5145766/jean-silva"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5145766/jean-silva"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 524989,
+          "type": "athlete",
+          "uid": "s:3301~a:4972496",
+          "guid": "fdc3e377-4e54-3c8e-92b4-f339843bc5fd",
+          "description": "Jean Silva",
+          "sportId": 3301,
+          "athleteId": 4972496,
+          "athlete": {
+            "id": 4972496,
+            "description": "Jean Silva",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4972496/jean-silva"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4972496/jean-silva"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag.Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17544195"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17544195"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17544195/navajo-stirling-aplica-nocaute-brutal-jiri-prochazka-ufc-qatar"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17544195/navajo-stirling-aplica-nocaute-brutal-jiri-prochazka-ufc-qatar"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17543870,
+      "nowId": "18-17543870-86",
+      "contentKey": "17543870-18-86-26",
+      "dataSourceIdentifier": "2d486a5032d64",
+      "type": "dStory",
+      "headline": "Dan Hooker vence, aposenta Brian Ortega e provoca Charles do Bronx no UFC Qatar: 'Tirem o cinturão daquele canalha'",
+      "description": "Neozelandês deu show no striking e garantiu a vitória na ABHA Arena",
+      "lastModified": "2026-11-21T21:50:12Z",
+      "published": "2026-11-21T21:50:12Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "e79bfd1891d61",
+          "id": 17543928,
+          "type": "header",
+          "name": "Br MMA UFC dan hooker vence brian ortega 21126 [1296x729]",
+          "caption": "Dan Hooker aposentou Brian Ortega no UFC Qatar",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1121/r1749123_2_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "UFC Qatar termina em noite insana que teve brasileiro desfigurado e Prochazka apagado; VEJA",
+          "caption": "Card aconteceu na manhã deste sábado (21)",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 118531,
+          "type": "athlete",
+          "uid": "s:3301~a:3045737",
+          "guid": "ecbf42d3-d456-ebc2-80c7-6b4067f79dd7",
+          "description": "Brian Ortega",
+          "sportId": 3301,
+          "athleteId": 3045737,
+          "athlete": {
+            "id": 3045737,
+            "description": "Brian Ortega",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/3045737/brian-ortega"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/3045737/brian-ortega"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 128107,
+          "type": "athlete",
+          "uid": "s:3301~a:3109135",
+          "guid": "08fd167d-4a0e-7044-a89f-da7beee2f39c",
+          "description": "Dan Hooker",
+          "sportId": 3301,
+          "athleteId": 3109135,
+          "athlete": {
+            "id": 3109135,
+            "description": "Dan Hooker",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/3109135/dan-hooker"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/3109135/dan-hooker"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 92150,
+          "type": "athlete",
+          "uid": "s:3301~a:2504169",
+          "guid": "8989cfe6-e393-a834-a54b-9de5d5a26e44",
+          "description": "Charles Oliveira",
+          "sportId": 3301,
+          "athleteId": 2504169,
+          "athlete": {
+            "id": 2504169,
+            "description": "Charles Oliveira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/2504169/charles-oliveira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/2504169/charles-oliveira"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "ESPN.com.br",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17543870"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17543870"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17543870/dan-hooker-vence-aposenta-brian-ortega-provoca-charles-do-bronx-ufc-qatar-tirem-cinturao-daquele-canalha"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17543870/dan-hooker-vence-aposenta-brian-ortega-provoca-charles-do-bronx-ufc-qatar-tirem-cinturao-daquele-canalha"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17543969,
+      "nowId": "18-17543969-86",
+      "contentKey": "17543969-18-86-26",
+      "dataSourceIdentifier": "193615efb745a",
+      "type": "dStory",
+      "headline": "Kevin Vallejos supera Sterling, pede Volkanovski, mas abre espaço para Jean Silva disputar o título dos penas",
+      "description": "Argentino superou americano em duelo acirrado com golpes contundentes",
+      "lastModified": "2026-11-21T21:26:20Z",
+      "published": "2026-11-21T21:26:20Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "ef5b60074c2b5",
+          "id": 17543986,
+          "type": "header",
+          "name": "Br MMA UFC kevin vallejos x aljamain sterling 21126 [1296x729]",
+          "caption": "Kevin Vallejos venceu Aljamain Sterling no UFC Qatar",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1121/r1749129_2_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "UFC Qatar termina em noite insana que teve brasileiro desfigurado e Prochazka apagado; VEJA",
+          "caption": "Card aconteceu na manhã deste sábado (21)",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 116366,
+          "type": "athlete",
+          "uid": "s:3301~a:3031559",
+          "guid": "27165ce2-5ad4-ea77-e7aa-bf3bb0d8127d",
+          "description": "Aljamain Sterling",
+          "sportId": 3301,
+          "athleteId": 3031559,
+          "athlete": {
+            "id": 3031559,
+            "description": "Aljamain Sterling",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/3031559/aljamain-sterling"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/3031559/aljamain-sterling"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 598205,
+          "type": "athlete",
+          "uid": "s:3301~a:5145681",
+          "guid": "03201c73-3aab-3f6f-9907-6ebc358a96c1",
+          "description": "Kevin Vallejos",
+          "sportId": 3301,
+          "athleteId": 5145681,
+          "athlete": {
+            "id": 5145681,
+            "description": "Kevin Vallejos",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5145681/kevin-vallejos"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5145681/kevin-vallejos"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 598318,
+          "type": "athlete",
+          "uid": "s:3301~a:5145766",
+          "guid": "15e9d376-f8d9-3a9b-8557-b7c794ec62a8",
+          "description": "Jean Silva",
+          "sportId": 3301,
+          "athleteId": 5145766,
+          "athlete": {
+            "id": 5145766,
+            "description": "Jean Silva",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5145766/jean-silva"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5145766/jean-silva"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 524989,
+          "type": "athlete",
+          "uid": "s:3301~a:4972496",
+          "guid": "fdc3e377-4e54-3c8e-92b4-f339843bc5fd",
+          "description": "Jean Silva",
+          "sportId": 3301,
+          "athleteId": 4972496,
+          "athlete": {
+            "id": 4972496,
+            "description": "Jean Silva",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4972496/jean-silva"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4972496/jean-silva"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag.Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17543969"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17543969"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17543969/kevin-vallejos-supera-aljamain-sterling-pede-alexander-volkanovski-abre-espaco-jean-silva-disputar-titulo-penas"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17543969/kevin-vallejos-supera-aljamain-sterling-pede-alexander-volkanovski-abre-espaco-jean-silva-disputar-titulo-penas"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17542777,
+      "nowId": "18-17542777-86",
+      "contentKey": "17542777-18-86-26",
+      "dataSourceIdentifier": "5bd1ba4e4f78a",
+      "type": "dStory",
+      "headline": "'Parça' de Diego Lopes, Alessandro Costa quase nocauteia, mas é finalizado por Albazi no UFC Qatar",
+      "description": "Iraquiano ainda teve ponto removido após segurar a grade no segundo round",
+      "lastModified": "2026-11-21T21:25:25Z",
+      "published": "2026-11-21T21:25:25Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "d0e1cfc40abbf",
+          "id": 17542887,
+          "type": "header",
+          "name": "BR MMA UFC alessandro costa finalizado amir albazi 211126 [1296x729]",
+          "caption": "Alessandro Costa é finalizado por Amir Albazi no UFC Qatar",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1121/r1749004_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "UFC Qatar termina em noite insana que teve brasileiro desfigurado e Prochazka apagado; VEJA",
+          "caption": "Card aconteceu na manhã deste sábado (21)",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other/Hu_261121_Br_MMA_UFC_lumen_5_UFC_Qatar_Navajo_Stirling_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 532116,
+          "type": "athlete",
+          "uid": "s:3301~a:5074121",
+          "guid": "39ad01e3-bda7-3430-8e50-93d3c60a8c04",
+          "description": "Alessandro Costa",
+          "sportId": 3301,
+          "athleteId": 5074121,
+          "athlete": {
+            "id": 5074121,
+            "description": "Alessandro Costa",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5074121/alessandro-costa"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/5074121/alessandro-costa"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 438338,
+          "type": "athlete",
+          "uid": "s:3301~a:4684848",
+          "guid": "b0e45ba4-a756-31a8-bcd6-1d79baec749e",
+          "description": "Amir Albazi",
+          "sportId": 3301,
+          "athleteId": 4684848,
+          "athlete": {
+            "id": 4684848,
+            "description": "Amir Albazi",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4684848/amir-albazi"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4684848/amir-albazi"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag.Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17542777"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17542777"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17542777/parca-diego-lopes-alessandro-costa-quase-nocauteia-e-superado-amir-albazi-ufc-qatar"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17542777/parca-diego-lopes-alessandro-costa-quase-nocauteia-e-superado-amir-albazi-ufc-qatar"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17542655,
+      "nowId": "18-17542655-86",
+      "contentKey": "17542655-18-86-26",
+      "dataSourceIdentifier": "a179d64cbb775",
+      "type": "dStory",
+      "headline": "Nikolas Motta é atropelado por Dom Mar Fan e fica até desfigurado no UFC Qatar",
+      "description": "Brasileiro até teve bom rendimento, mas não conseguiu a vitória",
+      "lastModified": "2026-11-21T21:24:49Z",
+      "published": "2026-11-21T21:24:49Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "6a78267751aab",
+          "id": 17542629,
+          "type": "header",
+          "name": "Nikolas Motta perde luta do UFC [1296x729]",
+          "caption": "Nikolas Motta perde luta do UFC",
+          "alt": "Nikolas Motta perde luta do UFC",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1121/r1748976_1296x729_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag.Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17542655"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17542655"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17542655/ufc-qatar-nikolas-motta-e-atropelado-por-dom-mar-fan-e-fica-ate-desfigurado"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17542655/ufc-qatar-nikolas-motta-e-atropelado-por-dom-mar-fan-e-fica-ate-desfigurado"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17539255,
+      "nowId": "18-17539255-86",
+      "contentKey": "17539255-18-86-26",
+      "dataSourceIdentifier": "db7e4f4fefdff",
+      "type": "dStory",
+      "headline": "Werdum critica estilo de luta de Gane e revela conselho para Poatan no UFC",
+      "description": "Werdum criticou os episódios de dedo no olho envolvendo Gane",
+      "lastModified": "2026-11-20T20:29:58Z",
+      "published": "2026-11-20T20:29:58Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "31a9a58bc792e",
+          "id": 17539247,
+          "type": "header",
+          "name": "br mma ufc poatan werdum e gane other\n [1296x729]",
+          "credit": "Arte/ESPN",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1120/r1748646_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Werdum critica Gane e Hokit e rasga elogios a Poatan: 'Ainda vai se dar muito bem no peso-pesado'",
+          "caption": "Fabrício Werdum falou com exclusividade à ESPN",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1120/Hu_261120_br_mma_ufc_werdum_sobre_poatan_gane_hokit_interview/Hu_261120_br_mma_ufc_werdum_sobre_poatan_gane_hokit_interview.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 68943,
+          "type": "athlete",
+          "uid": "s:3301~a:2354533",
+          "guid": "a682790a-839f-7728-8a96-b8ffe99c8431",
+          "description": "Fabricio Werdum",
+          "sportId": 3301,
+          "athleteId": 2354533,
+          "athlete": {
+            "id": 2354533,
+            "description": "Fabricio Werdum",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/2354533/fabricio-werdum"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/2354533/fabricio-werdum"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 17240,
+          "type": "league",
+          "guid": "889c6d08-03c6-31cc-93da-ef344c22a1c4",
+          "description": "Boxe",
+          "sportId": 1000,
+          "leagueId": 1000,
+          "league": {
+            "id": 1000,
+            "description": "Boxe",
+            "links": {
+              "mobile": {},
+              "web": {}
+            }
+          }
+        },
+        {
+          "id": 0,
+          "type": "athlete",
+          "uid": "s:600~a:222556",
+          "guid": "1cda0dc9-56ec-4089-522d-b82742d1cf77",
+          "description": "Alessandro Silva Perreira",
+          "sportId": 600,
+          "athleteId": 222556,
+          "athlete": {
+            "id": 222556,
+            "description": "Alessandro Silva Perreira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/futebol/jogador/_/id/222556/alex-pereira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/futebol/jogador/_/id/222556/alex-pereira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 383821,
+          "type": "athlete",
+          "uid": "s:3301~a:4426000",
+          "guid": "b2bfb778-01a5-a5f9-b95b-364ed305b363",
+          "description": "Ciryl Gane",
+          "sportId": 3301,
+          "athleteId": 4426000,
+          "athlete": {
+            "id": 4426000,
+            "description": "Ciryl Gane",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4426000/ciryl-gane"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4426000/ciryl-gane"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Higor Ciconello, de São Paulo (SP)",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17539255"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17539255"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17539255/ufc-werdum-critica-estilo-de-luta-de-gane-e-revela-conselho-para-poatan"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17539255/ufc-werdum-critica-estilo-de-luta-de-gane-e-revela-conselho-para-poatan"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17537674,
+      "nowId": "18-17537674-86",
+      "contentKey": "17537674-18-86-26",
+      "dataSourceIdentifier": "38ca37a013162",
+      "type": "dStory",
+      "headline": "Poatan rebate críticas de Adesanya antes do UFC 335 e ironiza: 'Talvez ele não tenha visto as minhas entrevistas'",
+      "description": "Reta final de preparação de Alex 'Poatan' Pereira para o UFC 335 ganhou um tempero extra fora do octógono",
+      "lastModified": "2026-11-20T14:21:12Z",
+      "published": "2026-11-20T14:21:12Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "f6cf3dc5eb81e",
+          "id": 17254583,
+          "type": "header",
+          "name": "BR MMA UFC Alex Poatan Pereira 130926 [1296x729]",
+          "caption": "Alex 'Poatan' Pereira, atleta de MMA",
+          "alt": "Alex 'Poatan' Pereira, atleta de MMA",
+          "credit": "Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/0914/r1716409_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Alex Poatan tem reação hilária ao resultado de Gane x Hokit no UFC 334: 'Chama a polícia!'",
+          "caption": "Francês manteve seu cinturão por meio de decisão unânime dos juízes",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1115/Hu_261115_Br_MMA_UFC_reacao_poatan_resultado_gane_x_hokit_other/Hu_261115_Br_MMA_UFC_reacao_poatan_resultado_gane_x_hokit_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 457927,
+          "type": "athlete",
+          "uid": "s:3301~a:4705658",
+          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
+          "description": "Alex Pereira",
+          "sportId": 3301,
+          "athleteId": 4705658,
+          "athlete": {
+            "id": 4705658,
+            "description": "Alex Pereira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4705658/alex-pereira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4705658/alex-pereira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 180477,
+          "type": "athlete",
+          "uid": "s:3301~a:4285679",
+          "guid": "d8b87175-656c-6805-bc26-64325a566122",
+          "description": "Israel Adesanya",
+          "sportId": 3301,
+          "athleteId": 4285679,
+          "athlete": {
+            "id": 4285679,
+            "description": "Israel Adesanya",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4285679/israel-adesanya"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4285679/israel-adesanya"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag. Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17537674"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17537674"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17537674/poatan-rebate-criticas-adesanya-antes-ufc-335-ironiza-talvez-nao-tenha-visto-minhas-entrevistas"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17537674/poatan-rebate-criticas-adesanya-antes-ufc-335-ironiza-talvez-nao-tenha-visto-minhas-entrevistas"
+        }
+      },
+      "premium": false
+    },
+    {
+      "id": 17534474,
+      "nowId": "18-17534474-86",
+      "contentKey": "17534474-18-86-26",
+      "dataSourceIdentifier": "590148b3e48e7",
+      "type": "dStory",
+      "headline": "Dana White coloca duelo entre Poatan e Hokit em 'card dos sonhos' do UFC",
+      "description": "Dana White montou seu 'card dos sonhos' do UFC em entrevista e colocou brasileiro Alex 'Poatan' em luta contra Josh Hokit",
+      "lastModified": "2026-11-19T16:34:10Z",
+      "published": "2026-11-19T16:34:10Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "e498ae332dfce",
+          "id": 16367395,
+          "type": "header",
+          "name": "BR MMA UFC Alex Poatan de blazer no UFC 320 270226 Getty Images [1296x729]",
+          "caption": "Alex Poatan no UFC 320, em Las Vegas (EUA)",
+          "alt": "Lutador brasileiro de MMA Alex Poatan no UFC 320, na T-Mobile Arena, em Las Vegas, Nevada (EUA)",
+          "credit": "Cooper Neill/Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/0227/r1621008_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Poatan encontra Hokit após UFC 334 e diz que, para ele, americano venceu a luta contra Ciryl Gane; VEJA",
+          "caption": "Ciryl Gane ficou com o título dos pesos-pesados",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1115/Hu_261115_BR_mma_ufc_poatan_hokit_venceu_other/Hu_261115_BR_mma_ufc_poatan_hokit_venceu_other.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 308558,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "Artes Marciais Mistas",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "Artes Marciais Mistas",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 129184,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com.br/ufc/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 457927,
+          "type": "athlete",
+          "uid": "s:3301~a:4705658",
+          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
+          "description": "Alex Pereira",
+          "sportId": 3301,
+          "athleteId": 4705658,
+          "athlete": {
+            "id": 4705658,
+            "description": "Alex Pereira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4705658/alex-pereira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/mma/lutador/_/id/4705658/alex-pereira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 630789,
+          "type": "athlete",
+          "uid": "s:20~l:28~a:4049391",
+          "guid": "46360795-e619-ebf7-0bda-c5d20a45cea9",
+          "description": "Josh Hokit",
+          "sportId": 28,
+          "athleteId": 4049391,
+          "athlete": {
+            "id": 4049391,
+            "description": "Josh Hokit",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/nfl/jogador/_/id/4049391/josh-hokit"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com.br/nfl/jogador/_/id/4049391/josh-hokit"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "Ag. Fight",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/17534474"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=17534474"
+          }
+        },
+        "mobile": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17534474/dana-white-duelo-alex-poatan-josh-hokit-card-sonhos-ufc"
+        },
+        "web": {
+          "href": "https://www.espn.com.br/mma/ufc/artigo/_/id/17534474/dana-white-duelo-alex-poatan-josh-hokit-card-sonhos-ufc"
+        }
+      },
+      "premium": false
+    }
+  ],
   "en": [
     {
       "id": 21807736,
@@ -7295,5 +9655,5 @@
       "premium": false
     }
   ],
-  "savedAt": "2026-11-24T17:03:52.992Z"
+  "savedAt": "2026-11-25T00:15:16.735Z"
 }

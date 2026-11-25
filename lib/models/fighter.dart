@@ -82,6 +82,7 @@ class Fighter {
   final String rankTitleEn;
   final String signatureMoveEs;
   final String signatureMoveEn;
+  final String signatureMovePt;
   final Color accentColor;
   final FighterImageMeta image;
 
@@ -133,6 +134,7 @@ class Fighter {
     required this.rankTitleEn,
     required this.signatureMoveEs,
     required this.signatureMoveEn,
+    this.signatureMovePt = '',
     required this.accentColor,
     required this.image,
   });
@@ -196,6 +198,7 @@ class Fighter {
       rankTitleEn: json['rankTitleEn'] as String? ?? '',
       signatureMoveEs: json['signatureMoveEs'] as String? ?? '',
       signatureMoveEn: json['signatureMoveEn'] as String? ?? '',
+      signatureMovePt: json['signatureMovePt'] as String? ?? '',
       accentColor: _parseHexColor(json['accentColor'] as String? ?? '#E11D48'),
       image: FighterImageMeta.fromJson(
         (json['image'] as Map<String, dynamic>?) ?? const {'type': 'stylized'},
@@ -223,9 +226,134 @@ class Fighter {
 
   String get assetPath => 'assets/fighters/${image.assetKey ?? ''}';
 
-  String countryName(String lang) => lang == 'es' ? countryNameEs : countryNameEn;
-  String rankTitle(String lang) => lang == 'es' ? rankTitleEs : rankTitleEn;
-  String signatureMove(String lang) => lang == 'es' ? signatureMoveEs : signatureMoveEn;
+  String countryName(String lang) {
+    if (lang == 'es') return countryNameEs;
+    if (lang == 'pt') return _countryPtByCode[countryCode] ?? countryNameEs;
+    return countryNameEn;
+  }
+
+  String rankTitle(String lang) {
+    if (lang == 'es') return rankTitleEs;
+    if (lang == 'pt') return _buildRankTitlePt();
+    return rankTitleEn;
+  }
+
+  String signatureMove(String lang) {
+    if (lang == 'es') return signatureMoveEs;
+    if (lang == 'pt') {
+      if (signatureMovePt.isNotEmpty) return signatureMovePt;
+      return _adaptSignatureEsToPt(signatureMoveEs);
+    }
+    return signatureMoveEn;
+  }
+
+  String _buildRankTitlePt() {
+    const divPt = {
+      "Women's Strawweight": 'Peso Palha Fem.',
+      "Women's Flyweight": 'Peso Mosca Fem.',
+      "Women's Bantamweight": 'Peso Galo Fem.',
+      'Strawweight': 'Peso Palha',
+      'Flyweight': 'Peso Mosca',
+      'Bantamweight': 'Peso Galo',
+      'Featherweight': 'Peso Pena',
+      'Lightweight': 'Peso Leve',
+      'Welterweight': 'Peso Meio-Médio',
+      'Middleweight': 'Peso Médio',
+      'Light Heavyweight': 'Peso Meio-Pesado',
+      'Heavyweight': 'Peso Pesado',
+    };
+    final d = divPt[division] ?? division;
+    final champWord = gender == 'F' ? 'Campeã' : 'Campeão';
+    final exChampWord = gender == 'F' ? 'Ex-Campeã' : 'Ex-Campeão';
+    if (isCurrentChampion) return '$champWord $d';
+    if (rankNumber != null && rankNumber! > 0) return '#$rankNumber • $d';
+    if (wasChampion) return '$exChampWord $d';
+    return 'Top Contender $d';
+  }
+
+  static String _adaptSignatureEsToPt(String text) {
+    return text
+        .replaceAll('golpes', 'golpes')
+        .replaceAll('derribos', 'quedas')
+        .replaceAll('Derribos', 'Quedas')
+        .replaceAll('derribo', 'queda')
+        .replaceAll('sumisión', 'finalização')
+        .replaceAll('Sumisión', 'Finalização')
+        .replaceAll('patadas', 'chutes')
+        .replaceAll('patada', 'chute')
+        .replaceAll('rodillazos', 'joelhadas')
+        .replaceAll('rodillazo', 'joelhada')
+        .replaceAll('codos', 'cotoveladas')
+        .replaceAll('lucha', 'luta agarrada')
+        .replaceAll('jaula', 'octógono')
+        .replaceAll('izquierda', 'esquerda')
+        .replaceAll('derecha', 'direita')
+        .replaceAll(' y ', ' e ');
+  }
+
+  static const Map<String, String> _countryPtByCode = {
+    'AF': 'Afeganistão',
+    'AO': 'Angola',
+    'AR': 'Argentina',
+    'AM': 'Armênia',
+    'AU': 'Austrália',
+    'AT': 'Áustria',
+    'AZ': 'Azerbaijão',
+    'BE': 'Bélgica',
+    'BA': 'Bósnia e Herzegovina',
+    'BR': 'Brasil',
+    'CA': 'Canadá',
+    'CL': 'Chile',
+    'CN': 'China',
+    'CO': 'Colômbia',
+    'CD': 'RD Congo',
+    'CR': 'Costa Rica',
+    'HR': 'Croácia',
+    'CU': 'Cuba',
+    'CZ': 'Tchéquia',
+    'DK': 'Dinamarca',
+    'DO': 'Rep. Dominicana',
+    'EC': 'Equador',
+    'EG': 'Egito',
+    'ES': 'Espanha',
+    'FR': 'França',
+    'GE': 'Geórgia',
+    'DE': 'Alemanha',
+    'GB': 'Reino Unido',
+    'IE': 'Irlanda',
+    'IT': 'Itália',
+    'JM': 'Jamaica',
+    'JP': 'Japão',
+    'KZ': 'Cazaquistão',
+    'KG': 'Quirguistão',
+    'LT': 'Lituânia',
+    'MA': 'Marrocos',
+    'MD': 'Moldávia',
+    'MX': 'México',
+    'NL': 'Países Baixos',
+    'NZ': 'Nova Zelândia',
+    'NG': 'Nigéria',
+    'NO': 'Noruega',
+    'PA': 'Panamá',
+    'PE': 'Peru',
+    'PL': 'Polônia',
+    'PT': 'Portugal',
+    'PR': 'Porto Rico',
+    'RO': 'Romênia',
+    'RU': 'Rússia',
+    'RS': 'Sérvia',
+    'SK': 'Eslováquia',
+    'ZA': 'África do Sul',
+    'KR': 'Coreia do Sul',
+    'SE': 'Suécia',
+    'CH': 'Suíça',
+    'TJ': 'Tajiquistão',
+    'TH': 'Tailândia',
+    'UA': 'Ucrânia',
+    'US': 'Estados Unidos',
+    'UZ': 'Uzbequistão',
+    'VE': 'Venezuela',
+  };
 
   static Color _parseHexColor(String hex) {
     final clean = hex.replaceAll('#', '');

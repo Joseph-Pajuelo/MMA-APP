@@ -5,6 +5,7 @@ import '../models/news_article.dart';
 import '../storage/progress_store.dart';
 import '../theme/app_colors.dart';
 import '../widgets/fighter_avatar.dart';
+import '../widgets/language_selector_button.dart';
 import '../widgets/tale_of_tape_sheet.dart';
 
 enum AppRoute { home, higherLower, blitz, credits }
@@ -15,7 +16,7 @@ class HomeScreen extends StatelessWidget {
   final List<Fighter> featuredFighters;
   final List<NewsArticle> latestNews;
   final int rosterCount;
-  final VoidCallback onToggleLanguage;
+  final ValueChanged<String> onSelectLanguage;
   final VoidCallback onToggleSound;
   final void Function(AppRoute route) onNavigate;
   final VoidCallback onOpenCardsTab;
@@ -29,7 +30,7 @@ class HomeScreen extends StatelessWidget {
     required this.featuredFighters,
     this.latestNews = const [],
     this.rosterCount = 225,
-    required this.onToggleLanguage,
+    required this.onSelectLanguage,
     required this.onToggleSound,
     required this.onNavigate,
     required this.onOpenCardsTab,
@@ -115,22 +116,9 @@ class HomeScreen extends StatelessWidget {
                         ),
                       ),
                       const SizedBox(width: 6),
-                      OutlinedButton.icon(
-                        style: OutlinedButton.styleFrom(
-                          foregroundColor: AppColors.text,
-                          backgroundColor: AppColors.surface,
-                          side: const BorderSide(color: AppColors.borderLight),
-                          padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 8),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(12),
-                          ),
-                        ),
-                        onPressed: onToggleLanguage,
-                        icon: const Icon(Icons.language, size: 16),
-                        label: Text(
-                          lang.toUpperCase(),
-                          style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800),
-                        ),
+                      LanguageSelectorButton(
+                        currentLang: lang,
+                        onSelected: onSelectLanguage,
                       ),
                     ],
                   ),

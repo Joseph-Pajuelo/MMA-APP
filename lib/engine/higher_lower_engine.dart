@@ -48,10 +48,13 @@ enum StatMetricKey {
 class HigherLowerMetric {
   final StatMetricKey key;
   final String badgeEs;
+  final String badgePt;
   final String badgeEn;
   final String labelEs;
+  final String labelPt;
   final String labelEn;
   final String unitEs;
+  final String unitPt;
   final String unitEn;
   final bool lowerWins;
   final int decimals;
@@ -61,10 +64,13 @@ class HigherLowerMetric {
   const HigherLowerMetric({
     required this.key,
     required this.badgeEs,
+    required this.badgePt,
     required this.badgeEn,
     required this.labelEs,
+    required this.labelPt,
     required this.labelEn,
     required this.unitEs,
+    required this.unitPt,
     required this.unitEn,
     this.lowerWins = false,
     this.decimals = 0,
@@ -72,9 +78,9 @@ class HigherLowerMetric {
     this.isDuration = false,
   });
 
-  String badge(String lang) => lang == 'es' ? badgeEs : badgeEn;
-  String label(String lang) => lang == 'es' ? labelEs : labelEn;
-  String unit(String lang) => lang == 'es' ? unitEs : unitEn;
+  String badge(String lang) => lang == 'es' ? badgeEs : (lang == 'pt' ? badgePt : badgeEn);
+  String label(String lang) => lang == 'es' ? labelEs : (lang == 'pt' ? labelPt : labelEn);
+  String unit(String lang) => lang == 'es' ? unitEs : (lang == 'pt' ? unitPt : unitEn);
 
   String formatValue(double value) {
     if (isDuration) {
@@ -97,142 +103,187 @@ const List<HigherLowerMetric> higherLowerMetrics = [
   HigherLowerMetric(
     key: StatMetricKey.koWins,
     badgeEs: 'DUELO DE NOQUEADORES • KO / TKO',
+    badgePt: 'DUELO DE NOCAUTEADORES • KO / TKO',
     badgeEn: 'KNOCKOUT ARTISTS • KO / TKO',
     labelEs: '¿Quién tiene más KOs?',
+    labelPt: 'Quem tem mais KOs?',
     labelEn: 'Who has more KOs?',
     unitEs: 'KOs',
+    unitPt: 'KOs',
     unitEn: 'KOs',
   ),
   HigherLowerMetric(
     key: StatMetricKey.subWins,
     badgeEs: 'ESPECIALISTAS EN LONA • SUMISIONES',
+    badgePt: 'MESTRES DO CHÃO • FINALIZAÇÕES',
     badgeEn: 'SUBMISSION HUNTERS • SUBS',
     labelEs: '¿Quién tiene más sumisiones?',
+    labelPt: 'Quem tem mais finalizações?',
     labelEn: 'Who has more submissions?',
     unitEs: 'Subs',
+    unitPt: 'Subs',
     unitEn: 'Subs',
   ),
   HigherLowerMetric(
     key: StatMetricKey.decWins,
     badgeEs: 'CONTROL EN TARJETAS • DECISIONES',
+    badgePt: 'PONTUAÇÃO DOS JUÍZES • DECISÕES',
     badgeEn: 'JUDGES SCORECARDS • DECISIONS',
     labelEs: '¿Quién ganó más veces por decisión?',
+    labelPt: 'Quem venceu mais vezes por decisão?',
     labelEn: 'Who won more bouts by decision?',
     unitEs: 'Dec',
+    unitPt: 'Dec',
     unitEn: 'Dec',
   ),
   HigherLowerMetric(
     key: StatMetricKey.wins,
     badgeEs: 'RÉCORD PROFESIONAL • VICTORIAS',
+    badgePt: 'CARTEL PROFISSIONAL • VITÓRIAS',
     badgeEn: 'PRO RECORD • TOTAL WINS',
     labelEs: '¿Quién suma más victorias pro?',
+    labelPt: 'Quem soma mais vitórias no cartel?',
     labelEn: 'Who has more pro wins?',
     unitEs: 'Victorias',
+    unitPt: 'Vitórias',
     unitEn: 'Wins',
   ),
   HigherLowerMetric(
     key: StatMetricKey.totalFights,
     badgeEs: 'EXPERIENCIA EN LA JAULA • PELEAS',
+    badgePt: 'EXPERIÊNCIA NO OCTÓGONO • LUTAS',
     badgeEn: 'CAGE EXPERIENCE • PRO BOUTS',
     labelEs: '¿Quién disputó más peleas pro?',
+    labelPt: 'Quem fez mais lutas profissionais?',
     labelEn: 'Who fought more pro bouts?',
     unitEs: 'Peleas',
+    unitPt: 'Lutas',
     unitEn: 'Fights',
   ),
   HigherLowerMetric(
     key: StatMetricKey.finishRatePct,
     badgeEs: 'PELIGRO CONSTANTE • FINALIZACIÓN',
+    badgePt: 'PERIGO CONSTANTE • VIA RÁPIDA',
     badgeEn: 'FINISHING INSTINCT • FINISH RATE',
     labelEs: '¿Quién tiene mayor tasa de finalización?',
+    labelPt: 'Quem tem maior taxa de finalização?',
     labelEn: 'Who has the higher finish rate?',
     unitEs: 'FIN %',
+    unitPt: 'FIN %',
     unitEn: 'FIN %',
     isPercent: true,
   ),
   HigherLowerMetric(
     key: StatMetricKey.titleDefenses,
     badgeEs: 'REINADO EN LA DIVISIÓN • DEFENSAS',
+    badgePt: 'REINADO NA DIVISÃO • DEFESAS',
     badgeEn: 'CHAMPIONSHIP REIGN • DEFENSES',
     labelEs: '¿Quién tiene más defensas titulares?',
+    labelPt: 'Quem tem mais defesas de cinturão?',
     labelEn: 'Who has more title defenses?',
     unitEs: 'Defensas',
+    unitPt: 'Defesas',
     unitEn: 'Defenses',
   ),
   HigherLowerMetric(
     key: StatMetricKey.reachCm,
     badgeEs: 'VENTAJA FÍSICA • ENVERGADURA',
+    badgePt: 'VANTAGEM FÍSICA • ENVERGADURA',
     badgeEn: 'PHYSICAL EDGE • WINGSPAN',
     labelEs: '¿Quién tiene mayor alcance (cm)?',
+    labelPt: 'Quem tem maior envergadura (cm)?',
     labelEn: 'Who has the longer reach (cm)?',
     unitEs: 'cm',
+    unitPt: 'cm',
     unitEn: 'cm',
   ),
   HigherLowerMetric(
     key: StatMetricKey.heightCm,
     badgeEs: 'TALE OF THE TAPE • ESTATURA',
+    badgePt: 'TALE OF THE TAPE • ALTURA',
     badgeEn: 'TALE OF THE TAPE • HEIGHT',
     labelEs: '¿Quién es más alto (cm)?',
+    labelPt: 'Quem é mais alto (cm)?',
     labelEn: 'Who is taller (cm)?',
     unitEs: 'cm',
+    unitPt: 'cm',
     unitEn: 'cm',
   ),
   HigherLowerMetric(
     key: StatMetricKey.ageYounger,
     badgeEs: 'PRIMERAS GENERACIONES • EDAD',
+    badgePt: 'JANELA DE AUGE • IDADE',
     badgeEn: 'PRIME WINDOW • AGE',
     labelEs: '¿Quién es MÁS JOVEN?',
+    labelPt: 'Quem é MAIS JOVEM?',
     labelEn: 'Who is YOUNGER?',
     unitEs: 'Años',
+    unitPt: 'Anos',
     unitEn: 'Yrs',
     lowerWins: true,
   ),
   HigherLowerMetric(
     key: StatMetricKey.debutEarlier,
     badgeEs: 'VETERANÍA EN EL OCTÁGONO • DEBUT',
+    badgePt: 'VETERANIA NO OCTÓGONO • ESTREIA',
     badgeEn: 'OCTAGON VETERANCY • DEBUT',
     labelEs: '¿Quién debutó ANTES en el Octágono?',
+    labelPt: 'Quem estreou ANTES no Octógono?',
     labelEn: 'Who debuted EARLIER in the Octagon?',
     unitEs: 'Año',
+    unitPt: 'Ano',
     unitEn: 'Year',
     lowerWins: true,
   ),
   HigherLowerMetric(
     key: StatMetricKey.slpm,
     badgeEs: 'RITMO OFENSIVO • GOLPES / MIN',
+    badgePt: 'VOLUME OFENSIVO • GOLPES / MIN',
     badgeEn: 'STRIKING OUTPUT • SLPM',
     labelEs: '¿Quién conecta MÁS golpes por minuto?',
+    labelPt: 'Quem conecta MAIS golpes por minuto?',
     labelEn: 'Who lands MORE sig. strikes per min?',
     unitEs: 'SLpM',
+    unitPt: 'SLpM',
     unitEn: 'SLpM',
     decimals: 2,
   ),
   HigherLowerMetric(
     key: StatMetricKey.strAccPct,
     badgeEs: 'PUNTERÍA CLÍNICA • PRECISIÓN',
+    badgePt: 'PRECISÃO CIRÚRGICA • GOLPES',
     badgeEn: 'SNIPER PRECISION • ACCURACY',
     labelEs: '¿Quién tiene MAYOR precisión de golpeo?',
+    labelPt: 'Quem tem MAIOR precisão de golpes?',
     labelEn: 'Who has higher striking accuracy?',
     unitEs: 'Prec.',
+    unitPt: 'Prec.',
     unitEn: 'Acc.',
     isPercent: true,
   ),
   HigherLowerMetric(
     key: StatMetricKey.strDefPct,
     badgeEs: 'ESQUIVA Y GUARDIA • DEFENSA EN PIE',
+    badgePt: 'ESQUIVA E GUARDA • DEFESA EM PÉ',
     badgeEn: 'HEAD MOVEMENT • STRIKING DEF',
     labelEs: '¿Quién tiene MEJOR defensa de golpes (%)?',
+    labelPt: 'Quem tem MELHOR defesa de golpes (%)?',
     labelEn: 'Who has better striking defense (%)?',
     unitEs: 'StrDef',
+    unitPt: 'StrDef',
     unitEn: 'StrDef',
     isPercent: true,
   ),
   HigherLowerMetric(
     key: StatMetricKey.sapmLower,
     badgeEs: 'ELUSIVIDAD • MENOS DAÑO RECIBIDO',
+    badgePt: 'ESQUIVA • MENOS GOLPES SOFRIDOS',
     badgeEn: 'DEFENSIVE SHELL • FEWEST HITS TAKEN',
     labelEs: '¿Quién recibe MENOS golpes por minuto?',
+    labelPt: 'Quem sofre MENOS golpes por minuto?',
     labelEn: 'Who absorbs FEWER strikes per min?',
     unitEs: 'SApM',
+    unitPt: 'SApM',
     unitEn: 'SApM',
     lowerWins: true,
     decimals: 2,
@@ -240,40 +291,52 @@ const List<HigherLowerMetric> higherLowerMetrics = [
   HigherLowerMetric(
     key: StatMetricKey.tdAvg,
     badgeEs: 'PRESIÓN DE LUCHA • DERRIBOS / 15M',
+    badgePt: 'PRESSÃO NO WRESTLING • QUEDAS / 15M',
     badgeEn: 'CHAIN WRESTLING • TAKEDOWNS / 15M',
     labelEs: '¿Quién logra MÁS derribos cada 15 min?',
+    labelPt: 'Quem aplica MAIS quedas a cada 15 min?',
     labelEn: 'Who averages MORE takedowns / 15 min?',
     unitEs: 'TD/15m',
+    unitPt: 'TD/15m',
     unitEn: 'TD/15m',
     decimals: 2,
   ),
   HigherLowerMetric(
     key: StatMetricKey.tdDefPct,
     badgeEs: 'MURO ANTIDERRIBO • SPRAWL',
+    badgePt: 'DEFESA DE QUEDAS • SPRAWL',
     badgeEn: 'ANTI-WRESTLING WALL • TD DEFENSE',
     labelEs: '¿Quién tiene MEJOR defensa de derribo (%)?',
+    labelPt: 'Quem tem MELHOR defesa de queda (%)?',
     labelEn: 'Who has higher takedown defense (%)?',
     unitEs: 'TD Def',
+    unitPt: 'TD Def',
     unitEn: 'TD Def',
     isPercent: true,
   ),
   HigherLowerMetric(
     key: StatMetricKey.subAvg,
     badgeEs: 'AMENAZA DE LLAVE • INTENTOS / 15M',
+    badgePt: 'AMEAÇA DE FINALIZAÇÃO • / 15M',
     badgeEn: 'SUBMISSION THREAT • ATTEMPTS / 15M',
     labelEs: '¿Quién intenta MÁS sumisiones / 15 min?',
+    labelPt: 'Quem tenta MAIS finalizações / 15 min?',
     labelEn: 'Who attempts MORE submissions / 15 min?',
     unitEs: 'Sub/15m',
+    unitPt: 'Sub/15m',
     unitEn: 'Sub/15m',
     decimals: 2,
   ),
   HigherLowerMetric(
     key: StatMetricKey.avgFightTimeSec,
     badgeEs: 'CARDIO EN LA JAULA • DURACIÓN',
+    badgePt: 'GÁS NO OCTÓGONO • DURAÇÃO',
     badgeEn: 'OCTAGON STAMINA • FIGHT TIME',
     labelEs: '¿Quién tiene peleas MÁS LARGAS en promedio?',
+    labelPt: 'Quem tem lutas MAIS LONGAS em média?',
     labelEn: 'Who averages LONGER fight duration?',
     unitEs: 'Prom.',
+    unitPt: 'Média',
     unitEn: 'Avg',
     isDuration: true,
   ),
@@ -285,6 +348,7 @@ class HigherLowerMatchup {
   final HigherLowerMetric metric;
   final DuelDifficulty difficulty;
   final String similarityTagEs;
+  final String similarityTagPt;
   final String similarityTagEn;
 
   const HigherLowerMatchup({
@@ -293,10 +357,27 @@ class HigherLowerMatchup {
     required this.metric,
     required this.difficulty,
     required this.similarityTagEs,
+    this.similarityTagPt = '',
     required this.similarityTagEn,
   });
 
-  String similarityTag(String lang) => lang == 'es' ? similarityTagEs : similarityTagEn;
+  String similarityTag(String lang) => lang == 'es'
+      ? similarityTagEs
+      : (lang == 'pt'
+          ? (similarityTagPt.isNotEmpty ? similarityTagPt : _adaptTagEsToPt(similarityTagEs))
+          : similarityTagEn);
+
+  static String _adaptTagEsToPt(String tag) {
+    return tag
+        .replaceAll('Misma división', 'Mesma divisão')
+        .replaceAll('Mismo estilo', 'Mesmo estilo')
+        .replaceAll('Cifras cerradas', 'Números equilibrados')
+        .replaceAll('Duelo parejo', 'Duelo equilibrado')
+        .replaceAll('Choque de campeones', 'Duelo de campeões')
+        .replaceAll('Cifras cercanas', 'Números próximos')
+        .replaceAll('Comparativa reñida', 'Comparação acirrada')
+        .replaceAll('Duelo cerrado', 'Duelo fechado');
+  }
 }
 
 class DuelEvaluation {

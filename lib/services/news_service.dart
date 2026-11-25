@@ -52,6 +52,11 @@ class NewsService {
         'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=es&region=mx&limit=25',
       );
     }
+    if (lang == 'pt') {
+      return Uri.parse(
+        'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=pt&region=br&limit=25',
+      );
+    }
     return Uri.parse(
       'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=en&region=us&limit=25',
     );

@@ -98,8 +98,11 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
         .map((p) => '• ${p.fighterName} (${formatOdds(p.americanOdds, decimalMode: _decimalOdds)})')
         .join('\n');
     final t = AppStrings(widget.lang);
+    final simPrefix = t.isEs
+        ? 'Simulación virtual'
+        : (t.isPt ? 'Simulação virtual' : 'Virtual slip');
     final text =
-        '${t.appName} Picks (${formatOdds(summary.equivalentAmericanOdds, decimalMode: _decimalOdds)})\n$lines\nSimulación virtual: ${_virtualStake.toInt()} pts -> ${summary.payout.toStringAsFixed(1)} pts';
+        '${t.appName} Picks (${formatOdds(summary.equivalentAmericanOdds, decimalMode: _decimalOdds)})\n$lines\n$simPrefix: ${_virtualStake.toInt()} pts -> ${summary.payout.toStringAsFixed(1)} pts';
     await Clipboard.setData(ClipboardData(text: text));
     if (!mounted) return;
     setState(() => _copiedSlip = true);

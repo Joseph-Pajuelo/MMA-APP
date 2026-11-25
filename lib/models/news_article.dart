@@ -77,7 +77,9 @@ class NewsArticle {
       headline: headline,
       description: description,
       publishedAt: publishedAt,
-      sourceName: lang == 'es' ? 'ESPN Deportes' : 'ESPN MMA',
+      sourceName: lang == 'es'
+          ? 'ESPN Deportes'
+          : (lang == 'pt' ? 'ESPN Brasil' : 'ESPN MMA'),
       author: (json['byline'] as String?)?.trim(),
       imageUrl: imageUrl,
       articleUrl: articleUrl,
@@ -148,6 +150,21 @@ const List<String> _personalKeywords = [
   'corte de peso',
   'missed weight',
   'weight miss',
+  // Portuguese personal/roster keywords
+  'aposent',
+  'lesao',
+  'lesionad',
+  'cirurgia',
+  'suspens',
+  'dispensad',
+  'demitid',
+  'nao bateu o peso',
+  'saude',
+  'familia',
+  'contrato',
+  'preso',
+  'desabafa',
+  'desfigurado',
 ];
 
 const List<String> _resultsKeywords = [
@@ -176,6 +193,18 @@ const List<String> _resultsKeywords = [
   'coronar',
   'edges',
   'survives',
+  // Portuguese results keywords
+  'nocaute',
+  'nocauteia',
+  'finaliza',
+  'finalizacao',
+  'vence',
+  'vitoria',
+  'derrota',
+  'cinturao',
+  'campeao',
+  'campea',
+  'peso-por-peso',
 ];
 
 NewsCategory classifyNewsCategory(
@@ -225,6 +254,20 @@ const Set<String> _surnameConnectors = {
   'against',
   'team',
   'excampeon',
+  // Portuguese connectors
+  'no',
+  'na',
+  'do',
+  'da',
+  'dos',
+  'das',
+  'pelo',
+  'pela',
+  'apos',
+  'com',
+  'em',
+  'e',
+  'ou',
 };
 
 List<String> matchFightersInArticle(NewsArticle article, List<Fighter> fighters) {

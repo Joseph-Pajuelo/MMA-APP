@@ -6,24 +6,28 @@ const int blitzQuestionTypesCount = 12;
 class BlitzQuestion {
   final int questionType;
   final String promptEs;
+  final String promptPt;
   final String promptEn;
   final List<Fighter> options;
   final String correctFighterId;
   final String factEs;
+  final String factPt;
   final String factEn;
 
   const BlitzQuestion({
     required this.questionType,
     required this.promptEs,
+    required this.promptPt,
     required this.promptEn,
     required this.options,
     required this.correctFighterId,
     required this.factEs,
+    required this.factPt,
     required this.factEn,
   });
 
-  String prompt(String lang) => lang == 'es' ? promptEs : promptEn;
-  String fact(String lang) => lang == 'es' ? factEs : factEn;
+  String prompt(String lang) => lang == 'es' ? promptEs : (lang == 'pt' ? promptPt : promptEn);
+  String fact(String lang) => lang == 'es' ? factEs : (lang == 'pt' ? factPt : factEn);
 }
 
 BlitzQuestion generateBlitzQuestion(
@@ -61,10 +65,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 0,
       promptEs: '¿A quién apodan “${target.nickname}”?',
+      promptPt: 'Quem tem o apelido “${target.nickname}”?',
       promptEn: 'Who is nicknamed “${target.nickname}”?',
       options: options,
       correctFighterId: target.id,
       factEs: '${target.name} • “${target.nickname}”',
+      factPt: '${target.name} • “${target.nickname}”',
       factEn: '${target.name} • “${target.nickname}”',
     );
   }
@@ -75,10 +81,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 1,
       promptEs: '¿Quién tiene MÁS victorias por KO / TKO?',
+      promptPt: 'Quem tem MAIS vitórias por KO / TKO?',
       promptEn: 'Who has the MOST KO / TKO wins?',
       options: group,
       correctFighterId: winner.id,
       factEs: '${winner.name}: ${winner.koWins} KOs',
+      factPt: '${winner.name}: ${winner.koWins} KOs',
       factEn: '${winner.name}: ${winner.koWins} KOs',
     );
   }
@@ -89,10 +97,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 2,
       promptEs: '¿Quién tiene MÁS victorias por sumisión?',
+      promptPt: 'Quem tem MAIS vitórias por finalização?',
       promptEn: 'Who has the MOST submission wins?',
       options: group,
       correctFighterId: winner.id,
       factEs: '${winner.name}: ${winner.subWins} sumisiones',
+      factPt: '${winner.name}: ${winner.subWins} finalizações',
       factEn: '${winner.name}: ${winner.subWins} submissions',
     );
   }
@@ -103,10 +113,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 3,
       promptEs: '¿Quién tiene MAYOR alcance (envergadura)?',
+      promptPt: 'Quem tem MAIOR envergadura?',
       promptEn: 'Who has the LONGEST reach?',
       options: group,
       correctFighterId: winner.id,
       factEs: '${winner.name}: ${winner.reachCm} cm',
+      factPt: '${winner.name}: ${winner.reachCm} cm',
       factEn: '${winner.name}: ${winner.reachCm} cm reach',
     );
   }
@@ -118,10 +130,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 4,
       promptEs: '¿Quién tiene MAYOR tasa de finalización (%)?',
+      promptPt: 'Quem tem MAIOR taxa de finalização (%)?',
       promptEn: 'Who has the HIGHEST finish rate (%)?',
       options: group,
       correctFighterId: winner.id,
       factEs: '${winner.name}: ${winner.finishRatePct}%',
+      factPt: '${winner.name}: ${winner.finishRatePct}%',
       factEn: '${winner.name}: ${winner.finishRatePct}%',
     );
   }
@@ -132,10 +146,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 5,
       promptEs: '¿Quién suma MÁS victorias profesionales?',
+      promptPt: 'Quem soma MAIS vitórias profissionais?',
       promptEn: 'Who has the MOST pro wins?',
       options: group,
       correctFighterId: winner.id,
       factEs: '${winner.name}: ${winner.wins} victorias pro',
+      factPt: '${winner.name}: ${winner.wins} vitórias pro',
       factEn: '${winner.name}: ${winner.wins} pro wins',
     );
   }
@@ -148,10 +164,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 6,
       promptEs: '¿Quién consiguió MÁS defensas titulares?',
+      promptPt: 'Quem conseguiu MAIS defesas de cinturão?',
       promptEn: 'Who logged the MOST title defenses?',
       options: group,
       correctFighterId: winner.id,
       factEs: '${winner.name}: ${winner.titleDefenses} defensas',
+      factPt: '${winner.name}: ${winner.titleDefenses} defesas',
       factEn: '${winner.name}: ${winner.titleDefenses} title defenses',
     );
   }
@@ -162,10 +180,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 7,
       promptEs: '¿Quién es MÁS ALTO en estatura (cm)?',
+      promptPt: 'Quem é MAIS ALTO em estatura (cm)?',
       promptEn: 'Who is the TALLEST fighter (cm)?',
       options: group,
       correctFighterId: winner.id,
       factEs: '${winner.name}: ${winner.heightCm} cm',
+      factPt: '${winner.name}: ${winner.heightCm} cm',
       factEn: '${winner.name}: ${winner.heightCm} cm',
     );
   }
@@ -184,10 +204,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 8,
       promptEs: '¿Quién conecta MÁS golpes por minuto (SLpM)?',
+      promptPt: 'Quem conecta MAIS golpes por minuto (SLpM)?',
       promptEn: 'Who lands the MOST sig. strikes per min?',
       options: group,
       correctFighterId: winner.id,
       factEs: '${winner.name}: ${winner.slpm.toStringAsFixed(2)} SLpM',
+      factPt: '${winner.name}: ${winner.slpm.toStringAsFixed(2)} SLpM',
       factEn: '${winner.name}: ${winner.slpm.toStringAsFixed(2)} SLpM',
     );
   }
@@ -200,10 +222,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 9,
       promptEs: '¿Quién tiene MAYOR precisión de golpeo (%)?',
+      promptPt: 'Quem tem MAIOR precisão de golpes (%)?',
       promptEn: 'Who has the HIGHEST striking accuracy (%)?',
       options: group,
       correctFighterId: winner.id,
       factEs: '${winner.name}: ${winner.strAccPct}% precisión',
+      factPt: '${winner.name}: ${winner.strAccPct}% precisão',
       factEn: '${winner.name}: ${winner.strAccPct}% accuracy',
     );
   }
@@ -216,10 +240,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 10,
       promptEs: '¿Quién tiene MEJOR defensa de derribo (%)?',
+      promptPt: 'Quem tem MELHOR defesa de quedas (%)?',
       promptEn: 'Who has the BEST takedown defense (%)?',
       options: group,
       correctFighterId: winner.id,
       factEs: '${winner.name}: ${winner.tdDefPct}% TD Def',
+      factPt: '${winner.name}: ${winner.tdDefPct}% TD Def',
       factEn: '${winner.name}: ${winner.tdDefPct}% TD Def',
     );
   }
@@ -242,10 +268,12 @@ BlitzQuestion generateBlitzQuestion(
     return BlitzQuestion(
       questionType: 11,
       promptEs: '¿Quién es el CAMPEÓN ACTUAL de ${_divLabelEs(target.division)}?',
+      promptPt: 'Quem é o CAMPEÃO ATUAL do ${_divLabelPt(target.division)}?',
       promptEn: 'Who is the CURRENT ${target.division} Champion?',
       options: options,
       correctFighterId: target.id,
       factEs: '${target.name} • ${target.rankTitleEs}',
+      factPt: '${target.name} • ${target.rankTitle('pt')}',
       factEn: '${target.name} • ${target.rankTitleEn}',
     );
   }
@@ -255,10 +283,12 @@ BlitzQuestion generateBlitzQuestion(
   return BlitzQuestion(
     questionType: 11,
     promptEs: '¿Quién suma MÁS victorias profesionales?',
+    promptPt: 'Quem soma MAIS vitórias profissionais?',
     promptEn: 'Who has the MOST pro wins?',
     options: fallbackGroup,
     correctFighterId: winner.id,
     factEs: '${winner.name}: ${winner.wins} victorias pro',
+    factPt: '${winner.name}: ${winner.wins} vitórias pro',
     factEn: '${winner.name}: ${winner.wins} pro wins',
   );
 }
@@ -275,6 +305,23 @@ String _divLabelEs(String div) {
     'Welterweight': 'Peso Wélter',
     'Middleweight': 'Peso Medio',
     'Light Heavyweight': 'Peso Semipesado',
+    'Heavyweight': 'Peso Pesado',
+  };
+  return map[div] ?? div;
+}
+
+String _divLabelPt(String div) {
+  const map = {
+    "Women's Strawweight": 'Peso Palha Fem.',
+    "Women's Flyweight": 'Peso Mosca Fem.',
+    "Women's Bantamweight": 'Peso Galo Fem.',
+    'Flyweight': 'Peso Mosca',
+    'Bantamweight': 'Peso Galo',
+    'Featherweight': 'Peso Pena',
+    'Lightweight': 'Peso Leve',
+    'Welterweight': 'Peso Meio-Médio',
+    'Middleweight': 'Peso Médio',
+    'Light Heavyweight': 'Peso Meio-Pesado',
     'Heavyweight': 'Peso Pesado',
   };
   return map[div] ?? div;

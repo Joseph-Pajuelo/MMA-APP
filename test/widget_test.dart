@@ -9,6 +9,7 @@ import 'package:octaplay/screens/fight_cards_screen.dart';
 import 'package:octaplay/screens/higher_lower_screen.dart';
 import 'package:octaplay/screens/news_screen.dart';
 import 'package:octaplay/services/news_service.dart';
+import 'package:octaplay/widgets/language_selector_button.dart';
 
 void main() {
   testWidgets('OctaPlayApp renders initial shell', (WidgetTester tester) async {
@@ -125,5 +126,39 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('TALE OF THE TAPE'), findsOneWidget);
+  });
+
+  testWidgets('LanguageSelectorButton switches cleanly between ES, PT and EN', (WidgetTester tester) async {
+    String selected = 'es';
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: StatefulBuilder(
+            builder: (context, setState) {
+              return LanguageSelectorButton(
+                currentLang: selected,
+                onSelected: (lang) => setState(() => selected = lang),
+              );
+            },
+          ),
+        ),
+      ),
+    );
+
+    expect(find.text('ES'), findsOneWidget);
+    await tester.tap(find.text('ES'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Português'));
+    await tester.pumpAndSettle();
+    expect(selected, equals('pt'));
+    expect(find.text('PT'), findsOneWidget);
+
+    await tester.tap(find.text('PT'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('English'));
+    await tester.pumpAndSettle();
+    expect(selected, equals('en'));
+    expect(find.text('EN'), findsOneWidget);
   });
 }

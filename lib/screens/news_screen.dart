@@ -8,6 +8,7 @@ import '../models/news_article.dart';
 import '../theme/app_colors.dart';
 import '../utils/text_utils.dart';
 import '../widgets/fighter_avatar.dart';
+import '../widgets/language_selector_button.dart';
 import '../widgets/tale_of_tape_sheet.dart';
 
 class NewsScreen extends StatefulWidget {
@@ -18,6 +19,7 @@ class NewsScreen extends StatefulWidget {
   final bool isLive;
   final DateTime? lastUpdated;
   final Future<void> Function() onRefresh;
+  final ValueChanged<String>? onSelectLanguage;
 
   const NewsScreen({
     super.key,
@@ -28,6 +30,7 @@ class NewsScreen extends StatefulWidget {
     required this.isLive,
     this.lastUpdated,
     required this.onRefresh,
+    this.onSelectLanguage,
   });
 
   @override
@@ -154,6 +157,14 @@ class _NewsScreenState extends State<NewsScreen> {
                     ),
                   ),
                   const SizedBox(width: 8),
+                  if (widget.onSelectLanguage != null) ...[
+                    LanguageSelectorButton(
+                      currentLang: widget.lang,
+                      onSelected: widget.onSelectLanguage!,
+                      compact: true,
+                    ),
+                    const SizedBox(width: 6),
+                  ],
                   IconButton(
                     tooltip: 'Refresh',
                     style: IconButton.styleFrom(
