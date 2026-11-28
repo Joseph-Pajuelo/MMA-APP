@@ -7,6 +7,7 @@ import '../i18n/app_strings.dart';
 import '../models/fight_card.dart';
 import '../models/fighter.dart';
 import '../theme/app_colors.dart';
+import '../utils/responsive.dart';
 import '../widgets/confetti_overlay.dart';
 import '../widgets/country_badge.dart';
 import '../widgets/fighter_avatar.dart';
@@ -126,34 +127,43 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
 
     return ConfettiOverlay(
       controller: _confetti,
-      child: Column(
-        children: [
-          Expanded(
-            child: SingleChildScrollView(
-              controller: _scrollController,
-              padding: const EdgeInsets.fromLTRB(16, 12, 16, 20),
-              child: Center(
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(maxWidth: 620),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      // Header + Live badge + Odds Format Toggle
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final w = constraints.maxWidth;
+          final pad = Responsive.horizontalPadding(w);
+          final maxW = Responsive.contentMaxWidth(w, maxDesktop: 1040);
+          final isCompact = w < 380;
+
+          return Column(
+            children: [
+              Expanded(
+                child: SingleChildScrollView(
+                  controller: _scrollController,
+                  padding: EdgeInsets.fromLTRB(pad, 12, pad, 20),
+                  child: Center(
+                    child: ConstrainedBox(
+                      constraints: BoxConstraints(maxWidth: maxW),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
-                          Expanded(
-                            child: Column(
-                              crossAxisAlignment: CrossAxisAlignment.start,
-                              children: [
-                                Text(
-                                  t.cardsHeaderTitle,
-                                  style: const TextStyle(
-                                    color: AppColors.text,
-                                    fontSize: 21,
-                                    fontWeight: FontWeight.w900,
-                                  ),
-                                ),
+                          // Header + Live badge + Odds Format Toggle
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                            children: [
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      t.cardsHeaderTitle,
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: TextStyle(
+                                        color: AppColors.text,
+                                        fontSize: isCompact ? 18 : 21,
+                                        fontWeight: FontWeight.w900,
+                                      ),
+                                    ),
                                 const SizedBox(height: 2),
                                 Text(
                                   t.cardsLegalBadge,
@@ -181,12 +191,16 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                                         color: AppColors.exact,
                                       ),
                                       const SizedBox(width: 4),
-                                      Text(
-                                        t.liveUpdatedLabel(event.updatedAt),
-                                        style: const TextStyle(
-                                          color: AppColors.exact,
-                                          fontSize: 10,
-                                          fontWeight: FontWeight.w900,
+                                      Flexible(
+                                        child: Text(
+                                          t.liveUpdatedLabel(event.updatedAt),
+                                          maxLines: 1,
+                                          overflow: TextOverflow.ellipsis,
+                                          style: const TextStyle(
+                                            color: AppColors.exact,
+                                            fontSize: 10,
+                                            fontWeight: FontWeight.w900,
+                                          ),
                                         ),
                                       ),
                                     ],
@@ -331,35 +345,43 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                 color: AppColors.surfaceElevated,
                 border: Border(top: BorderSide(color: AppColors.gold, width: 1.5)),
               ),
-              padding: const EdgeInsets.fromLTRB(16, 10, 16, 10),
+              padding: EdgeInsets.fromLTRB(pad, 10, pad, 10),
               child: Center(
                 child: ConstrainedBox(
-                  constraints: const BoxConstraints(maxWidth: 620),
+                  constraints: BoxConstraints(maxWidth: maxW),
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
-                          Row(
-                            children: [
-                              const Icon(
-                                Icons.receipt_long_rounded,
-                                size: 16,
-                                color: AppColors.gold,
-                              ),
-                              const SizedBox(width: 6),
-                              Text(
-                                '${t.parlayTitle} (${picks.length})',
-                                style: const TextStyle(
-                                  color: AppColors.text,
-                                  fontSize: 13,
-                                  fontWeight: FontWeight.w900,
+                          Expanded(
+                            child: Row(
+                              children: [
+                                const Icon(
+                                  Icons.receipt_long_rounded,
+                                  size: 16,
+                                  color: AppColors.gold,
                                 ),
-                              ),
-                            ],
+                                const SizedBox(width: 6),
+                                Flexible(
+                                  child: Text(
+                                    '${t.parlayTitle} (${picks.length})',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: const TextStyle(
+                                      color: AppColors.text,
+                                      fontSize: 13,
+                                      fontWeight: FontWeight.w900,
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
                           ),
                           Row(
+                            mainAxisSize: MainAxisSize.min,
                             children: [
                               TextButton(
                                 onPressed: _copyParlay,
@@ -377,7 +399,7 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                                   ),
                                 ),
                               ),
-                              const SizedBox(width: 6),
+                              const SizedBox(width: 4),
                               TextButton(
                                 onPressed: () => setState(() => _slip.clear()),
                                 style: TextButton.styleFrom(
@@ -399,27 +421,33 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                         ],
                       ),
                       const SizedBox(height: 8),
-                      Row(
+                      Wrap(
+                        spacing: 8,
+                        runSpacing: 8,
+                        alignment: WrapAlignment.spaceBetween,
+                        crossAxisAlignment: WrapCrossAlignment.center,
                         children: [
-                          for (final amt in [10.0, 25.0, 50.0, 100.0])
-                            Padding(
-                              padding: const EdgeInsets.only(right: 6),
-                              child: ChoiceChip(
-                                label: Text('${amt.toInt()} pts'),
-                                selected: _virtualStake == amt,
-                                onSelected: (_) => setState(() => _virtualStake = amt),
-                                backgroundColor: AppColors.surface,
-                                selectedColor: AppColors.gold,
-                                labelStyle: TextStyle(
-                                  color: _virtualStake == amt ? AppColors.bg : AppColors.textMuted,
-                                  fontSize: 11,
-                                  fontWeight: FontWeight.w900,
+                          Wrap(
+                            spacing: 6,
+                            runSpacing: 6,
+                            children: [
+                              for (final amt in [10.0, 25.0, 50.0, 100.0])
+                                ChoiceChip(
+                                  label: Text('${amt.toInt()} pts'),
+                                  selected: _virtualStake == amt,
+                                  onSelected: (_) => setState(() => _virtualStake = amt),
+                                  backgroundColor: AppColors.surface,
+                                  selectedColor: AppColors.gold,
+                                  labelStyle: TextStyle(
+                                    color: _virtualStake == amt ? AppColors.bg : AppColors.textMuted,
+                                    fontSize: 11,
+                                    fontWeight: FontWeight.w900,
+                                  ),
+                                  visualDensity: VisualDensity.compact,
+                                  padding: const EdgeInsets.symmetric(horizontal: 4),
                                 ),
-                                visualDensity: VisualDensity.compact,
-                                padding: const EdgeInsets.symmetric(horizontal: 4),
-                              ),
-                            ),
-                          const Spacer(),
+                            ],
+                          ),
                           Column(
                             crossAxisAlignment: CrossAxisAlignment.end,
                             children: [
@@ -449,6 +477,8 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
               ),
             ),
         ],
+          );
+        },
       ),
     );
   }
@@ -498,19 +528,23 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                 ),
               ),
               if (analysis.bestEdge >= 1.0)
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                  decoration: BoxDecoration(
-                    color: AppColors.exactBg,
-                    borderRadius: BorderRadius.circular(999),
-                    border: Border.all(color: AppColors.exact.withValues(alpha: 0.65)),
-                  ),
-                  child: Text(
-                    '${t.valueEdgeTag}: ${valueFighter.name.split(' ').last} (+${analysis.bestEdge.toStringAsFixed(1)}%)',
-                    style: const TextStyle(
-                      color: AppColors.exact,
-                      fontSize: 10,
-                      fontWeight: FontWeight.w900,
+                Flexible(
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                    decoration: BoxDecoration(
+                      color: AppColors.exactBg,
+                      borderRadius: BorderRadius.circular(999),
+                      border: Border.all(color: AppColors.exact.withValues(alpha: 0.65)),
+                    ),
+                    child: Text(
+                      '${t.valueEdgeTag}: ${valueFighter.name.split(' ').last} (+${analysis.bestEdge.toStringAsFixed(1)}%)',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        color: AppColors.exact,
+                        fontSize: 10,
+                        fontWeight: FontWeight.w900,
+                      ),
                     ),
                   ),
                 ),
@@ -535,7 +569,10 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 22),
+                padding: EdgeInsets.symmetric(
+                  horizontal: Responsive.width(context) < 380 ? 4 : 8,
+                  vertical: 22,
+                ),
                 child: Column(
                   children: [
                     Text(
@@ -549,9 +586,9 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                     const SizedBox(height: 6),
                     Text(
                       'O/U ${bout.overUnderRounds}',
-                      style: const TextStyle(
+                      style: TextStyle(
                         color: AppColors.textMuted,
-                        fontSize: 10.5,
+                        fontSize: Responsive.width(context) < 380 ? 9.5 : 10.5,
                         fontWeight: FontWeight.w800,
                       ),
                     ),
@@ -598,12 +635,16 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                 children: [
                   const Icon(Icons.analytics_outlined, size: 15, color: AppColors.gold),
                   const SizedBox(width: 6),
-                  Text(
-                    expanded ? t.hideStats : t.showStats,
-                    style: const TextStyle(
-                      color: AppColors.gold,
-                      fontSize: 12,
-                      fontWeight: FontWeight.w800,
+                  Flexible(
+                    child: Text(
+                      expanded ? t.hideStats : t.showStats,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        color: AppColors.gold,
+                        fontSize: 12,
+                        fontWeight: FontWeight.w800,
+                      ),
                     ),
                   ),
                   const SizedBox(width: 4),
@@ -784,24 +825,43 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
     FightBout bout,
     AppStrings t,
   ) {
-    return Column(
+    final cardA = _FighterPrepCard(
+      fighter: a,
+      metrics: bout.fighterA,
+      cornerColor: AppColors.primary,
+      lang: widget.lang,
+    );
+    final cardB = _FighterPrepCard(
+      fighter: b,
+      metrics: bout.fighterB,
+      cornerColor: AppColors.blueCorner,
+      lang: widget.lang,
+    );
+
+    return LayoutBuilder(
       key: ValueKey('prep_${bout.id}'),
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        _FighterPrepCard(
-          fighter: a,
-          metrics: bout.fighterA,
-          cornerColor: AppColors.primary,
-          lang: widget.lang,
-        ),
-        const SizedBox(height: 10),
-        _FighterPrepCard(
-          fighter: b,
-          metrics: bout.fighterB,
-          cornerColor: AppColors.blueCorner,
-          lang: widget.lang,
-        ),
-      ],
+      builder: (_, constraints) {
+        if (constraints.maxWidth >= 700) {
+          return IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(child: cardA),
+                const SizedBox(width: 10),
+                Expanded(child: cardB),
+              ],
+            ),
+          );
+        }
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            cardA,
+            const SizedBox(height: 10),
+            cardB,
+          ],
+        );
+      },
     );
   }
 
@@ -1174,6 +1234,7 @@ class _FighterCornerBetPanel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final oddsLabel = formatOdds(metrics.americanOdds, decimalMode: decimalOdds);
+    final isCompact = Responsive.width(context) < 380;
 
     return Column(
       children: [
@@ -1185,9 +1246,9 @@ class _FighterCornerBetPanel extends StatelessWidget {
           ),
           child: FighterAvatar(
             fighter: fighter,
-            size: 86,
-            width: 86,
-            height: 112,
+            size: isCompact ? 64 : 86,
+            width: isCompact ? 64 : 86,
+            height: isCompact ? 84 : 112,
             borderRadius: 17,
             mode: FighterAvatarMode.stanceCard,
             showChampionBadge: true,
@@ -1200,56 +1261,64 @@ class _FighterCornerBetPanel extends StatelessWidget {
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
           textAlign: TextAlign.center,
-          style: const TextStyle(
+          style: TextStyle(
             color: AppColors.text,
-            fontSize: 13.5,
+            fontSize: isCompact ? 12.5 : 13.5,
             fontWeight: FontWeight.w900,
           ),
         ),
         const SizedBox(height: 3),
-        Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            CountryBadge(countryCode: fighter.countryCode, compact: true),
-            const SizedBox(width: 6),
-            Text(
-              fighter.recordFormatted,
-              style: const TextStyle(
-                color: AppColors.textMuted,
-                fontSize: 11.5,
-                fontWeight: FontWeight.w700,
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              CountryBadge(countryCode: fighter.countryCode, compact: true),
+              const SizedBox(width: 5),
+              Text(
+                fighter.recordFormatted,
+                style: const TextStyle(
+                  color: AppColors.textMuted,
+                  fontSize: 11.5,
+                  fontWeight: FontWeight.w700,
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
         const SizedBox(height: 6),
-        Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: metrics.lastFive.map((res) {
-            final isWin = res == 'W';
-            return Container(
-              margin: const EdgeInsets.symmetric(horizontal: 1.5),
-              width: 16,
-              height: 16,
-              decoration: BoxDecoration(
-                color: isWin ? AppColors.exactBg : AppColors.dangerBg,
-                borderRadius: BorderRadius.circular(4),
-                border: Border.all(
-                  color: isWin ? AppColors.exact : AppColors.danger,
-                  width: 0.9,
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            mainAxisSize: MainAxisSize.min,
+            children: metrics.lastFive.map((res) {
+              final isWin = res == 'W';
+              return Container(
+                margin: const EdgeInsets.symmetric(horizontal: 1.5),
+                width: 16,
+                height: 16,
+                decoration: BoxDecoration(
+                  color: isWin ? AppColors.exactBg : AppColors.dangerBg,
+                  borderRadius: BorderRadius.circular(4),
+                  border: Border.all(
+                    color: isWin ? AppColors.exact : AppColors.danger,
+                    width: 0.9,
+                  ),
                 ),
-              ),
-              alignment: Alignment.center,
-              child: Text(
-                res,
-                style: TextStyle(
-                  color: isWin ? AppColors.exact : AppColors.danger,
-                  fontSize: 9,
-                  fontWeight: FontWeight.w900,
+                alignment: Alignment.center,
+                child: Text(
+                  res,
+                  style: TextStyle(
+                    color: isWin ? AppColors.exact : AppColors.danger,
+                    fontSize: 9,
+                    fontWeight: FontWeight.w900,
+                  ),
                 ),
-              ),
-            );
-          }).toList(),
+              );
+            }).toList(),
+          ),
         ),
         const SizedBox(height: 8),
         SizedBox(
@@ -1310,28 +1379,40 @@ class _ProbRow extends StatelessWidget {
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Text(
-              '$nameA ${pctA.toStringAsFixed(1)}%',
-              style: const TextStyle(
-                color: AppColors.text,
-                fontSize: 11,
-                fontWeight: FontWeight.w800,
+            Flexible(
+              child: Text(
+                '$nameA ${pctA.toStringAsFixed(1)}%',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(
+                  color: AppColors.text,
+                  fontSize: 11,
+                  fontWeight: FontWeight.w800,
+                ),
               ),
             ),
-            Text(
-              label,
-              style: const TextStyle(
-                color: AppColors.textDim,
-                fontSize: 10.5,
-                fontWeight: FontWeight.w700,
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 4),
+              child: Text(
+                label,
+                style: const TextStyle(
+                  color: AppColors.textDim,
+                  fontSize: 10.5,
+                  fontWeight: FontWeight.w700,
+                ),
               ),
             ),
-            Text(
-              '${pctB.toStringAsFixed(1)}% $nameB',
-              style: const TextStyle(
-                color: AppColors.text,
-                fontSize: 11,
-                fontWeight: FontWeight.w800,
+            Flexible(
+              child: Text(
+                '${pctB.toStringAsFixed(1)}% $nameB',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                textAlign: TextAlign.end,
+                style: const TextStyle(
+                  color: AppColors.text,
+                  fontSize: 11,
+                  fontWeight: FontWeight.w800,
+                ),
               ),
             ),
           ],
@@ -1390,12 +1471,20 @@ class _CompareStatBar extends StatelessWidget {
                   fontWeight: FontWeight.w800,
                 ),
               ),
-              Text(
-                label,
-                style: const TextStyle(
-                  color: AppColors.textDim,
-                  fontSize: 11,
-                  fontWeight: FontWeight.w700,
+              Expanded(
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 6),
+                  child: Text(
+                    label,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(
+                      color: AppColors.textDim,
+                      fontSize: 11,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
                 ),
               ),
               Text(

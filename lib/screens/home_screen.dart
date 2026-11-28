@@ -4,6 +4,7 @@ import '../models/fighter.dart';
 import '../models/news_article.dart';
 import '../storage/progress_store.dart';
 import '../theme/app_colors.dart';
+import '../utils/responsive.dart';
 import '../widgets/fighter_avatar.dart';
 import '../widgets/language_selector_button.dart';
 import '../widgets/tale_of_tape_sheet.dart';
@@ -42,123 +43,168 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = AppStrings(lang);
 
-    return SingleChildScrollView(
-      padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 600),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              // Fight Night Broadcast Header
-              Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final w = constraints.maxWidth;
+        final pad = Responsive.horizontalPadding(w);
+        final maxW = Responsive.contentMaxWidth(w, maxDesktop: 1080);
+        final isCompact = w < 380;
+        final isWide = w >= 760;
+
+        final kpiItems = [
+          _kpiCard(
+            Icons.local_fire_department_rounded,
+            AppColors.primaryBright,
+            '${progress.dailyStreak}',
+            t.dailyStreak,
+          ),
+          _kpiCard(
+            Icons.emoji_events_rounded,
+            AppColors.gold,
+            '${progress.bestHigherLowerStreak}',
+            t.bestHL,
+          ),
+          _kpiCard(
+            Icons.bolt_rounded,
+            AppColors.purple,
+            '${progress.bestBlitzScore}',
+            t.bestBlitz,
+          ),
+          _kpiCard(
+            Icons.sports_mma_rounded,
+            AppColors.cyan,
+            '${progress.totalGamesPlayed}',
+            t.gamesPlayed,
+          ),
+        ];
+
+        return SingleChildScrollView(
+          padding: EdgeInsets.fromLTRB(pad, 14, pad, 24),
+          child: Center(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(maxWidth: maxW),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Row(
+                  // Fight Night Broadcast Header
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Container(
-                              width: 14,
-                              height: 14,
-                              decoration: BoxDecoration(
-                                gradient: const LinearGradient(
-                                  colors: [AppColors.primaryBright, AppColors.gold],
+                            Row(
+                              children: [
+                                Container(
+                                  width: isCompact ? 11 : 14,
+                                  height: isCompact ? 11 : 14,
+                                  decoration: BoxDecoration(
+                                    gradient: const LinearGradient(
+                                      colors: [AppColors.primaryBright, AppColors.gold],
+                                    ),
+                                    borderRadius: BorderRadius.circular(3),
+                                  ),
                                 ),
-                                borderRadius: BorderRadius.circular(3),
-                              ),
+                                const SizedBox(width: 8),
+                                Expanded(
+                                  child: Text(
+                                    t.appName.toUpperCase(),
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(
+                                      color: AppColors.text,
+                                      fontSize: isCompact ? 18 : 24,
+                                      fontWeight: FontWeight.w900,
+                                      letterSpacing: 0.8,
+                                    ),
+                                  ),
+                                ),
+                              ],
                             ),
-                            const SizedBox(width: 9),
+                            const SizedBox(height: 2),
                             Text(
-                              t.appName.toUpperCase(),
-                              style: const TextStyle(
-                                color: AppColors.text,
-                                fontSize: 25,
-                                fontWeight: FontWeight.w900,
-                                letterSpacing: 1.0,
+                              t.tagline,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                color: AppColors.gold,
+                                fontSize: isCompact ? 10.5 : 11.5,
+                                fontWeight: FontWeight.w800,
+                                letterSpacing: 0.5,
                               ),
                             ),
                           ],
                         ),
-                        const SizedBox(height: 2),
-                        Text(
-                          t.tagline,
-                          style: const TextStyle(
-                            color: AppColors.gold,
-                            fontSize: 11.5,
-                            fontWeight: FontWeight.w800,
-                            letterSpacing: 0.6,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                  Row(
-                    children: [
-                      IconButton(
-                        tooltip: progress.soundEnabled ? 'Mute SFX' : 'Enable SFX',
-                        style: IconButton.styleFrom(
-                          backgroundColor: AppColors.surface,
-                          side: const BorderSide(color: AppColors.borderLight),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(12),
-                          ),
-                        ),
-                        onPressed: onToggleSound,
-                        icon: Icon(
-                          progress.soundEnabled
-                              ? Icons.volume_up_rounded
-                              : Icons.volume_off_rounded,
-                          size: 18,
-                          color: progress.soundEnabled ? AppColors.gold : AppColors.textDim,
-                        ),
                       ),
                       const SizedBox(width: 6),
-                      LanguageSelectorButton(
-                        currentLang: lang,
-                        onSelected: onSelectLanguage,
+                      Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          IconButton(
+                            tooltip: progress.soundEnabled ? 'Mute SFX' : 'Enable SFX',
+                            style: IconButton.styleFrom(
+                              backgroundColor: AppColors.surface,
+                              side: const BorderSide(color: AppColors.borderLight),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(12),
+                              ),
+                            ),
+                            onPressed: onToggleSound,
+                            icon: Icon(
+                              progress.soundEnabled
+                                  ? Icons.volume_up_rounded
+                                  : Icons.volume_off_rounded,
+                              size: 18,
+                              color: progress.soundEnabled ? AppColors.gold : AppColors.textDim,
+                            ),
+                          ),
+                          const SizedBox(width: 6),
+                          LanguageSelectorButton(
+                            currentLang: lang,
+                            onSelected: onSelectLanguage,
+                            compact: isCompact,
+                          ),
+                        ],
                       ),
                     ],
                   ),
-                ],
-              ),
-              const SizedBox(height: 14),
+                  const SizedBox(height: 14),
 
-              // 4 KPIs Row
-              Row(
-                children: [
-                  _kpiCard(
-                    Icons.local_fire_department_rounded,
-                    AppColors.primaryBright,
-                    '${progress.dailyStreak}',
-                    t.dailyStreak,
-                  ),
-                  const SizedBox(width: 8),
-                  _kpiCard(
-                    Icons.emoji_events_rounded,
-                    AppColors.gold,
-                    '${progress.bestHigherLowerStreak}',
-                    t.bestHL,
-                  ),
-                  const SizedBox(width: 8),
-                  _kpiCard(
-                    Icons.bolt_rounded,
-                    AppColors.purple,
-                    '${progress.bestBlitzScore}',
-                    t.bestBlitz,
-                  ),
-                  const SizedBox(width: 8),
-                  _kpiCard(
-                    Icons.sports_mma_rounded,
-                    AppColors.cyan,
-                    '${progress.totalGamesPlayed}',
-                    t.gamesPlayed,
-                  ),
-                ],
-              ),
-              const SizedBox(height: 14),
+                  // Responsive KPIs (2x2 on narrow phones, 4-in-row on >= 400px)
+                  if (w < 400)
+                    Column(
+                      children: [
+                        Row(
+                          children: [
+                            kpiItems[0],
+                            const SizedBox(width: 8),
+                            kpiItems[1],
+                          ],
+                        ),
+                        const SizedBox(height: 8),
+                        Row(
+                          children: [
+                            kpiItems[2],
+                            const SizedBox(width: 8),
+                            kpiItems[3],
+                          ],
+                        ),
+                      ],
+                    )
+                  else
+                    Row(
+                      children: [
+                        kpiItems[0],
+                        const SizedBox(width: 8),
+                        kpiItems[1],
+                        const SizedBox(width: 8),
+                        kpiItems[2],
+                        const SizedBox(width: 8),
+                        kpiItems[3],
+                      ],
+                    ),
+                  const SizedBox(height: 14),
 
               // Fight Night Broadcast Hero Banner -> Direct to Upcoming Cards
               InkWell(
@@ -251,18 +297,23 @@ class HomeScreen extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
-                        Text(
-                          t.featuredFighters,
-                          style: const TextStyle(
-                            color: AppColors.text,
-                            fontSize: 13,
-                            fontWeight: FontWeight.w800,
-                          ),
-                        ),
-                        GestureDetector(
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            Expanded(
+                              child: Text(
+                                t.featuredFighters,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(
+                                  color: AppColors.text,
+                                  fontSize: 13,
+                                  fontWeight: FontWeight.w800,
+                                ),
+                              ),
+                            ),
+                            const SizedBox(width: 8),
+                            GestureDetector(
                           onTap: onOpenRosterTab,
                           child: Row(
                             mainAxisSize: MainAxisSize.min,
@@ -350,24 +401,31 @@ class HomeScreen extends StatelessWidget {
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
-                          Row(
-                            children: [
-                              const Icon(
-                                Icons.newspaper_rounded,
-                                size: 16,
-                                color: AppColors.primaryBright,
-                              ),
-                              const SizedBox(width: 6),
-                              Text(
-                                t.newsBreakingHomeTitle,
-                                style: const TextStyle(
-                                  color: AppColors.text,
-                                  fontSize: 13,
-                                  fontWeight: FontWeight.w900,
+                          Expanded(
+                            child: Row(
+                              children: [
+                                const Icon(
+                                  Icons.newspaper_rounded,
+                                  size: 16,
+                                  color: AppColors.primaryBright,
                                 ),
-                              ),
-                            ],
+                                const SizedBox(width: 6),
+                                Flexible(
+                                  child: Text(
+                                    t.newsBreakingHomeTitle,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: const TextStyle(
+                                      color: AppColors.text,
+                                      fontSize: 13,
+                                      fontWeight: FontWeight.w900,
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
                           ),
+                          const SizedBox(width: 8),
                           GestureDetector(
                             onTap: onOpenNewsTab,
                             child: Row(
@@ -460,30 +518,63 @@ class HomeScreen extends StatelessWidget {
                 const SizedBox(height: 14),
               ],
 
-              // Game 1: Duelo Cara a Cara
-              _BroadcastGameCard(
-                icon: Icons.compare_arrows_rounded,
-                accent: AppColors.gold,
-                badgeText: '${t.bestStreak}: ${progress.bestHigherLowerStreak}',
-                badgeColor: AppColors.gold,
-                title: t.hlTitle,
-                desc: t.hlDesc,
-                playLabel: t.play,
-                onTap: () => onNavigate(AppRoute.higherLower),
-              ),
-              const SizedBox(height: 12),
-
-              // Game 2: Blitz 60s
-              _BroadcastGameCard(
-                icon: Icons.bolt_rounded,
-                accent: AppColors.primaryBright,
-                badgeText: t.newBadge,
-                badgeColor: AppColors.primaryBright,
-                title: t.blitzTitle,
-                desc: t.blitzDesc(rosterCount),
-                playLabel: t.play,
-                onTap: () => onNavigate(AppRoute.blitz),
-              ),
+              // Game Cards: 2 columns on tablet/desktop, vertical stack on mobile
+              if (isWide)
+                IntrinsicHeight(
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Expanded(
+                        child: _BroadcastGameCard(
+                          icon: Icons.compare_arrows_rounded,
+                          accent: AppColors.gold,
+                          badgeText: '${t.bestStreak}: ${progress.bestHigherLowerStreak}',
+                          badgeColor: AppColors.gold,
+                          title: t.hlTitle,
+                          desc: t.hlDesc,
+                          playLabel: t.play,
+                          onTap: () => onNavigate(AppRoute.higherLower),
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: _BroadcastGameCard(
+                          icon: Icons.bolt_rounded,
+                          accent: AppColors.primaryBright,
+                          badgeText: t.newBadge,
+                          badgeColor: AppColors.primaryBright,
+                          title: t.blitzTitle,
+                          desc: t.blitzDesc(rosterCount),
+                          playLabel: t.play,
+                          onTap: () => onNavigate(AppRoute.blitz),
+                        ),
+                      ),
+                    ],
+                  ),
+                )
+              else ...[
+                _BroadcastGameCard(
+                  icon: Icons.compare_arrows_rounded,
+                  accent: AppColors.gold,
+                  badgeText: '${t.bestStreak}: ${progress.bestHigherLowerStreak}',
+                  badgeColor: AppColors.gold,
+                  title: t.hlTitle,
+                  desc: t.hlDesc,
+                  playLabel: t.play,
+                  onTap: () => onNavigate(AppRoute.higherLower),
+                ),
+                const SizedBox(height: 12),
+                _BroadcastGameCard(
+                  icon: Icons.bolt_rounded,
+                  accent: AppColors.primaryBright,
+                  badgeText: t.newBadge,
+                  badgeColor: AppColors.primaryBright,
+                  title: t.blitzTitle,
+                  desc: t.blitzDesc(rosterCount),
+                  playLabel: t.play,
+                  onTap: () => onNavigate(AppRoute.blitz),
+                ),
+              ],
               const SizedBox(height: 12),
 
               // Section: Carteleras y Pronósticos
@@ -517,6 +608,8 @@ class HomeScreen extends StatelessWidget {
           ),
         ),
       ),
+    );
+      },
     );
   }
 
@@ -624,20 +717,25 @@ class _BroadcastGameCard extends StatelessWidget {
                             ),
                             child: Icon(icon, color: accent, size: 22),
                           ),
-                          Container(
-                            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                            decoration: BoxDecoration(
-                              color: badgeColor.withValues(alpha: 0.15),
-                              borderRadius: BorderRadius.circular(999),
-                              border: Border.all(color: badgeColor.withValues(alpha: 0.5)),
-                            ),
-                            child: Text(
-                              badgeText,
-                              style: TextStyle(
-                                color: badgeColor,
-                                fontSize: 10,
-                                fontWeight: FontWeight.w900,
-                                letterSpacing: 0.5,
+                          const SizedBox(width: 8),
+                          Flexible(
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                              decoration: BoxDecoration(
+                                color: badgeColor.withValues(alpha: 0.15),
+                                borderRadius: BorderRadius.circular(999),
+                                border: Border.all(color: badgeColor.withValues(alpha: 0.5)),
+                              ),
+                              child: Text(
+                                badgeText,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(
+                                  color: badgeColor,
+                                  fontSize: 10,
+                                  fontWeight: FontWeight.w900,
+                                  letterSpacing: 0.5,
+                                ),
                               ),
                             ),
                           ),
@@ -664,12 +762,16 @@ class _BroadcastGameCard extends StatelessWidget {
                       const SizedBox(height: 10),
                       Row(
                         children: [
-                          Text(
-                            playLabel,
-                            style: TextStyle(
-                              color: accent,
-                              fontSize: 13.5,
-                              fontWeight: FontWeight.w900,
+                          Flexible(
+                            child: Text(
+                              playLabel,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                color: accent,
+                                fontSize: 13.5,
+                                fontWeight: FontWeight.w900,
+                              ),
                             ),
                           ),
                           const SizedBox(width: 5),

@@ -42,25 +42,14 @@ List<NewsArticle> parseAndDedupeEspnArticles(
 }
 
 class NewsService {
-  static const _cacheKeyPrefix = 'octaplay_news_cache_v1_';
-  static const _tsKeyPrefix = 'octaplay_news_ts_v1_';
+  static const _canonicalCacheKey = 'octaplay_news_canonical_v2';
+  static const _canonicalTsKey = 'octaplay_news_canonical_ts_v2';
+  static const _trCachePrefix = 'octaplay_news_tr_v2_';
   static const _cacheMaxAge = Duration(minutes: 10);
 
-  static Uri _endpointFor(String lang) {
-    if (lang == 'es') {
-      return Uri.parse(
-        'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=es&region=mx&limit=25',
-      );
-    }
-    if (lang == 'pt') {
-      return Uri.parse(
-        'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=pt&region=br&limit=25',
-      );
-    }
-    return Uri.parse(
-      'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=en&region=us&limit=25',
-    );
-  }
+  static final Uri _canonicalEndpoint = Uri.parse(
+    'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=en&region=us&limit=25',
+  );
 
   static Future<NewsFeedResult> fetchNews({
     required String lang,
@@ -72,12 +61,9 @@ class NewsService {
       prefs = await SharedPreferences.getInstance();
     } catch (_) {}
 
-    final cacheKey = '$_cacheKeyPrefix$lang';
-    final tsKey = '$_tsKeyPrefix$lang';
-
     if (!forceRefresh && prefs != null) {
-      final cachedJson = prefs.getString(cacheKey);
-      final cachedTs = prefs.getInt(tsKey);
+      final cachedJson = prefs.getString(_canonicalCacheKey);
+      final cachedTs = prefs.getInt(_canonicalTsKey);
       if (cachedJson != null && cachedTs != null) {
         final age = DateTime.now().difference(DateTime.fromMillisecondsSinceEpoch(cachedTs));
         if (age <= _cacheMaxAge) {
@@ -85,8 +71,13 @@ class NewsService {
             final list = jsonDecode(cachedJson) as List<dynamic>;
             final parsed = parseAndDedupeEspnArticles(list, lang: lang, fighters: fighters);
             if (parsed.isNotEmpty) {
+              final localized = await _translateArticles(
+                parsed,
+                targetLang: lang,
+                prefs: prefs,
+              );
               return NewsFeedResult(
-                articles: parsed,
+                articles: localized,
                 isLive: true,
                 fetchedAt: DateTime.fromMillisecondsSinceEpoch(cachedTs),
                 fromCache: true,
@@ -97,11 +88,11 @@ class NewsService {
       }
     }
 
-    // Attempt live ESPN Deportes / ESPN MMA API fetch
+    // Fetch ONE canonical global ESPN MMA feed so ES/PT/EN show the exact same articles
     try {
       final response = await http
           .get(
-            _endpointFor(lang),
+            _canonicalEndpoint,
             headers: const {'Accept': 'application/json'},
           )
           .timeout(const Duration(seconds: 8));
@@ -112,11 +103,16 @@ class NewsService {
         if (parsed.isNotEmpty) {
           final now = DateTime.now();
           if (prefs != null) {
-            await prefs.setString(cacheKey, jsonEncode(rawList));
-            await prefs.setInt(tsKey, now.millisecondsSinceEpoch);
+            await prefs.setString(_canonicalCacheKey, jsonEncode(rawList));
+            await prefs.setInt(_canonicalTsKey, now.millisecondsSinceEpoch);
           }
+          final localized = await _translateArticles(
+            parsed,
+            targetLang: lang,
+            prefs: prefs,
+          );
           return NewsFeedResult(
-            articles: parsed,
+            articles: localized,
             isLive: true,
             fetchedAt: now,
             fromCache: false,
@@ -124,21 +120,28 @@ class NewsService {
         }
       }
     } catch (_) {
-      // Fall through cleanly to stale cache or bundled offline snapshot
+      // Fall through cleanly to stale canonical cache or bundled offline snapshot
     }
 
     if (prefs != null) {
-      final staleJson = prefs.getString(cacheKey);
-      final staleTs = prefs.getInt(tsKey);
+      final staleJson = prefs.getString(_canonicalCacheKey);
+      final staleTs = prefs.getInt(_canonicalTsKey);
       if (staleJson != null) {
         try {
           final list = jsonDecode(staleJson) as List<dynamic>;
           final parsed = parseAndDedupeEspnArticles(list, lang: lang, fighters: fighters);
           if (parsed.isNotEmpty) {
+            final localized = await _translateArticles(
+              parsed,
+              targetLang: lang,
+              prefs: prefs,
+            );
             return NewsFeedResult(
-              articles: parsed,
+              articles: localized,
               isLive: false,
-              fetchedAt: staleTs != null ? DateTime.fromMillisecondsSinceEpoch(staleTs) : DateTime.now(),
+              fetchedAt: staleTs != null
+                  ? DateTime.fromMillisecondsSinceEpoch(staleTs)
+                  : DateTime.now(),
               fromCache: true,
             );
           }
@@ -149,6 +152,133 @@ class NewsService {
     return loadFallbackNews(lang: lang, fighters: fighters);
   }
 
+  static Future<List<NewsArticle>> _translateArticles(
+    List<NewsArticle> articles, {
+    required String targetLang,
+    SharedPreferences? prefs,
+  }) async {
+    if (targetLang == 'en' || articles.isEmpty) return articles;
+
+    final trKey = '$_trCachePrefix$targetLang';
+    final Map<String, Map<String, String>> trCache = {};
+    if (prefs != null) {
+      final raw = prefs.getString(trKey);
+      if (raw != null) {
+        try {
+          final decoded = jsonDecode(raw) as Map<String, dynamic>;
+          for (final entry in decoded.entries) {
+            if (entry.value is Map<String, dynamic>) {
+              final m = entry.value as Map<String, dynamic>;
+              final h = m['h'] as String?;
+              final d = m['d'] as String?;
+              if (h != null && d != null) {
+                trCache[entry.key] = {'h': h, 'd': d};
+              }
+            }
+          }
+        } catch (_) {}
+      }
+    }
+
+    final missing = articles.where((a) => !trCache.containsKey(a.id)).toList();
+    if (missing.isNotEmpty) {
+      const batchSize = 5;
+      for (int i = 0; i < missing.length; i += batchSize) {
+        final chunk = missing.sublist(
+          i,
+          i + batchSize > missing.length ? missing.length : i + batchSize,
+        );
+        final results = await Future.wait(
+          chunk.map((a) => _translateSingleArticle(a, targetLang)),
+        );
+        for (int j = 0; j < chunk.length; j++) {
+          final res = results[j];
+          if (res != null) {
+            trCache[chunk[j].id] = res;
+          }
+        }
+      }
+
+      if (prefs != null && trCache.isNotEmpty) {
+        if (trCache.length > 60) {
+          final activeIds = articles.map((a) => a.id).toSet();
+          trCache.removeWhere((k, _) => !activeIds.contains(k));
+        }
+        try {
+          await prefs.setString(trKey, jsonEncode(trCache));
+        } catch (_) {}
+      }
+    }
+
+    return articles.map((a) {
+      final cached = trCache[a.id];
+      if (cached == null) return a;
+      return a.copyWith(
+        headline: (cached['h']?.isNotEmpty ?? false) ? cached['h'] : a.headline,
+        description: (cached['d']?.isNotEmpty ?? false) ? cached['d'] : a.description,
+      );
+    }).toList();
+  }
+
+  static Future<Map<String, String>?> _translateSingleArticle(
+    NewsArticle article,
+    String targetLang,
+  ) async {
+    const token = '[[[OCTASEP]]]';
+    final hasDesc = article.description.trim().isNotEmpty;
+    final combined = hasDesc ? '${article.headline}\n$token\n${article.description}' : article.headline;
+
+    final joinedResult = await _callTranslateApi(combined, targetLang);
+    if (joinedResult != null) {
+      if (!hasDesc) {
+        return {'h': joinedResult, 'd': ''};
+      }
+      final parts = joinedResult.split(RegExp(r'\s*\[\[\[OCTASEP\]\]\]\s*'));
+      if (parts.length >= 2 && parts.first.trim().isNotEmpty) {
+        return {
+          'h': parts.first.trim(),
+          'd': parts.sublist(1).join(' ').trim(),
+        };
+      }
+    }
+
+    // Safe fallback if separator was altered: translate headline alone cleanly
+    final hOnly = await _callTranslateApi(article.headline, targetLang);
+    if (hOnly != null && hOnly.isNotEmpty) {
+      final dOnly = hasDesc ? await _callTranslateApi(article.description, targetLang) : '';
+      return {'h': hOnly, 'd': dOnly ?? article.description};
+    }
+    return null;
+  }
+
+  static Future<String?> _callTranslateApi(String text, String targetLang) async {
+    final clean = text.trim();
+    if (clean.isEmpty) return '';
+    try {
+      final uri = Uri.https('translate.googleapis.com', '/translate_a/single', {
+        'client': 'gtx',
+        'sl': 'en',
+        'tl': targetLang,
+        'dt': 't',
+        'q': clean,
+      });
+      final res = await http.get(uri).timeout(const Duration(seconds: 6));
+      if (res.statusCode != 200) return null;
+      final decoded = jsonDecode(res.body);
+      if (decoded is! List || decoded.isEmpty || decoded.first is! List) return null;
+      final buf = StringBuffer();
+      for (final seg in decoded.first as List<dynamic>) {
+        if (seg is List && seg.isNotEmpty && seg.first is String) {
+          buf.write(seg.first as String);
+        }
+      }
+      final out = buf.toString().trim();
+      return out.isEmpty ? null : out;
+    } catch (_) {
+      return null;
+    }
+  }
+
   static Future<NewsFeedResult> loadFallbackNews({
     required String lang,
     required List<Fighter> fighters,
@@ -156,7 +286,10 @@ class NewsService {
     try {
       final raw = await rootBundle.loadString('assets/data/news_fallback.json');
       final decoded = jsonDecode(raw) as Map<String, dynamic>;
-      final list = (decoded[lang] as List<dynamic>?) ?? (decoded['es'] as List<dynamic>?) ?? const [];
+      final list = (decoded['articles'] as List<dynamic>?) ??
+          (decoded[lang] as List<dynamic>?) ??
+          (decoded['en'] as List<dynamic>?) ??
+          const [];
       final savedAt = DateTime.tryParse(decoded['savedAt'] as String? ?? '') ?? DateTime.now();
       return NewsFeedResult(
         articles: parseAndDedupeEspnArticles(list, lang: lang, fighters: fighters),

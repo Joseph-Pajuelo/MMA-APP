@@ -6,6 +6,7 @@ import '../i18n/app_strings.dart';
 import '../models/fighter.dart';
 import '../models/news_article.dart';
 import '../theme/app_colors.dart';
+import '../utils/responsive.dart';
 import '../utils/text_utils.dart';
 import '../widgets/fighter_avatar.dart';
 import '../widgets/language_selector_button.dart';
@@ -90,28 +91,99 @@ class _NewsScreenState extends State<NewsScreen> {
       onRefresh: widget.onRefresh,
       color: AppColors.primaryBright,
       backgroundColor: AppColors.surface,
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 620),
-          child: ListView(
-            padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
-            children: [
-              // Header + Live/Cache Badge + Refresh Action
-              Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final w = constraints.maxWidth;
+          final pad = Responsive.horizontalPadding(w);
+          final maxW = Responsive.contentMaxWidth(w, maxDesktop: 1080);
+          final isCompact = w < 380;
+          final isTwoCol = w >= 760;
+
+          final compactCards = <Widget>[];
+          if (items.length > 1) {
+            if (isTwoCol) {
+              for (int i = 1; i < items.length; i += 2) {
+                final left = _CompactNewsCard(
+                  article: items[i],
+                  lang: widget.lang,
+                  fighterById: _fighterById,
+                  onTapArticle: () => _openArticleSheet(items[i]),
+                  onTapFighter: (f) =>
+                      showTaleOfTapeSheet(context, fighter: f, lang: widget.lang),
+                );
+                final right = (i + 1 < items.length)
+                    ? _CompactNewsCard(
+                        article: items[i + 1],
+                        lang: widget.lang,
+                        fighterById: _fighterById,
+                        onTapArticle: () => _openArticleSheet(items[i + 1]),
+                        onTapFighter: (f) =>
+                            showTaleOfTapeSheet(context, fighter: f, lang: widget.lang),
+                      )
+                    : null;
+                compactCards.add(
+                  IntrinsicHeight(
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        Text(
-                          t.newsHeaderTitle,
-                          style: const TextStyle(
-                            color: AppColors.text,
-                            fontSize: 21,
-                            fontWeight: FontWeight.w900,
-                          ),
-                        ),
+                        Expanded(child: left),
+                        const SizedBox(width: 12),
+                        Expanded(child: right ?? const SizedBox.shrink()),
+                      ],
+                    ),
+                  ),
+                );
+                compactCards.add(const SizedBox(height: 10));
+                if (kAdsEnabled && i <= 4 && (i + 1) >= 4 && items.length > 5) {
+                  compactCards.add(_NativeNewsAdCard(t: t));
+                  compactCards.add(const SizedBox(height: 10));
+                }
+              }
+            } else {
+              for (int i = 1; i < items.length; i++) {
+                compactCards.add(
+                  _CompactNewsCard(
+                    article: items[i],
+                    lang: widget.lang,
+                    fighterById: _fighterById,
+                    onTapArticle: () => _openArticleSheet(items[i]),
+                    onTapFighter: (f) =>
+                        showTaleOfTapeSheet(context, fighter: f, lang: widget.lang),
+                  ),
+                );
+                if (kAdsEnabled && i == 4 && items.length > 5) {
+                  compactCards.add(const SizedBox(height: 10));
+                  compactCards.add(_NativeNewsAdCard(t: t));
+                }
+                compactCards.add(const SizedBox(height: 10));
+              }
+            }
+          }
+
+          return Center(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(maxWidth: maxW),
+              child: ListView(
+                padding: EdgeInsets.fromLTRB(pad, 12, pad, 24),
+                children: [
+                  // Header + Live/Cache Badge + Refresh Action
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              t.newsHeaderTitle,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                color: AppColors.text,
+                                fontSize: isCompact ? 18.5 : 21,
+                                fontWeight: FontWeight.w900,
+                              ),
+                            ),
                         const SizedBox(height: 2),
                         Text(
                           t.newsSubtitle,
@@ -142,12 +214,16 @@ class _NewsScreenState extends State<NewsScreen> {
                                 color: widget.isLive ? AppColors.exact : AppColors.gold,
                               ),
                               const SizedBox(width: 5),
-                              Text(
-                                widget.isLive ? t.newsLiveBadge : t.newsOfflineBadge,
-                                style: TextStyle(
-                                  color: widget.isLive ? AppColors.exact : AppColors.gold,
-                                  fontSize: 10.5,
-                                  fontWeight: FontWeight.w900,
+                              Flexible(
+                                child: Text(
+                                  widget.isLive ? t.newsLiveBadge : t.newsOfflineBadge,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: TextStyle(
+                                    color: widget.isLive ? AppColors.exact : AppColors.gold,
+                                    fontSize: 10.5,
+                                    fontWeight: FontWeight.w900,
+                                  ),
                                 ),
                               ),
                             ],
@@ -263,31 +339,18 @@ class _NewsScreenState extends State<NewsScreen> {
                   article: items.first,
                   lang: widget.lang,
                   fighterById: _fighterById,
+                  wideDesktop: isTwoCol,
                   onTapArticle: () => _openArticleSheet(items.first),
                   onTapFighter: (f) => showTaleOfTapeSheet(context, fighter: f, lang: widget.lang),
                 ),
                 const SizedBox(height: 12),
-
-                // Feed Items + Native Ad Preview after 5th card
-                for (int i = 1; i < items.length; i++) ...[
-                  _CompactNewsCard(
-                    article: items[i],
-                    lang: widget.lang,
-                    fighterById: _fighterById,
-                    onTapArticle: () => _openArticleSheet(items[i]),
-                    onTapFighter: (f) =>
-                        showTaleOfTapeSheet(context, fighter: f, lang: widget.lang),
-                  ),
-                  if (kAdsEnabled && i == 4 && items.length > 5) ...[
-                    const SizedBox(height: 10),
-                    _NativeNewsAdCard(t: t),
-                  ],
-                  const SizedBox(height: 10),
-                ],
+                ...compactCards,
               ],
             ],
           ),
         ),
+      );
+      },
       ),
     );
   }
@@ -340,6 +403,7 @@ class _HeroNewsCard extends StatelessWidget {
   final NewsArticle article;
   final String lang;
   final Map<String, Fighter> fighterById;
+  final bool wideDesktop;
   final VoidCallback onTapArticle;
   final void Function(Fighter) onTapFighter;
 
@@ -347,6 +411,7 @@ class _HeroNewsCard extends StatelessWidget {
     required this.article,
     required this.lang,
     required this.fighterById,
+    this.wideDesktop = false,
     required this.onTapArticle,
     required this.onTapFighter,
   });
@@ -371,52 +436,121 @@ class _HeroNewsCard extends StatelessWidget {
           children: [
             ClipRRect(
               borderRadius: const BorderRadius.vertical(top: Radius.circular(18)),
-              child: AspectRatio(
-                aspectRatio: 16 / 9,
-                child: Stack(
-                  fit: StackFit.expand,
-                  children: [
-                    _NewsImage(imageUrl: article.imageUrl, catColor: catColor),
-                    DecoratedBox(
-                      decoration: BoxDecoration(
-                        gradient: LinearGradient(
-                          begin: Alignment.topCenter,
-                          end: Alignment.bottomCenter,
-                          colors: [
-                            Colors.black.withValues(alpha: 0.15),
-                            Colors.transparent,
-                            Colors.black.withValues(alpha: 0.78),
-                          ],
-                          stops: const [0.0, 0.45, 1.0],
-                        ),
-                      ),
-                    ),
-                    Positioned(
-                      top: 10,
-                      left: 10,
-                      right: 10,
-                      child: Row(
+              child: wideDesktop
+                  ? SizedBox(
+                      height: 290,
+                      child: Stack(
+                        fit: StackFit.expand,
                         children: [
-                          _BadgePill(text: catLabel.toUpperCase(), color: catColor, solid: true),
-                          if (article.isVideo) ...[
-                            const SizedBox(width: 6),
-                            _BadgePill(
-                              text: t.newsVideoTag,
-                              color: AppColors.text,
-                              icon: Icons.play_circle_filled,
+                          _NewsImage(imageUrl: article.imageUrl, catColor: catColor),
+                          DecoratedBox(
+                            decoration: BoxDecoration(
+                              gradient: LinearGradient(
+                                begin: Alignment.topCenter,
+                                end: Alignment.bottomCenter,
+                                colors: [
+                                  Colors.black.withValues(alpha: 0.15),
+                                  Colors.transparent,
+                                  Colors.black.withValues(alpha: 0.78),
+                                ],
+                                stops: const [0.0, 0.45, 1.0],
+                              ),
                             ),
-                          ],
-                          const Spacer(),
-                          _BadgePill(
-                            text: t.relativeTimeLabel(article.publishedAt),
-                            color: AppColors.text,
+                          ),
+                          Positioned(
+                            top: 10,
+                            left: 10,
+                            right: 10,
+                            child: Row(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Expanded(
+                                  child: Wrap(
+                                    spacing: 6,
+                                    runSpacing: 4,
+                                    children: [
+                                      _BadgePill(
+                                        text: catLabel.toUpperCase(),
+                                        color: catColor,
+                                        solid: true,
+                                      ),
+                                      if (article.isVideo)
+                                        _BadgePill(
+                                          text: t.newsVideoTag,
+                                          color: AppColors.text,
+                                          icon: Icons.play_circle_filled,
+                                        ),
+                                    ],
+                                  ),
+                                ),
+                                const SizedBox(width: 6),
+                                _BadgePill(
+                                  text: t.relativeTimeLabel(article.publishedAt),
+                                  color: AppColors.text,
+                                ),
+                              ],
+                            ),
+                          ),
+                        ],
+                      ),
+                    )
+                  : AspectRatio(
+                      aspectRatio: 16 / 9,
+                      child: Stack(
+                        fit: StackFit.expand,
+                        children: [
+                          _NewsImage(imageUrl: article.imageUrl, catColor: catColor),
+                          DecoratedBox(
+                            decoration: BoxDecoration(
+                              gradient: LinearGradient(
+                                begin: Alignment.topCenter,
+                                end: Alignment.bottomCenter,
+                                colors: [
+                                  Colors.black.withValues(alpha: 0.15),
+                                  Colors.transparent,
+                                  Colors.black.withValues(alpha: 0.78),
+                                ],
+                                stops: const [0.0, 0.45, 1.0],
+                              ),
+                            ),
+                          ),
+                          Positioned(
+                            top: 10,
+                            left: 10,
+                            right: 10,
+                            child: Row(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Expanded(
+                                  child: Wrap(
+                                    spacing: 6,
+                                    runSpacing: 4,
+                                    children: [
+                                      _BadgePill(
+                                        text: catLabel.toUpperCase(),
+                                        color: catColor,
+                                        solid: true,
+                                      ),
+                                      if (article.isVideo)
+                                        _BadgePill(
+                                          text: t.newsVideoTag,
+                                          color: AppColors.text,
+                                          icon: Icons.play_circle_filled,
+                                        ),
+                                    ],
+                                  ),
+                                ),
+                                const SizedBox(width: 6),
+                                _BadgePill(
+                                  text: t.relativeTimeLabel(article.publishedAt),
+                                  color: AppColors.text,
+                                ),
+                              ],
+                            ),
                           ),
                         ],
                       ),
                     ),
-                  ],
-                ),
-              ),
             ),
             Padding(
               padding: const EdgeInsets.all(14),
@@ -457,16 +591,21 @@ class _HeroNewsCard extends StatelessWidget {
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Text(
-                        article.author != null && article.author!.isNotEmpty
-                            ? '${article.sourceName} • ${article.author}'
-                            : article.sourceName,
-                        style: const TextStyle(
-                          color: AppColors.textDim,
-                          fontSize: 11,
-                          fontWeight: FontWeight.w700,
+                      Expanded(
+                        child: Text(
+                          article.author != null && article.author!.isNotEmpty
+                              ? '${article.sourceName} • ${article.author}'
+                              : article.sourceName,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            color: AppColors.textDim,
+                            fontSize: 11,
+                            fontWeight: FontWeight.w700,
+                          ),
                         ),
                       ),
+                      const SizedBox(width: 6),
                       const Icon(Icons.chevron_right_rounded, color: AppColors.gold, size: 18),
                     ],
                   ),
@@ -501,11 +640,13 @@ class _CompactNewsCard extends StatelessWidget {
     final catColor = _NewsScreenState._categoryColor(article.category);
     final catLabel = _NewsScreenState._categoryLabel(article.category, t);
 
+    final isCompact = Responsive.width(context) < 380;
+
     return InkWell(
       onTap: onTapArticle,
       borderRadius: BorderRadius.circular(16),
       child: Container(
-        padding: const EdgeInsets.all(12),
+        padding: EdgeInsets.all(isCompact ? 10 : 12),
         decoration: BoxDecoration(
           color: AppColors.surface,
           borderRadius: BorderRadius.circular(16),
@@ -520,31 +661,35 @@ class _CompactNewsCard extends StatelessWidget {
                 ClipRRect(
                   borderRadius: BorderRadius.circular(11),
                   child: SizedBox(
-                    width: 96,
-                    height: 76,
+                    width: isCompact ? 80 : 96,
+                    height: isCompact ? 68 : 76,
                     child: _NewsImage(imageUrl: article.imageUrl, catColor: catColor),
                   ),
                 ),
-                const SizedBox(width: 12),
+                SizedBox(width: isCompact ? 10 : 12),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Row(
                         children: [
-                          Container(
-                            padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
-                            decoration: BoxDecoration(
-                              color: catColor.withValues(alpha: 0.16),
-                              borderRadius: BorderRadius.circular(6),
-                              border: Border.all(color: catColor.withValues(alpha: 0.5)),
-                            ),
-                            child: Text(
-                              catLabel,
-                              style: TextStyle(
-                                color: catColor,
-                                fontSize: 9.5,
-                                fontWeight: FontWeight.w900,
+                          Flexible(
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+                              decoration: BoxDecoration(
+                                color: catColor.withValues(alpha: 0.16),
+                                borderRadius: BorderRadius.circular(6),
+                                border: Border.all(color: catColor.withValues(alpha: 0.5)),
+                              ),
+                              child: Text(
+                                catLabel,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(
+                                  color: catColor,
+                                  fontSize: 9.5,
+                                  fontWeight: FontWeight.w900,
+                                ),
                               ),
                             ),
                           ),
@@ -556,7 +701,7 @@ class _CompactNewsCard extends StatelessWidget {
                               color: AppColors.textMuted,
                             ),
                           ],
-                          const Spacer(),
+                          const SizedBox(width: 6),
                           Text(
                             t.relativeTimeLabel(article.publishedAt),
                             style: const TextStyle(

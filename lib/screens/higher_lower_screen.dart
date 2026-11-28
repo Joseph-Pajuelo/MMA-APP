@@ -8,6 +8,7 @@ import '../engine/higher_lower_engine.dart';
 import '../i18n/app_strings.dart';
 import '../models/fighter.dart';
 import '../theme/app_colors.dart';
+import '../utils/responsive.dart';
 import '../widgets/confetti_overlay.dart';
 import '../widgets/country_badge.dart';
 import '../widgets/fighter_avatar.dart';
@@ -222,122 +223,210 @@ class _HigherLowerScreenState extends State<HigherLowerScreen> {
 
     return ConfettiOverlay(
       controller: _confetti,
-      child: SingleChildScrollView(
-        controller: _scrollController,
-        padding: const EdgeInsets.fromLTRB(16, 10, 16, 24),
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 600),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                // Top bar
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    TextButton.icon(
-                      onPressed: widget.onBack,
-                      icon: const Icon(Icons.chevron_left, color: AppColors.text),
-                      label: Text(
-                        t.back,
-                        style: const TextStyle(color: AppColors.text, fontWeight: FontWeight.w800),
-                      ),
-                    ),
-                    Row(
-                      children: [
-                        _scoreChip(
-                          Icons.local_fire_department_rounded,
-                          AppColors.primaryBright,
-                          '${t.currentStreak}: $_streak',
-                          AppColors.borderLight,
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final w = constraints.maxWidth;
+          final pad = Responsive.horizontalPadding(w);
+          final sideBySide = w >= 780;
+          final maxW = sideBySide ? 980.0 : 620.0;
+
+          final redCard = ShakeWidget(
+            key: ValueKey('corner_a_${a.id}_$_roundSeed'),
+            shake: _state == _DuelState.wrong && _chosenId == a.id,
+            child: _DuelChoiceCard(
+              fighter: a,
+              metric: metric,
+              lang: widget.lang,
+              cornerLabel: t.redCornerLabel,
+              cornerColor: AppColors.primary,
+              revealed: revealed,
+              value: valA,
+              unit: unit,
+              barRatio: _computeBarRatio(valA, maxVal, minVal, metric.lowerWins),
+              isWinner: revealed && _winnerId == a.id,
+              isPickedWrong: _state == _DuelState.wrong && _chosenId == a.id,
+              buttonColor: AppColors.primary,
+              onChoose: _state == _DuelState.idle ? () => _pickFighter(a) : null,
+            ),
+          );
+
+          final blueCard = ShakeWidget(
+            key: ValueKey('corner_b_${b.id}_$_roundSeed'),
+            shake: _state == _DuelState.wrong && _chosenId == b.id,
+            child: _DuelChoiceCard(
+              fighter: b,
+              metric: metric,
+              lang: widget.lang,
+              cornerLabel: t.blueCornerLabel,
+              cornerColor: AppColors.blueCorner,
+              revealed: revealed,
+              value: valB,
+              unit: unit,
+              barRatio: _computeBarRatio(valB, maxVal, minVal, metric.lowerWins),
+              isWinner: revealed && _winnerId == b.id,
+              isPickedWrong: _state == _DuelState.wrong && _chosenId == b.id,
+              buttonColor: AppColors.blueCorner,
+              onChoose: _state == _DuelState.idle ? () => _pickFighter(b) : null,
+            ),
+          );
+
+          final vsCircle = AnimatedContainer(
+            duration: const Duration(milliseconds: 220),
+            margin: const EdgeInsets.symmetric(horizontal: 12),
+            width: 44,
+            height: 44,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: _state == _DuelState.correct
+                  ? AppColors.exact
+                  : _state == _DuelState.wrong
+                      ? AppColors.danger
+                      : AppColors.surfaceElevated,
+              border: Border.all(color: AppColors.borderLight, width: 1.5),
+            ),
+            alignment: Alignment.center,
+            child: _state == _DuelState.correct
+                ? const Icon(Icons.check_rounded, color: AppColors.text, size: 22)
+                : _state == _DuelState.wrong
+                    ? const Icon(Icons.close_rounded, color: AppColors.text, size: 22)
+                    : Text(
+                        t.vs,
+                        style: const TextStyle(
+                          color: AppColors.text,
+                          fontSize: 14,
+                          fontWeight: FontWeight.w900,
                         ),
-                        const SizedBox(width: 8),
-                        _scoreChip(
-                          Icons.emoji_events_rounded,
-                          AppColors.gold,
-                          '${math.max(widget.bestStreak, _streak)}',
-                          AppColors.gold.withValues(alpha: 0.65),
-                          textColor: AppColors.gold,
+                      ),
+          );
+
+          return SingleChildScrollView(
+            controller: _scrollController,
+            padding: EdgeInsets.fromLTRB(pad, 10, pad, 24),
+            child: Center(
+              child: ConstrainedBox(
+                constraints: BoxConstraints(maxWidth: maxW),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    // Top bar
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        TextButton.icon(
+                          onPressed: widget.onBack,
+                          icon: const Icon(Icons.chevron_left, color: AppColors.text),
+                          label: Text(
+                            t.back,
+                            style: const TextStyle(color: AppColors.text, fontWeight: FontWeight.w800),
+                          ),
+                        ),
+                        Flexible(
+                          child: Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Flexible(
+                                child: _scoreChip(
+                                  Icons.local_fire_department_rounded,
+                                  AppColors.primaryBright,
+                                  '${t.currentStreak}: $_streak',
+                                  AppColors.borderLight,
+                                ),
+                              ),
+                              const SizedBox(width: 8),
+                              _scoreChip(
+                                Icons.emoji_events_rounded,
+                                AppColors.gold,
+                                '${math.max(widget.bestStreak, _streak)}',
+                                AppColors.gold.withValues(alpha: 0.65),
+                                textColor: AppColors.gold,
+                              ),
+                            ],
+                          ),
                         ),
                       ],
                     ),
-                  ],
-                ),
-                const SizedBox(height: 6),
+                    const SizedBox(height: 6),
 
-                // Difficulty Progression Strip
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
-                  decoration: BoxDecoration(
-                    color: AppColors.surface,
-                    borderRadius: BorderRadius.circular(14),
-                    border: Border.all(color: _difficultyColor(currentDiff).withValues(alpha: 0.45)),
-                  ),
-                  child: Column(
-                    children: [
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    // Difficulty Progression Strip
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+                      decoration: BoxDecoration(
+                        color: AppColors.surface,
+                        borderRadius: BorderRadius.circular(14),
+                        border: Border.all(color: _difficultyColor(currentDiff).withValues(alpha: 0.45)),
+                      ),
+                      child: Column(
                         children: [
                           Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
-                              Icon(
-                                Icons.military_tech_rounded,
-                                size: 15,
-                                color: _difficultyColor(currentDiff),
+                              Expanded(
+                                child: Row(
+                                  children: [
+                                    Icon(
+                                      Icons.military_tech_rounded,
+                                      size: 15,
+                                      color: _difficultyColor(currentDiff),
+                                    ),
+                                    const SizedBox(width: 6),
+                                    Expanded(
+                                      child: Text(
+                                        t.duelDifficultyLabel(levelNum),
+                                        maxLines: 1,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: TextStyle(
+                                          color: _difficultyColor(currentDiff),
+                                          fontSize: 11.5,
+                                          fontWeight: FontWeight.w900,
+                                          letterSpacing: 0.6,
+                                        ),
+                                      ),
+                                    ),
+                                  ],
+                                ),
                               ),
-                              const SizedBox(width: 6),
+                              const SizedBox(width: 8),
                               Text(
-                                t.duelDifficultyLabel(levelNum),
-                                style: TextStyle(
-                                  color: _difficultyColor(currentDiff),
-                                  fontSize: 11.5,
-                                  fontWeight: FontWeight.w900,
-                                  letterSpacing: 0.6,
+                                levelNum < 4
+                                    ? '${_streak - prevThreshold}/${nextThreshold - prevThreshold}'
+                                    : 'MAX',
+                                style: const TextStyle(
+                                  color: AppColors.textMuted,
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.w800,
                                 ),
                               ),
                             ],
                           ),
-                          Text(
-                            levelNum < 4
-                                ? '${_streak - prevThreshold}/${nextThreshold - prevThreshold}'
-                                : 'MAX',
-                            style: const TextStyle(
-                              color: AppColors.textMuted,
-                              fontSize: 11,
-                              fontWeight: FontWeight.w800,
+                          const SizedBox(height: 6),
+                          ClipRRect(
+                            borderRadius: BorderRadius.circular(4),
+                            child: LinearProgressIndicator(
+                              value: levelNum == 4 ? 1.0 : levelProgress,
+                              minHeight: 5,
+                              backgroundColor: AppColors.bg,
+                              valueColor: AlwaysStoppedAnimation<Color>(
+                                _difficultyColor(currentDiff),
+                              ),
                             ),
                           ),
                         ],
                       ),
-                      const SizedBox(height: 6),
-                      ClipRRect(
-                        borderRadius: BorderRadius.circular(4),
-                        child: LinearProgressIndicator(
-                          value: levelNum == 4 ? 1.0 : levelProgress,
-                          minHeight: 5,
-                          backgroundColor: AppColors.bg,
-                          valueColor: AlwaysStoppedAnimation<Color>(
-                            _difficultyColor(currentDiff),
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-
-                if (_justLeveledUp && _state == _DuelState.correct) ...[
-                  const SizedBox(height: 8),
-                  Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-                    decoration: BoxDecoration(
-                      color: AppColors.gold.withValues(alpha: 0.18),
-                      borderRadius: BorderRadius.circular(12),
-                      border: Border.all(color: AppColors.gold),
                     ),
-                    child: Row(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        const Icon(Icons.upgrade_rounded, color: AppColors.gold, size: 18),
+
+                    if (_justLeveledUp && _state == _DuelState.correct) ...[
+                      const SizedBox(height: 8),
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                        decoration: BoxDecoration(
+                          color: AppColors.gold.withValues(alpha: 0.18),
+                          borderRadius: BorderRadius.circular(12),
+                          border: Border.all(color: AppColors.gold),
+                        ),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            const Icon(Icons.upgrade_rounded, color: AppColors.gold, size: 18),
                         const SizedBox(width: 6),
                         Text(
                           t.levelUpBanner(levelNum),
@@ -466,104 +555,59 @@ class _HigherLowerScreenState extends State<HigherLowerScreen> {
                       ),
                       const SizedBox(height: 14),
 
-                      // Red Corner Card (Fighter A)
-                      ShakeWidget(
-                        key: ValueKey('corner_a_${a.id}_$_roundSeed'),
-                        shake: _state == _DuelState.wrong && _chosenId == a.id,
-                        child: _DuelChoiceCard(
-                          fighter: a,
-                          metric: metric,
-                          lang: widget.lang,
-                          cornerLabel: t.redCornerLabel,
-                          cornerColor: AppColors.primary,
-                          revealed: revealed,
-                          value: valA,
-                          unit: unit,
-                          barRatio: _computeBarRatio(valA, maxVal, minVal, metric.lowerWins),
-                          isWinner: revealed && _winnerId == a.id,
-                          isPickedWrong: _state == _DuelState.wrong && _chosenId == a.id,
-                          buttonColor: AppColors.primary,
-                          onChoose: _state == _DuelState.idle ? () => _pickFighter(a) : null,
+                      if (sideBySide)
+                        IntrinsicHeight(
+                          child: Row(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              Expanded(child: redCard),
+                              Center(child: vsCircle),
+                              Expanded(child: blueCard),
+                            ],
+                          ),
+                        )
+                      else ...[
+                        redCard,
+                        Padding(
+                          padding: const EdgeInsets.symmetric(vertical: 8),
+                          child: Row(
+                            children: [
+                              const Expanded(child: Divider(color: AppColors.border)),
+                              vsCircle,
+                              const Expanded(child: Divider(color: AppColors.border)),
+                            ],
+                          ),
                         ),
-                      ),
-
-                      // VS Divider
-                      Padding(
-                        padding: const EdgeInsets.symmetric(vertical: 8),
-                        child: Row(
-                          children: [
-                            const Expanded(child: Divider(color: AppColors.border)),
-                            AnimatedContainer(
-                              duration: const Duration(milliseconds: 220),
-                              margin: const EdgeInsets.symmetric(horizontal: 12),
-                              width: 44,
-                              height: 44,
-                              decoration: BoxDecoration(
-                                shape: BoxShape.circle,
-                                color: _state == _DuelState.correct
-                                    ? AppColors.exact
-                                    : _state == _DuelState.wrong
-                                        ? AppColors.danger
-                                        : AppColors.surfaceElevated,
-                                border: Border.all(color: AppColors.borderLight, width: 1.5),
-                              ),
-                              alignment: Alignment.center,
-                              child: _state == _DuelState.correct
-                                  ? const Icon(Icons.check_rounded, color: AppColors.text, size: 22)
-                                  : _state == _DuelState.wrong
-                                      ? const Icon(Icons.close_rounded, color: AppColors.text, size: 22)
-                                      : Text(
-                                          t.vs,
-                                          style: const TextStyle(
-                                            color: AppColors.text,
-                                            fontSize: 14,
-                                            fontWeight: FontWeight.w900,
-                                          ),
-                                        ),
-                            ),
-                            const Expanded(child: Divider(color: AppColors.border)),
-                          ],
-                        ),
-                      ),
-
-                      // Blue Corner Card (Fighter B)
-                      ShakeWidget(
-                        key: ValueKey('corner_b_${b.id}_$_roundSeed'),
-                        shake: _state == _DuelState.wrong && _chosenId == b.id,
-                        child: _DuelChoiceCard(
-                          fighter: b,
-                          metric: metric,
-                          lang: widget.lang,
-                          cornerLabel: t.blueCornerLabel,
-                          cornerColor: AppColors.blueCorner,
-                          revealed: revealed,
-                          value: valB,
-                          unit: unit,
-                          barRatio: _computeBarRatio(valB, maxVal, minVal, metric.lowerWins),
-                          isWinner: revealed && _winnerId == b.id,
-                          isPickedWrong: _state == _DuelState.wrong && _chosenId == b.id,
-                          buttonColor: AppColors.blueCorner,
-                          onChoose: _state == _DuelState.idle ? () => _pickFighter(b) : null,
-                        ),
-                      ),
+                        blueCard,
+                      ],
                     ],
                   ),
                 ),
 
                 if (_state == _DuelState.correct) ...[
                   const SizedBox(height: 12),
-                  ElevatedButton.icon(
+                  ElevatedButton(
                     style: ElevatedButton.styleFrom(
                       backgroundColor: AppColors.exact,
                       foregroundColor: AppColors.bg,
-                      padding: const EdgeInsets.symmetric(vertical: 13),
+                      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
                     ),
                     onPressed: _loadNextDuel,
-                    icon: const Icon(Icons.arrow_forward_rounded),
-                    label: Text(
-                      t.nextDuelNow,
-                      style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w900),
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        const Icon(Icons.arrow_forward_rounded),
+                        const SizedBox(width: 8),
+                        Flexible(
+                          child: Text(
+                            t.nextDuelNow,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w900),
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                 ],
@@ -603,7 +647,7 @@ class _HigherLowerScreenState extends State<HigherLowerScreen> {
                           SizedBox(
                             width: double.infinity,
                             height: 50,
-                            child: ElevatedButton.icon(
+                            child: ElevatedButton(
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: AppColors.gold,
                                 foregroundColor: AppColors.bg,
@@ -612,10 +656,20 @@ class _HigherLowerScreenState extends State<HigherLowerScreen> {
                                 ),
                               ),
                               onPressed: _handleSaveStreak,
-                              icon: const Icon(Icons.play_circle_filled),
-                              label: Text(
-                                t.saveStreakAd,
-                                style: const TextStyle(fontWeight: FontWeight.w900),
+                              child: Row(
+                                mainAxisAlignment: MainAxisAlignment.center,
+                                children: [
+                                  const Icon(Icons.play_circle_filled),
+                                  const SizedBox(width: 8),
+                                  Flexible(
+                                    child: Text(
+                                      t.saveStreakAd,
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: const TextStyle(fontWeight: FontWeight.w900),
+                                    ),
+                                  ),
+                                ],
                               ),
                             ),
                           ),
@@ -648,6 +702,8 @@ class _HigherLowerScreenState extends State<HigherLowerScreen> {
             ),
           ),
         ),
+      );
+      },
       ),
     );
   }
@@ -684,9 +740,13 @@ class _HigherLowerScreenState extends State<HigherLowerScreen> {
         children: [
           Icon(icon, size: 14, color: iconColor),
           const SizedBox(width: 5),
-          Text(
-            text,
-            style: TextStyle(color: textColor, fontSize: 12, fontWeight: FontWeight.w800),
+          Flexible(
+            child: Text(
+              text,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(color: textColor, fontSize: 12, fontWeight: FontWeight.w800),
+            ),
           ),
         ],
       ),
@@ -767,6 +827,7 @@ class _DuelChoiceCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = AppStrings(lang);
+    final isCompact = Responsive.width(context) < 380;
     final borderColor = isWinner
         ? AppColors.exact
         : isPickedWrong
@@ -796,15 +857,15 @@ class _DuelChoiceCard extends StatelessWidget {
             children: [
               FighterAvatar(
                 fighter: fighter,
-                size: 88,
-                width: 88,
-                height: 118,
-                borderRadius: 18,
+                size: isCompact ? 62 : 84,
+                width: isCompact ? 62 : 84,
+                height: isCompact ? 82 : 114,
+                borderRadius: isCompact ? 14 : 18,
                 mode: FighterAvatarMode.stanceCard,
                 showChampionBadge: true,
                 showRankBadge: true,
               ),
-              const SizedBox(width: 14),
+              SizedBox(width: isCompact ? 10 : 14),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -872,10 +933,13 @@ class _DuelChoiceCard extends StatelessWidget {
                   ],
                 ),
               ),
-              const SizedBox(width: 10),
+              SizedBox(width: isCompact ? 6 : 10),
               Container(
-                constraints: const BoxConstraints(minWidth: 82),
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 10),
+                constraints: BoxConstraints(minWidth: isCompact ? 68 : 82),
+                padding: EdgeInsets.symmetric(
+                  horizontal: isCompact ? 7 : 10,
+                  vertical: isCompact ? 8 : 10,
+                ),
                 decoration: BoxDecoration(
                   color: revealed ? statColor.withValues(alpha: 0.16) : AppColors.bg,
                   borderRadius: BorderRadius.circular(14),
@@ -942,24 +1006,33 @@ class _DuelChoiceCard extends StatelessWidget {
             SizedBox(
               width: double.infinity,
               height: 48,
-              child: ElevatedButton.icon(
+              child: ElevatedButton(
                 style: ElevatedButton.styleFrom(
                   backgroundColor: buttonColor,
                   foregroundColor: AppColors.text,
                   elevation: 0,
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(13)),
                 ),
                 onPressed: onChoose,
-                icon: const Icon(Icons.touch_app_rounded, size: 18),
-                label: Text(
-                  t.pickFighterLabel(fighter.name),
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: const TextStyle(
-                    fontSize: 13.5,
-                    fontWeight: FontWeight.w900,
-                    letterSpacing: 0.4,
-                  ),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    const Icon(Icons.touch_app_rounded, size: 18),
+                    const SizedBox(width: 8),
+                    Flexible(
+                      child: Text(
+                        t.pickFighterLabel(fighter.name),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          fontSize: 13.5,
+                          fontWeight: FontWeight.w900,
+                          letterSpacing: 0.4,
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
               ),
             )

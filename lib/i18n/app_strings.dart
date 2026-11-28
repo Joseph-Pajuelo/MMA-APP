@@ -285,8 +285,8 @@ class AppStrings {
         'Fighter news, retirements, injuries, matchups & live MMA results.',
       );
   String get newsLiveBadge => _tr(
-        'En vivo • ESPN Deportes',
-        'Ao vivo • ESPN Brasil',
+        'En vivo • ESPN MMA',
+        'Ao vivo • ESPN MMA',
         'Live • ESPN MMA',
       );
   String get newsOfflineBadge => _tr(

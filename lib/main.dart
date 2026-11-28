@@ -18,6 +18,7 @@ import 'screens/roster_screen.dart';
 import 'services/news_service.dart';
 import 'storage/progress_store.dart';
 import 'theme/app_colors.dart';
+import 'utils/responsive.dart';
 import 'widgets/ad_banner.dart';
 import 'widgets/ad_simulation_dialog.dart';
 import 'widgets/octagon_backdrop.dart';
@@ -189,7 +190,31 @@ class _OctaPlayShellState extends State<_OctaPlayShell> {
       ..._fighters.where((f) => !f.image.hasAsset && f.isCurrentChampion),
     ].take(18).toList();
     final isTopLevelTab = _route == AppRoute.home;
+    final screenW = Responsive.width(context);
+    final useRail = isTopLevelTab && Responsive.useRail(screenW);
+    final extendedRail = screenW >= 1140;
+    final compactNav = screenW < 360;
     final viewKey = ValueKey('${_route.name}_$_tabIndex');
+
+    final animatedBody = AnimatedSwitcher(
+      duration: const Duration(milliseconds: 280),
+      switchInCurve: Curves.easeOutCubic,
+      switchOutCurve: Curves.easeInCubic,
+      transitionBuilder: (child, anim) {
+        final offset = Tween<Offset>(
+          begin: const Offset(0.04, 0),
+          end: Offset.zero,
+        ).animate(anim);
+        return FadeTransition(
+          opacity: anim,
+          child: SlideTransition(position: offset, child: child),
+        );
+      },
+      child: KeyedSubtree(
+        key: viewKey,
+        child: _buildBody(featured),
+      ),
+    );
 
     return Scaffold(
       backgroundColor: AppColors.bg,
@@ -198,27 +223,55 @@ class _OctaPlayShellState extends State<_OctaPlayShell> {
           child: Column(
             children: [
               Expanded(
-                child: AnimatedSwitcher(
-                  duration: const Duration(milliseconds: 280),
-                  switchInCurve: Curves.easeOutCubic,
-                  switchOutCurve: Curves.easeInCubic,
-                  transitionBuilder: (child, anim) {
-                    final offset = Tween<Offset>(
-                      begin: const Offset(0.04, 0),
-                      end: Offset.zero,
-                    ).animate(anim);
-                    return FadeTransition(
-                      opacity: anim,
-                      child: SlideTransition(position: offset, child: child),
-                    );
-                  },
-                  child: KeyedSubtree(
-                    key: viewKey,
-                    child: _buildBody(featured),
-                  ),
-                ),
+                child: useRail
+                    ? Row(
+                        children: [
+                          NavigationRail(
+                            extended: extendedRail,
+                            backgroundColor: AppColors.surface,
+                            indicatorColor: AppColors.primary.withValues(alpha: 0.24),
+                            selectedIndex: _tabIndex,
+                            onDestinationSelected: (idx) => setState(() => _tabIndex = idx),
+                            selectedLabelTextStyle: const TextStyle(
+                              color: AppColors.text,
+                              fontSize: 12.5,
+                              fontWeight: FontWeight.w800,
+                            ),
+                            unselectedLabelTextStyle: const TextStyle(
+                              color: AppColors.textMuted,
+                              fontSize: 12,
+                              fontWeight: FontWeight.w600,
+                            ),
+                            destinations: [
+                              NavigationRailDestination(
+                                icon: const Icon(Icons.sports_mma_outlined, color: AppColors.textMuted),
+                                selectedIcon: const Icon(Icons.sports_mma, color: AppColors.primaryBright),
+                                label: Text(t.tabGames),
+                              ),
+                              NavigationRailDestination(
+                                icon: const Icon(Icons.analytics_outlined, color: AppColors.textMuted),
+                                selectedIcon: const Icon(Icons.analytics, color: AppColors.gold),
+                                label: Text(t.tabCards),
+                              ),
+                              NavigationRailDestination(
+                                icon: const Icon(Icons.newspaper_outlined, color: AppColors.textMuted),
+                                selectedIcon: const Icon(Icons.newspaper, color: AppColors.primaryBright),
+                                label: Text(t.tabNews),
+                              ),
+                              NavigationRailDestination(
+                                icon: const Icon(Icons.groups_outlined, color: AppColors.textMuted),
+                                selectedIcon: const Icon(Icons.groups, color: AppColors.cyan),
+                                label: Text(t.tabRoster),
+                              ),
+                            ],
+                          ),
+                          const VerticalDivider(width: 1, thickness: 1, color: AppColors.border),
+                          Expanded(child: animatedBody),
+                        ],
+                      )
+                    : animatedBody,
               ),
-              if (isTopLevelTab)
+              if (isTopLevelTab && !useRail)
                 Container(
                   decoration: const BoxDecoration(
                     color: AppColors.surface,
@@ -232,13 +285,14 @@ class _OctaPlayShellState extends State<_OctaPlayShell> {
                         final active = states.contains(WidgetState.selected);
                         return TextStyle(
                           color: active ? AppColors.text : AppColors.textMuted,
-                          fontSize: 11.5,
+                          fontSize: compactNav ? 10.5 : 11.5,
                           fontWeight: active ? FontWeight.w800 : FontWeight.w600,
                         );
                       }),
                     ),
                     child: NavigationBar(
                       height: 60,
+                      labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
                       selectedIndex: _tabIndex,
                       onDestinationSelected: (idx) => setState(() => _tabIndex = idx),
                       destinations: [

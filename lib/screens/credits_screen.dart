@@ -4,6 +4,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../i18n/app_strings.dart';
 import '../models/fighter.dart';
 import '../theme/app_colors.dart';
+import '../utils/responsive.dart';
 
 class CreditsScreen extends StatelessWidget {
   final List<AttributionEntry> attributions;
@@ -21,12 +22,18 @@ class CreditsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = AppStrings(lang);
 
-    return SingleChildScrollView(
-      padding: const EdgeInsets.fromLTRB(16, 10, 16, 28),
-      child: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 600),
-          child: Column(
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final w = constraints.maxWidth;
+        final pad = Responsive.horizontalPadding(w);
+        final maxW = Responsive.contentMaxWidth(w, maxDesktop: 760);
+
+        return SingleChildScrollView(
+          padding: EdgeInsets.fromLTRB(pad, 10, pad, 28),
+          child: Center(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(maxWidth: maxW),
+              child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               Align(
@@ -175,6 +182,8 @@ class CreditsScreen extends StatelessWidget {
           ),
         ),
       ),
+    );
+      },
     );
   }
 }

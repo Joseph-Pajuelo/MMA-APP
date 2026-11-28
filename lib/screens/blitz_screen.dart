@@ -8,6 +8,7 @@ import '../engine/blitz_engine.dart';
 import '../i18n/app_strings.dart';
 import '../models/fighter.dart';
 import '../theme/app_colors.dart';
+import '../utils/responsive.dart';
 import '../widgets/confetti_overlay.dart';
 import '../widgets/country_badge.dart';
 import '../widgets/fighter_avatar.dart';
@@ -202,50 +203,64 @@ class _BlitzScreenState extends State<BlitzScreen> {
 
     return ConfettiOverlay(
       controller: _confetti,
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(16, 10, 16, 24),
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 560),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final w = constraints.maxWidth;
+          final pad = Responsive.horizontalPadding(w);
+          final isWide = w >= 740;
+          final isCompact = w < 380;
+          final maxW = isWide ? 860.0 : 560.0;
+
+          return SingleChildScrollView(
+            padding: EdgeInsets.fromLTRB(pad, 10, pad, 24),
+            child: Center(
+              child: ConstrainedBox(
+                constraints: BoxConstraints(maxWidth: maxW),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    TextButton.icon(
-                      onPressed: widget.onBack,
-                      icon: const Icon(Icons.chevron_left, color: AppColors.text),
-                      label: Text(
-                        t.back,
-                        style: const TextStyle(color: AppColors.text, fontWeight: FontWeight.w800),
-                      ),
-                    ),
-                    Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-                      decoration: BoxDecoration(
-                        color: AppColors.surface,
-                        borderRadius: BorderRadius.circular(10),
-                        border: Border.all(color: AppColors.purple.withValues(alpha: 0.6)),
-                      ),
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          const Icon(Icons.bolt_rounded, size: 14, color: AppColors.purple),
-                          const SizedBox(width: 4),
-                          Text(
-                            '${t.bestBlitz}: ${math.max(widget.bestScore, _score)}',
-                            style: const TextStyle(
-                              color: AppColors.purple,
-                              fontSize: 12,
-                              fontWeight: FontWeight.w800,
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        TextButton.icon(
+                          onPressed: widget.onBack,
+                          icon: const Icon(Icons.chevron_left, color: AppColors.text),
+                          label: Text(
+                            t.back,
+                            style: const TextStyle(color: AppColors.text, fontWeight: FontWeight.w800),
+                          ),
+                        ),
+                        Flexible(
+                          child: Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                            decoration: BoxDecoration(
+                              color: AppColors.surface,
+                              borderRadius: BorderRadius.circular(10),
+                              border: Border.all(color: AppColors.purple.withValues(alpha: 0.6)),
+                            ),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                const Icon(Icons.bolt_rounded, size: 14, color: AppColors.purple),
+                                const SizedBox(width: 4),
+                                Flexible(
+                                  child: Text(
+                                    '${t.bestBlitz}: ${math.max(widget.bestScore, _score)}',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: const TextStyle(
+                                      color: AppColors.purple,
+                                      fontSize: 12,
+                                      fontWeight: FontWeight.w800,
+                                    ),
+                                  ),
+                                ),
+                              ],
                             ),
                           ),
-                        ],
-                      ),
+                        ),
+                      ],
                     ),
-                  ],
-                ),
                 const SizedBox(height: 12),
 
                 if (_phase == _BlitzPhase.ready)
@@ -409,15 +424,19 @@ class _BlitzScreenState extends State<BlitzScreen> {
                         ),
                         const SizedBox(height: 12),
 
-                        // 2x2 Visual Fighter Grid with Highlight & Shake
-                        GridView.count(
-                          crossAxisCount: 2,
+                        // Responsive 2x2 (mobile) or 4x1 (tablet/desktop) Visual Fighter Grid
+                        GridView.builder(
                           shrinkWrap: true,
                           physics: const NeverScrollableScrollPhysics(),
-                          crossAxisSpacing: 10,
-                          mainAxisSpacing: 10,
-                          childAspectRatio: 1.0,
-                          children: _question.options.map((opt) {
+                          itemCount: _question.options.length,
+                          gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                            crossAxisCount: isWide ? 4 : 2,
+                            mainAxisExtent: isCompact ? 156 : 172,
+                            crossAxisSpacing: 10,
+                            mainAxisSpacing: 10,
+                          ),
+                          itemBuilder: (_, idx) {
+                            final opt = _question.options[idx];
                             final isSelected = _selectedOptionId == opt.id;
                             final isCorrect = opt.id == _question.correctFighterId;
                             final isRevealed = _selectedOptionId != null;
@@ -444,7 +463,7 @@ class _BlitzScreenState extends State<BlitzScreen> {
                                   borderRadius: BorderRadius.circular(18),
                                   child: AnimatedContainer(
                                     duration: const Duration(milliseconds: 180),
-                                    padding: const EdgeInsets.all(10),
+                                    padding: EdgeInsets.all(isCompact ? 8 : 10),
                                     decoration: BoxDecoration(
                                       color: bg,
                                       borderRadius: BorderRadius.circular(18),
@@ -467,21 +486,22 @@ class _BlitzScreenState extends State<BlitzScreen> {
                                         Center(
                                           child: Column(
                                             mainAxisAlignment: MainAxisAlignment.center,
+                                            mainAxisSize: MainAxisSize.min,
                                             children: [
                                               FighterAvatar(
                                                 fighter: opt,
-                                                size: 66,
+                                                size: isCompact ? 54 : 64,
                                                 borderRadius: 16,
                                               ),
-                                              const SizedBox(height: 8),
+                                              const SizedBox(height: 6),
                                               Text(
                                                 opt.name,
                                                 maxLines: 1,
                                                 overflow: TextOverflow.ellipsis,
                                                 textAlign: TextAlign.center,
-                                                style: const TextStyle(
+                                                style: TextStyle(
                                                   color: AppColors.text,
-                                                  fontSize: 13,
+                                                  fontSize: isCompact ? 12 : 13,
                                                   fontWeight: FontWeight.w800,
                                                 ),
                                               ),
@@ -576,7 +596,7 @@ class _BlitzScreenState extends State<BlitzScreen> {
                                 ),
                               ),
                             );
-                          }).toList(),
+                          },
                         ),
                       ],
                     ),
@@ -663,6 +683,8 @@ class _BlitzScreenState extends State<BlitzScreen> {
             ),
           ),
         ),
+      );
+      },
       ),
     );
   }

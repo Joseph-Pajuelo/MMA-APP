@@ -29,12 +29,14 @@ class _TaleOfTapeSheet extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = AppStrings(lang);
-    final maxH = MediaQuery.of(context).size.height * 0.88;
+    final screenSize = MediaQuery.sizeOf(context);
+    final maxH = screenSize.height * 0.88;
+    final isCompact = screenSize.width < 380;
 
     return Center(
       heightFactor: 1,
       child: ConstrainedBox(
-        constraints: BoxConstraints(maxWidth: 600, maxHeight: maxH),
+        constraints: BoxConstraints(maxWidth: 640, maxHeight: maxH),
         child: Container(
           decoration: const BoxDecoration(
             color: AppColors.surface,
@@ -42,7 +44,7 @@ class _TaleOfTapeSheet extends StatelessWidget {
             border: Border(top: BorderSide(color: AppColors.borderLight)),
           ),
           child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(20, 12, 20, 28),
+            padding: EdgeInsets.fromLTRB(isCompact ? 14 : 20, 12, isCompact ? 14 : 20, 28),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
@@ -74,15 +76,15 @@ class _TaleOfTapeSheet extends StatelessWidget {
                   children: [
                     FighterAvatar(
                       fighter: fighter,
-                      size: 102,
-                      width: 102,
-                      height: 138,
+                      size: isCompact ? 78 : 102,
+                      width: isCompact ? 78 : 102,
+                      height: isCompact ? 104 : 138,
                       borderRadius: 20,
                       mode: FighterAvatarMode.stanceCard,
                       showChampionBadge: true,
                       showRankBadge: true,
                     ),
-                    const SizedBox(width: 16),
+                    SizedBox(width: isCompact ? 12 : 16),
                     Expanded(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
@@ -99,9 +101,9 @@ class _TaleOfTapeSheet extends StatelessWidget {
                           const SizedBox(height: 4),
                           Text(
                             fighter.name,
-                            style: const TextStyle(
+                            style: TextStyle(
                               color: AppColors.text,
-                              fontSize: 22,
+                              fontSize: isCompact ? 18.5 : 22,
                               fontWeight: FontWeight.w900,
                             ),
                           ),

@@ -5,10 +5,14 @@ import 'package:material_ui/material_ui.dart';
 import 'package:octaplay/main.dart';
 import 'package:octaplay/models/fight_card.dart';
 import 'package:octaplay/models/fighter.dart';
+import 'package:octaplay/screens/blitz_screen.dart';
 import 'package:octaplay/screens/fight_cards_screen.dart';
 import 'package:octaplay/screens/higher_lower_screen.dart';
+import 'package:octaplay/screens/home_screen.dart';
 import 'package:octaplay/screens/news_screen.dart';
+import 'package:octaplay/screens/roster_screen.dart';
 import 'package:octaplay/services/news_service.dart';
+import 'package:octaplay/storage/progress_store.dart';
 import 'package:octaplay/widgets/language_selector_button.dart';
 
 void main() {
@@ -86,8 +90,25 @@ void main() {
     final fightersRaw = jsonDecode(File('assets/data/fighters.json').readAsStringSync()) as List<dynamic>;
     final fighters = fightersRaw.map((e) => Fighter.fromJson(e as Map<String, dynamic>)).toList();
     final fallbackRaw = jsonDecode(File('assets/data/news_fallback.json').readAsStringSync()) as Map<String, dynamic>;
+    final canonicalList = <dynamic>[
+      {
+        'id': 'test-ortega-retire',
+        'headline': 'Brian Ortega announces retirement after loss to Dan Hooker',
+        'headlineEs': 'Brian Ortega anunció su retiro tras caer ante Dan Hooker',
+        'headlinePt': 'Brian Ortega anuncia aposentadoria após derrota para Dan Hooker',
+        'description': 'Former contender steps away from the Octagon.',
+        'descriptionEs': 'El excampeón interino anunció su retiro del octágono.',
+        'descriptionPt': 'O lutador anunciou sua aposentadoria do octógono.',
+        'published': '2026-11-28T12:00:00Z',
+        'type': 'HeadlineNews',
+        'categories': [
+          {'description': 'Brian Ortega'},
+        ],
+      },
+      ...(fallbackRaw['articles'] as List<dynamic>),
+    ];
     final articles = parseAndDedupeEspnArticles(
-      fallbackRaw['es'] as List<dynamic>,
+      canonicalList,
       lang: 'es',
       fighters: fighters,
     );
@@ -160,5 +181,81 @@ void main() {
     await tester.pumpAndSettle();
     expect(selected, equals('en'));
     expect(find.text('EN'), findsOneWidget);
+  });
+
+  testWidgets('Core screens render without overflow on 320px phone, 390px phone, and 1280px desktop', (WidgetTester tester) async {
+    final fightersRaw = jsonDecode(File('assets/data/fighters.json').readAsStringSync()) as List<dynamic>;
+    final fighters = fightersRaw.map((e) => Fighter.fromJson(e as Map<String, dynamic>)).toList();
+    final cardsRaw = jsonDecode(File('assets/data/upcoming_cards.json').readAsStringSync()) as List<dynamic>;
+    final events = cardsRaw.map((e) => FightEventCard.fromJson(e as Map<String, dynamic>)).toList();
+    final fallbackRaw = jsonDecode(File('assets/data/news_fallback.json').readAsStringSync()) as Map<String, dynamic>;
+    final news = parseAndDedupeEspnArticles(
+      fallbackRaw['articles'] as List<dynamic>,
+      lang: 'pt',
+      fighters: fighters,
+    );
+
+    addTearDown(tester.view.reset);
+
+    for (final viewport in [
+      const Size(320, 640),
+      const Size(390, 844),
+      const Size(1280, 800),
+    ]) {
+      tester.view.physicalSize = viewport;
+      tester.view.devicePixelRatio = 1.0;
+
+      final screens = <Widget>[
+        HomeScreen(
+          lang: 'pt',
+          progress: const ProgressState(language: 'pt', dailyStreak: 4, bestHigherLowerStreak: 9),
+          featuredFighters: fighters.take(8).toList(),
+          latestNews: news.take(2).toList(),
+          rosterCount: fighters.length,
+          onSelectLanguage: (_) {},
+          onToggleSound: () {},
+          onNavigate: (_) {},
+          onOpenCardsTab: () {},
+          onOpenNewsTab: () {},
+          onOpenRosterTab: () {},
+        ),
+        HigherLowerScreen(
+          fighters: fighters,
+          lang: 'pt',
+          bestStreak: 5,
+          onBack: () {},
+          onStreakUpdated: (_, _) {},
+        ),
+        BlitzScreen(
+          fighters: fighters,
+          lang: 'pt',
+          bestScore: 300,
+          onBack: () {},
+          onScoreUpdated: (_, _) {},
+        ),
+        FightCardsScreen(events: events, fighters: fighters, lang: 'pt'),
+        NewsScreen(
+          articles: news,
+          fighters: fighters,
+          lang: 'pt',
+          isLoading: false,
+          isLive: true,
+          lastUpdated: DateTime(2026, 11, 28),
+          onRefresh: () async {},
+          onSelectLanguage: (_) {},
+        ),
+        RosterScreen(fighters: fighters.take(12).toList(), lang: 'pt'),
+      ];
+
+      for (final screen in screens) {
+        await tester.pumpWidget(MaterialApp(home: Scaffold(body: screen)));
+        await tester.pump();
+        expect(
+          tester.takeException(),
+          isNull,
+          reason: 'Unexpected layout overflow on ${screen.runtimeType} at $viewport',
+        );
+      }
+    }
   });
 }

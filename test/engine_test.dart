@@ -233,20 +233,37 @@ void main() {
     test('loads fallback snapshot, deduplicates headlines, classifies personal news, and avoids false Topuria match', () {
       final fallback = jsonDecode(File('assets/data/news_fallback.json').readAsStringSync())
           as Map<String, dynamic>;
-      final esRaw = fallback['es'] as List<dynamic>;
-      final ptRaw = fallback['pt'] as List<dynamic>;
-      final enRaw = fallback['en'] as List<dynamic>;
-      expect(esRaw.length, greaterThanOrEqualTo(10));
-      expect(ptRaw.length, greaterThanOrEqualTo(10));
-      expect(enRaw.length, greaterThanOrEqualTo(10));
+      final rawCanonical = fallback['articles'] as List<dynamic>;
+      expect(rawCanonical.length, greaterThanOrEqualTo(10));
 
-      final ptParsed = parseAndDedupeEspnArticles(ptRaw, lang: 'pt', fighters: fighters);
-      expect(ptParsed, isNotEmpty);
-      expect(ptParsed.first.sourceName, equals('ESPN Brasil'));
+      final enParsed = parseAndDedupeEspnArticles(rawCanonical, lang: 'en', fighters: fighters);
+      final esParsed = parseAndDedupeEspnArticles(rawCanonical, lang: 'es', fighters: fighters);
+      final ptParsed = parseAndDedupeEspnArticles(rawCanonical, lang: 'pt', fighters: fighters);
+
+      expect(esParsed.length, equals(enParsed.length));
+      expect(ptParsed.length, equals(enParsed.length));
+      for (int i = 0; i < enParsed.length; i++) {
+        expect(esParsed[i].id, equals(enParsed[i].id));
+        expect(ptParsed[i].id, equals(enParsed[i].id));
+        expect(esParsed[i].category, equals(enParsed[i].category));
+        expect(ptParsed[i].category, equals(enParsed[i].category));
+        expect(esParsed[i].matchedFighterIds, equals(enParsed[i].matchedFighterIds));
+        expect(ptParsed[i].matchedFighterIds, equals(enParsed[i].matchedFighterIds));
+        expect(esParsed[i].sourceName, equals('ESPN MMA'));
+        expect(ptParsed[i].sourceName, equals('ESPN MMA'));
+      }
+      expect(
+        esParsed.any((e) => e.headline != enParsed[esParsed.indexOf(e)].headline),
+        isTrue,
+      );
+      expect(
+        ptParsed.any((p) => p.headline != enParsed[ptParsed.indexOf(p)].headline),
+        isTrue,
+      );
 
       final ptStrings = const AppStrings('pt');
       expect(ptStrings.tabNews, equals('Notícias'));
-      expect(ptStrings.newsLiveBadge, equals('Ao vivo • ESPN Brasil'));
+      expect(ptStrings.newsLiveBadge, equals('Ao vivo • ESPN MMA'));
       expect(higherLowerMetrics.first.label('pt'), equals('Quem tem mais KOs?'));
       final qPt = generateBlitzQuestion(fighters, rng: Random(12));
       expect(qPt.prompt('pt'), isNotEmpty);

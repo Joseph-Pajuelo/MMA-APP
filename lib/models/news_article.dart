@@ -37,8 +37,8 @@ class NewsArticle {
     required String lang,
     List<Fighter> fighters = const [],
   }) {
-    final headline = (json['headline'] as String? ?? '').trim();
-    final description = (json['description'] as String? ?? '').trim();
+    final baseHeadline = (json['headline'] as String? ?? '').trim();
+    final baseDescription = (json['description'] as String? ?? '').trim();
     final publishedRaw = json['published'] as String? ?? '';
     final publishedAt = DateTime.tryParse(publishedRaw)?.toUtc() ?? DateTime.now().toUtc();
     final typeRaw = (json['type'] as String? ?? '').toLowerCase();
@@ -71,15 +71,15 @@ class NewsArticle {
       }
     }
 
-    final category = classifyNewsCategory(headline, description, rawTags);
-    final base = NewsArticle(
-      id: '${json['id'] ?? headline.hashCode}',
-      headline: headline,
-      description: description,
+    // Always classify & match fighters from canonical headline/description/tags so categories
+    // and fighter chips stay 100% identical regardless of selected display language.
+    final category = classifyNewsCategory(baseHeadline, baseDescription, rawTags);
+    final canonicalForMatching = NewsArticle(
+      id: '${json['id'] ?? baseHeadline.hashCode}',
+      headline: baseHeadline,
+      description: baseDescription,
       publishedAt: publishedAt,
-      sourceName: lang == 'es'
-          ? 'ESPN Deportes'
-          : (lang == 'pt' ? 'ESPN Brasil' : 'ESPN MMA'),
+      sourceName: 'ESPN MMA',
       author: (json['byline'] as String?)?.trim(),
       imageUrl: imageUrl,
       articleUrl: articleUrl,
@@ -88,17 +88,41 @@ class NewsArticle {
       rawTags: rawTags,
     );
 
-    if (fighters.isEmpty) return base;
-    return base.copyWith(matchedFighterIds: matchFightersInArticle(base, fighters));
+    final matched = fighters.isEmpty
+        ? const <String>[]
+        : matchFightersInArticle(canonicalForMatching, fighters);
+
+    final headlineEs = (json['headlineEs'] as String? ?? '').trim();
+    final descriptionEs = (json['descriptionEs'] as String? ?? '').trim();
+    final headlinePt = (json['headlinePt'] as String? ?? '').trim();
+    final descriptionPt = (json['descriptionPt'] as String? ?? '').trim();
+
+    String displayHeadline = baseHeadline;
+    String displayDescription = baseDescription;
+    if (lang == 'es' && headlineEs.isNotEmpty) {
+      displayHeadline = headlineEs;
+      if (descriptionEs.isNotEmpty) displayDescription = descriptionEs;
+    } else if (lang == 'pt' && headlinePt.isNotEmpty) {
+      displayHeadline = headlinePt;
+      if (descriptionPt.isNotEmpty) displayDescription = descriptionPt;
+    }
+
+    return canonicalForMatching.copyWith(
+      headline: displayHeadline,
+      description: displayDescription,
+      matchedFighterIds: matched,
+    );
   }
 
   NewsArticle copyWith({
+    String? headline,
+    String? description,
     List<String>? matchedFighterIds,
   }) {
     return NewsArticle(
       id: id,
-      headline: headline,
-      description: description,
+      headline: headline ?? this.headline,
+      description: description ?? this.description,
       publishedAt: publishedAt,
       sourceName: sourceName,
       author: author,
