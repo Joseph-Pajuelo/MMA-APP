@@ -10,6 +10,7 @@ import 'package:octaplay/i18n/app_strings.dart';
 import 'package:octaplay/models/fight_card.dart';
 import 'package:octaplay/models/fighter.dart';
 import 'package:octaplay/models/news_article.dart';
+import 'package:octaplay/services/fight_cards_service.dart';
 import 'package:octaplay/services/news_service.dart';
 import 'package:octaplay/utils/text_utils.dart';
 
@@ -82,8 +83,8 @@ void main() {
       expect(normalizeSearchText('Rodríguez'), equals('rodriguez'));
     });
 
-    test('all 5 upcoming fight cards include live odds, scouting prep, and valid fighters', () {
-      expect(upcomingEvents.length, 5);
+    test('upcoming fight cards include live odds, scouting prep, and valid fighters', () {
+      expect(upcomingEvents.length, greaterThanOrEqualTo(3));
       final fighterIds = fighters.map((f) => f.id).toSet();
       for (final ev in upcomingEvents) {
         expect(ev.bouts, isNotEmpty);
@@ -93,6 +94,16 @@ void main() {
           expect(fighterIds.contains(bout.fighterB.fighterId), isTrue,
               reason: 'Missing fighterB ${bout.fighterB.fighterId}');
           expect(fighterIds.contains(bout.styleAdvantageFighterId), isTrue);
+          expect(
+            bout.fighterA.americanOdds.abs(),
+            greaterThanOrEqualTo(100),
+            reason: 'Invalid American odd for ${bout.fighterA.fighterId}',
+          );
+          expect(
+            bout.fighterB.americanOdds.abs(),
+            greaterThanOrEqualTo(100),
+            reason: 'Invalid American odd for ${bout.fighterB.fighterId}',
+          );
           expect(bout.fighterA.lastFive.length, 5);
           expect(bout.fighterB.lastFive.length, 5);
           expect(bout.fighterA.campPrepEs, isNotEmpty);
@@ -103,10 +114,35 @@ void main() {
           expect(bout.keyFactorsEn.length, 3);
         }
       }
-      // Verify live Nov 2026 corrections on Vegas 335 main event (Oliveira favorite -165)
-      final vegasMain = upcomingEvents[1].bouts.first;
-      expect(vegasMain.fighterA.fighterId, 'charles-oliveira');
-      expect(vegasMain.fighterA.americanOdds, lessThan(0));
+    });
+
+    test('FightCardsService.parseAndFilterCards safely filters unknown fighters', () {
+      final raw = jsonDecode(File('assets/data/upcoming_cards.json').readAsStringSync())
+          as List<dynamic>;
+      final validIds = fighters.map((f) => f.id).toSet();
+      final parsed = FightCardsService.parseAndFilterCards(
+        raw,
+        validFighterIds: validIds,
+      );
+      expect(parsed.length, equals(upcomingEvents.length));
+
+      // Inject an unknown fighter into a cloned event and ensure it filters cleanly
+      final mutated = List<dynamic>.from(raw);
+      final firstEv = Map<String, dynamic>.from(mutated.first as Map<String, dynamic>);
+      final firstBouts = List<dynamic>.from(firstEv['bouts'] as List<dynamic>);
+      final badBout = Map<String, dynamic>.from(firstBouts.first as Map<String, dynamic>);
+      final badA = Map<String, dynamic>.from(badBout['fighterA'] as Map<String, dynamic>);
+      badA['fighterId'] = 'non-existent-future-fighter';
+      badBout['fighterA'] = badA;
+      firstBouts.insert(0, badBout);
+      firstEv['bouts'] = firstBouts;
+      mutated[0] = firstEv;
+
+      final filtered = FightCardsService.parseAndFilterCards(
+        mutated,
+        validFighterIds: validIds,
+      );
+      expect(filtered.first.bouts.length, equals(upcomingEvents.first.bouts.length));
     });
   });
 

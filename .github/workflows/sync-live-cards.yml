@@ -1,0 +1,40 @@
+name: Daily Sync UFC Fight Cards & Odds
+
+on:
+  schedule:
+    - cron: '15 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync_data:
+    name: Sync UFC Cards, Live Odds & News Backup
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync upcoming UFC cards & live ESPN/DraftKings odds
+        run: node scripts/sync-upcoming-cards.mjs
+
+      - name: Refresh offline ESPN MMA news backup
+        run: node scripts/fetch-news-fallback.mjs || true
+
+      - name: Commit & push updated live JSON to main (GitHub Pages)
+        run: |
+          if [ -n "$(git status --porcelain assets/data/upcoming_cards.json docs/data/upcoming_cards.json docs/data/sync_meta.json assets/data/news_fallback.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/data/upcoming_cards.json docs/data/upcoming_cards.json docs/data/sync_meta.json assets/data/news_fallback.json
+            git commit -m "chore(data): daily sync UFC fight cards & live odds"
+            git push origin HEAD:main
+          else
+            echo "No data changes to commit."
+          fi

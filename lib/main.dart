@@ -15,6 +15,7 @@ import 'screens/higher_lower_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/news_screen.dart';
 import 'screens/roster_screen.dart';
+import 'services/fight_cards_service.dart';
 import 'services/news_service.dart';
 import 'storage/progress_store.dart';
 import 'theme/app_colors.dart';
@@ -60,6 +61,8 @@ class _OctaPlayShellState extends State<_OctaPlayShell> {
   List<Fighter> _fighters = const [];
   List<AttributionEntry> _attributions = const [];
   List<FightEventCard> _upcomingEvents = const [];
+  bool _cardsLoading = false;
+  bool _cardsIsLive = false;
   List<NewsArticle> _newsArticles = const [];
   bool _newsLoading = true;
   bool _newsIsLive = false;
@@ -131,8 +134,26 @@ class _OctaPlayShellState extends State<_OctaPlayShell> {
       _loaded = true;
     });
 
-    // Fetch fresh real-time news in background
+    // Fetch fresh real-time news & daily synced fight cards in background
     _refreshNews();
+    _refreshCards();
+  }
+
+  Future<void> _refreshCards({bool force = false}) async {
+    if (_fighters.isEmpty) return;
+    if (mounted) setState(() => _cardsLoading = true);
+    final res = await FightCardsService.fetchCards(
+      validFighterIds: _fighters.map((f) => f.id).toSet(),
+      forceRefresh: force,
+    );
+    if (!mounted) return;
+    setState(() {
+      if (res.events.isNotEmpty) {
+        _upcomingEvents = res.events;
+      }
+      _cardsIsLive = res.isLive;
+      _cardsLoading = false;
+    });
   }
 
   Future<void> _refreshNews({bool force = false}) async {
@@ -335,6 +356,9 @@ class _OctaPlayShellState extends State<_OctaPlayShell> {
           events: _upcomingEvents,
           fighters: _fighters,
           lang: _progress.language,
+          isLive: _cardsIsLive,
+          isLoading: _cardsLoading,
+          onRefresh: () => _refreshCards(force: true),
         );
       }
       if (_tabIndex == 2) {
@@ -358,6 +382,7 @@ class _OctaPlayShellState extends State<_OctaPlayShell> {
         featuredFighters: featured,
         latestNews: _newsArticles.take(2).toList(),
         rosterCount: _fighters.length,
+        upcomingCount: _upcomingEvents.length,
         onSelectLanguage: _selectLanguage,
         onToggleSound: _toggleSound,
         onNavigate: (r) => setState(() => _route = r),

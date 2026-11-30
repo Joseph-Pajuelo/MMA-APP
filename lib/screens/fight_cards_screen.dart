@@ -16,12 +16,18 @@ class FightCardsScreen extends StatefulWidget {
   final List<FightEventCard> events;
   final List<Fighter> fighters;
   final String lang;
+  final bool isLive;
+  final bool isLoading;
+  final VoidCallback? onRefresh;
 
   const FightCardsScreen({
     super.key,
     required this.events,
     required this.fighters,
     required this.lang,
+    this.isLive = false,
+    this.isLoading = false,
+    this.onRefresh,
   });
 
   @override
@@ -47,7 +53,23 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
   @override
   void initState() {
     super.initState();
-    for (final ev in widget.events) {
+    _seedExpandedForEvents(widget.events);
+  }
+
+  @override
+  void didUpdateWidget(covariant FightCardsScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.events != oldWidget.events) {
+      if (widget.events.isNotEmpty &&
+          _selectedEventIndex >= widget.events.length) {
+        _selectedEventIndex = 0;
+      }
+      _seedExpandedForEvents(widget.events);
+    }
+  }
+
+  void _seedExpandedForEvents(List<FightEventCard> events) {
+    for (final ev in events) {
       if (ev.bouts.isNotEmpty) {
         _expandedBouts.add(ev.bouts.first.id);
         _unlockedAngles.add(ev.bouts.first.id);
@@ -176,28 +198,37 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                                 Container(
                                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
                                   decoration: BoxDecoration(
-                                    color: AppColors.exactBg,
+                                    color: widget.isLive
+                                        ? AppColors.exactBg
+                                        : AppColors.gold.withValues(alpha: 0.12),
                                     borderRadius: BorderRadius.circular(999),
                                     border: Border.all(
-                                      color: AppColors.exact.withValues(alpha: 0.55),
+                                      color: (widget.isLive ? AppColors.exact : AppColors.gold)
+                                          .withValues(alpha: 0.55),
                                     ),
                                   ),
                                   child: Row(
                                     mainAxisSize: MainAxisSize.min,
                                     children: [
-                                      const Icon(
-                                        Icons.sync_rounded,
+                                      Icon(
+                                        widget.isLive
+                                            ? Icons.sync_rounded
+                                            : Icons.offline_pin_outlined,
                                         size: 12,
-                                        color: AppColors.exact,
+                                        color: widget.isLive ? AppColors.exact : AppColors.gold,
                                       ),
                                       const SizedBox(width: 4),
                                       Flexible(
                                         child: Text(
-                                          t.liveUpdatedLabel(event.updatedAt),
+                                          widget.isLive
+                                              ? t.liveUpdatedLabel(event.updatedAt)
+                                              : t.cardsBackupLabel(event.updatedAt),
                                           maxLines: 1,
                                           overflow: TextOverflow.ellipsis,
-                                          style: const TextStyle(
-                                            color: AppColors.exact,
+                                          style: TextStyle(
+                                            color: widget.isLive
+                                                ? AppColors.exact
+                                                : AppColors.gold,
                                             fontSize: 10,
                                             fontWeight: FontWeight.w900,
                                           ),
@@ -210,23 +241,60 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                             ),
                           ),
                           const SizedBox(width: 8),
-                          Container(
-                            padding: const EdgeInsets.all(3),
-                            decoration: BoxDecoration(
-                              color: AppColors.surface,
-                              borderRadius: BorderRadius.circular(10),
-                              border: Border.all(color: AppColors.borderLight),
-                            ),
-                            child: Row(
-                              children: [
-                                _oddsToggleBtn('US', !_decimalOdds, () {
-                                  setState(() => _decimalOdds = false);
-                                }),
-                                _oddsToggleBtn('DEC', _decimalOdds, () {
-                                  setState(() => _decimalOdds = true);
-                                }),
+                          Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              if (widget.onRefresh != null) ...[
+                                InkWell(
+                                  onTap: widget.isLoading ? null : widget.onRefresh,
+                                  borderRadius: BorderRadius.circular(10),
+                                  child: Container(
+                                    width: 32,
+                                    height: 32,
+                                    decoration: BoxDecoration(
+                                      color: AppColors.surface,
+                                      borderRadius: BorderRadius.circular(10),
+                                      border: Border.all(color: AppColors.borderLight),
+                                    ),
+                                    child: Center(
+                                      child: widget.isLoading
+                                          ? const SizedBox(
+                                              width: 14,
+                                              height: 14,
+                                              child: CircularProgressIndicator(
+                                                strokeWidth: 2,
+                                                color: AppColors.gold,
+                                              ),
+                                            )
+                                          : const Icon(
+                                              Icons.refresh_rounded,
+                                              size: 16,
+                                              color: AppColors.text,
+                                            ),
+                                    ),
+                                  ),
+                                ),
+                                const SizedBox(width: 6),
                               ],
-                            ),
+                              Container(
+                                padding: const EdgeInsets.all(3),
+                                decoration: BoxDecoration(
+                                  color: AppColors.surface,
+                                  borderRadius: BorderRadius.circular(10),
+                                  border: Border.all(color: AppColors.borderLight),
+                                ),
+                                child: Row(
+                                  children: [
+                                    _oddsToggleBtn('US', !_decimalOdds, () {
+                                      setState(() => _decimalOdds = false);
+                                    }),
+                                    _oddsToggleBtn('DEC', _decimalOdds, () {
+                                      setState(() => _decimalOdds = true);
+                                    }),
+                                  ],
+                                ),
+                              ),
+                            ],
                           ),
                         ],
                       ),

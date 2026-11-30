@@ -46,7 +46,13 @@ class AppStrings {
       );
   String get heroCta => _tr('VER 5 CARTELERAS', 'VER 5 CARDS', 'VIEW 5 FIGHT CARDS');
 
+  String heroCtaCount(int count) =>
+      _tr('VER $count CARTELERAS', 'VER $count CARDS', 'VIEW $count FIGHT CARDS');
+
   String get cardsBadge => _tr('5 CARTELERAS', '5 CARDS', '5 FIGHT CARDS');
+
+  String cardsBadgeCount(int count) =>
+      _tr('$count CARTELERAS', '$count CARDS', '$count FIGHT CARDS');
   String get newBadge => _tr('60 SEG • 12 MODOS', '60 SEG • 12 MODOS', '60 SEC • 12 MODES');
   String get play => _tr('Entrar al octágono', 'Entrar no octógono', 'Step in now');
   String get back => _tr('Inicio', 'Início', 'Home');
@@ -180,6 +186,11 @@ class AppStrings {
         'En vivo • Actualizado $date',
         'Ao vivo • Atualizado $date',
         'Live sync • Updated $date',
+      );
+  String cardsBackupLabel(String date) => _tr(
+        'Respaldo • Actualizado $date',
+        'Backup • Atualizado $date',
+        'Offline backup • Updated $date',
       );
   String get valueEdgeTag => _tr('VALOR ESTADÍSTICO', 'VALOR ESTATÍSTICO', 'VALUE EDGE');
   String get tabBoutStats => _tr('Stats & Cuotas', 'Stats & Odds', 'Stats & Odds');

@@ -17,6 +17,7 @@ class HomeScreen extends StatelessWidget {
   final List<Fighter> featuredFighters;
   final List<NewsArticle> latestNews;
   final int rosterCount;
+  final int upcomingCount;
   final ValueChanged<String> onSelectLanguage;
   final VoidCallback onToggleSound;
   final void Function(AppRoute route) onNavigate;
@@ -31,6 +32,7 @@ class HomeScreen extends StatelessWidget {
     required this.featuredFighters,
     this.latestNews = const [],
     this.rosterCount = 225,
+    this.upcomingCount = 5,
     required this.onSelectLanguage,
     required this.onToggleSound,
     required this.onNavigate,
@@ -268,7 +270,7 @@ class HomeScreen extends StatelessWidget {
                       Row(
                         children: [
                           Text(
-                            t.heroCta,
+                            t.heroCtaCount(upcomingCount),
                             style: const TextStyle(
                               color: AppColors.gold,
                               fontSize: 12.5,
@@ -581,7 +583,7 @@ class HomeScreen extends StatelessWidget {
               _BroadcastGameCard(
                 icon: Icons.analytics_outlined,
                 accent: AppColors.exact,
-                badgeText: t.cardsBadge,
+                badgeText: t.cardsBadgeCount(upcomingCount),
                 badgeColor: AppColors.exact,
                 title: t.cardsBannerTitle,
                 desc: t.cardsBannerDesc,

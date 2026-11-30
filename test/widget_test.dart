@@ -25,8 +25,16 @@ void main() {
   testWidgets('FightCardsScreen cleanly switches between events without stale bout state', (WidgetTester tester) async {
     final fightersRaw = jsonDecode(File('assets/data/fighters.json').readAsStringSync()) as List<dynamic>;
     final fighters = fightersRaw.map((e) => Fighter.fromJson(e as Map<String, dynamic>)).toList();
+    final byId = {for (final f in fighters) f.id: f};
     final cardsRaw = jsonDecode(File('assets/data/upcoming_cards.json').readAsStringSync()) as List<dynamic>;
     final events = cardsRaw.map((e) => FightEventCard.fromJson(e as Map<String, dynamic>)).toList();
+
+    final ev0 = events[0];
+    final ev1 = events[1];
+    final ev0MainA = byId[ev0.bouts.first.fighterA.fighterId]!;
+    final ev0MainB = byId[ev0.bouts.first.fighterB.fighterId]!;
+    final ev1MainA = byId[ev1.bouts.first.fighterA.fighterId]!;
+    final ev1MainB = byId[ev1.bouts.first.fighterB.fighterId]!;
 
     await tester.pumpWidget(
       MaterialApp(
@@ -35,21 +43,22 @@ void main() {
             events: events,
             fighters: fighters,
             lang: 'es',
+            isLive: true,
+            onRefresh: () {},
           ),
         ),
       ),
     );
     await tester.pump();
 
-    expect(find.text('Israel Adesanya'), findsOneWidget);
-    expect(find.text('Shara Magomedov'), findsOneWidget);
+    expect(find.text(ev0MainA.name), findsWidgets);
+    expect(find.text(ev0MainB.name), findsWidgets);
 
-    await tester.tap(find.text('12 Dic • Las Vegas 335'));
+    await tester.tap(find.text(ev1.shortTab('es')));
     await tester.pumpAndSettle();
 
-    expect(find.text('Charles Oliveira'), findsOneWidget);
-    expect(find.text('Diego Lopes'), findsOneWidget);
-    expect(find.textContaining('Oliveira'), findsWidgets);
+    expect(find.text(ev1MainA.name), findsWidgets);
+    expect(find.text(ev1MainB.name), findsWidgets);
   });
 
   testWidgets('HigherLowerScreen evaluates Red/Blue Corner picks accurately across restarts', (WidgetTester tester) async {
