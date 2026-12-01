@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T22:47:41.834Z",
+  "savedAt": "2026-12-01T00:08:31.817Z",
   "articles": [
     {
       "id": 50600403,
@@ -136,9 +136,9 @@
       },
       "premium": false,
       "headlineEs": "Los kiwis Carlos Ulberg y Navajo Stirling no pelearán por el título de UFC",
-      "descriptionEs": "El entrenador de City Kickboxing, Eugene Bareman, ha confirmado que sus pesos semipesados ​​estrella Carlos Ulberg y Navajo Stirling nunca pelearán entre sí por el título de UFC.",
+      "descriptionEs": "City Kickboxing coach Eugene Bareman has confirmed his star light heavyweights Carlos Ulberg and Navajo Stirling won't ever fight each other for the UFC title.",
       "headlinePt": "Kiwis Carlos Ulberg e Navajo Stirling não vão lutar entre si pelo título do UFC",
-      "descriptionPt": "O técnico do City Kickboxing, Eugene Bareman, confirmou que seus astros meio-pesados ​​Carlos Ulberg e Navajo Stirling nunca lutarão entre si pelo título do UFC."
+      "descriptionPt": "City Kickboxing coach Eugene Bareman has confirmed his star light heavyweights Carlos Ulberg and Navajo Stirling won't ever fight each other for the UFC title."
     },
     {
       "id": 50599581,
@@ -681,15 +681,15 @@
       "descriptionPt": "Aqui está uma olhada em cada categoria de peso para determinar o melhor dos melhores no UFC, PFL e além."
     },
     {
-      "id": 50555180,
-      "nowId": "1-50555180",
-      "contentKey": "50555180-1-293-1",
-      "dataSourceIdentifier": "3451f0c482752",
+      "id": 50555143,
+      "nowId": "1-50555143",
+      "contentKey": "50555143-1-293-1",
+      "dataSourceIdentifier": "42889bab0f22d",
       "type": "Media",
       "headline": "Stirling's superstar ascension continues with Prochazka KO",
       "description": "New Zealand's Navajo Stirling floors Jiri Prochazka with a devastating right hand in Round 2 at UFC Qatar to extend his unbeaten record to 12-0.",
-      "lastModified": "2026-11-21T23:14:55Z",
-      "published": "2026-11-21T23:14:55Z",
+      "lastModified": "2026-11-21T23:09:55Z",
+      "published": "2026-11-21T23:09:55Z",
       "images": [
         {
           "name": "Stirling's superstar ascension continues with Prochazka KO",
@@ -697,7 +697,7 @@
           "alt": "",
           "height": 324,
           "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_AUS_ONLY/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_AUS_ONLY.jpg"
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_PH_ONLY/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_PH_ONLY.jpg"
         }
       ],
       "categories": [
@@ -769,21 +769,21 @@
       "links": {
         "api": {
           "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/babe98f0-2ae2-4702-9d9a-2d6eb93c0b0f"
+            "href": "https://artwork.api.espn.com/artwork/collections/media/a22b7016-2562-4e11-8653-d767e5a9aa71"
           },
           "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50555180"
+            "href": "https://content.core.api.espn.com/v1/video/clips/50555143"
           }
         },
         "sportscenter": {
-          "href": "sportscenter://x-callback-url/showVideo?videoID=50555180&videoDSI=3451f0c482752"
+          "href": "sportscenter://x-callback-url/showVideo?videoID=50555143&videoDSI=42889bab0f22d"
         },
         "web": {
-          "href": "https://www.espn.com/video/clip/_/id/50555180/stirling-superstar-ascension-continues-prochazka-ko",
+          "href": "https://www.espn.com/video/clip/_/id/50555143/stirling-superstar-ascension-continues-prochazka-ko",
           "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50555180/stirling-superstar-ascension-continues-prochazka-ko",
+            "href": "https://www.espn.com/video/clip/_/id/50555143/stirling-superstar-ascension-continues-prochazka-ko",
             "dsi": {
-              "href": "https://www.espn.com/video/clip?id=3451f0c482752"
+              "href": "https://www.espn.com/video/clip?id=42889bab0f22d"
             }
           }
         }
@@ -1053,8 +1053,8 @@
       "premium": false,
       "headlineEs": "La luchadora de UFC Manon Fiorot suspendida durante 3 meses por violar la política antidopaje",
       "descriptionEs": "La luchadora de UFC Manon Fiorot de Francia ha sido suspendida por tres meses por violar su política antidopaje, dijo la competencia de artes marciales mixtas.",
-      "headlinePt": "UFC fighter Manon Fiorot banned for 3 months for violating anti-doping policy",
-      "descriptionPt": "UFC fighter Manon Fiorot of France has been banned for three months for violating its anti-doping policy, the mixed martial arts competition said."
+      "headlinePt": "Lutador do UFC Manon Fiorot suspenso por 3 meses por violar política antidoping",
+      "descriptionPt": "O lutador do UFC Manon Fiorot, da França, foi suspenso por três meses por violar sua política antidoping, informou a competição de artes marciais mistas."
     },
     {
       "id": 50523092,
@@ -2066,7 +2066,7 @@
       "headlineEs": "Tribunal de Abu Dabi reduce sentencias para ocho personas en la pelea entre Nurmagomedov y Dvalishvili",
       "descriptionEs": "Un tribunal de Abu Dhabi ha reducido las sentencias de ocho acusados, incluidos seis miembros del Equipo Nurmagomedov, por su participación en la salvaje pelea de hotel de la semana pasada en la capital de los Emiratos Árabes Unidos.",
       "headlinePt": "Tribunal de Abu Dhabi reduz sentenças para 8 pessoas na briga Nurmagomedov-Dvalishvili",
-      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga de um hotel na semana passada na capital dos Emirados Árabes Unidos."
+      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga da semana passada em um hotel na capital dos Emirados Árabes Unidos."
     },
     {
       "id": 50504744,
@@ -2928,7 +2928,7 @@
       "premium": false,
       "headlineEs": "Ciryl Gane sobrevive al ataque inicial y supera a Josh Hokit en el evento principal de UFC 334",
       "descriptionEs": "Ciryl Gane obtuvo todo lo que pudo de Josh Hokit en una pelea de cinco asaltos, pero tomó el mando tarde para defender su título de peso pesado en UFC 334.",
-      "headlinePt": "Ciryl Gane sobrevive ao ataque inicial e derrota Josh Hokit na luta principal do UFC 334",
+      "headlinePt": "Ciryl Gane sobrevive ao ataque inicial e vence Josh Hokit na luta principal do UFC 334",
       "descriptionPt": "Ciryl Gane conseguiu tudo o que pôde de Josh Hokit em uma luta de cinco rounds, mas assumiu o comando tarde para defender seu título dos pesos pesados ​​no UFC 334."
     },
     {

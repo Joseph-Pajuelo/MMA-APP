@@ -7,7 +7,7 @@
     "shortTabEn": "Dec 5 • Riyadh",
     "dateIso": "2026-12-05",
     "venue": "ANB Arena (The Venue), Riad, Arabia Saudita",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "bouts": [
       {
         "id": "adesanya-vs-shara",
@@ -20,8 +20,8 @@
         "isTitleOrSpecialEs": "Estelar Peso Medio",
         "isTitleOrSpecialEn": "Middleweight Main Event",
         "overUnderRounds": 3.5,
-        "overOdds": -188,
-        "underOdds": 145,
+        "overOdds": -195,
+        "underOdds": 150,
         "styleMatchupTitleEs": "Kickboxing de Alcance vs. Volumen Muay Thai",
         "styleMatchupTitleEn": "Long-Range Kickboxing vs. Muay Thai Volume",
         "styleAdvantageFighterId": "shara-magomedov",
@@ -190,8 +190,8 @@
         "isTitleOrSpecialEs": "Prospectos 170 lb",
         "isTitleOrSpecialEn": "Welterweight Surge",
         "overUnderRounds": 1.5,
-        "overOdds": 154,
-        "underOdds": -200,
+        "overOdds": 150,
+        "underOdds": -195,
         "styleMatchupTitleEs": "Pegada Explosiva vs. Finalizador de ATT (12-1)",
         "styleMatchupTitleEn": "Explosive Striking vs. 12-1 ATT Finisher",
         "styleAdvantageFighterId": "islam-dulatov",
@@ -209,7 +209,7 @@
         ],
         "fighterA": {
           "fighterId": "levan-chokheli",
-          "americanOdds": 154,
+          "americanOdds": 150,
           "koOdds": 320,
           "subOdds": 900,
           "decOdds": 480,
@@ -236,7 +236,7 @@
         },
         "fighterB": {
           "fighterId": "islam-dulatov",
-          "americanOdds": -185,
+          "americanOdds": -180,
           "koOdds": 115,
           "subOdds": 380,
           "decOdds": 420,
@@ -275,8 +275,8 @@
         "isTitleOrSpecialEs": "Fighting Nerds vs Invicto Kirguís",
         "isTitleOrSpecialEn": "Fighting Nerds vs Undefeated Prospect",
         "overUnderRounds": 2.5,
-        "overOdds": 145,
-        "underOdds": -188,
+        "overOdds": 135,
+        "underOdds": -175,
         "styleMatchupTitleEs": "Striking Técnico de 66% Defensa vs. Ritmo Asfixiante",
         "styleMatchupTitleEn": "66% StrDef Kickboxing vs. Blistering Pressure",
         "styleAdvantageFighterId": "akbar-abdullaev",
@@ -444,7 +444,7 @@
     "shortTabEn": "Dec 12 • Vegas 335",
     "dateIso": "2026-12-12",
     "venue": "T-Mobile Arena, Las Vegas, EE. UU.",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "bouts": [
       {
         "id": "oliveira-vs-lopes",
@@ -966,7 +966,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -1488,7 +1488,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -1585,7 +1585,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -2022,7 +2022,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-01",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
