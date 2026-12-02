@@ -1,6 +1,187 @@
 {
-  "savedAt": "2026-12-01T00:08:31.817Z",
+  "savedAt": "2026-12-02T09:05:19.209Z",
   "articles": [
+    {
+      "id": 50654134,
+      "nowId": "1-50654134",
+      "contentKey": "50654134-1-5-1",
+      "dataSourceIdentifier": "7fa7331bb0de0",
+      "type": "HeadlineNews",
+      "headline": "MMA legend Mirko 'Cro Cop' Filipovic, 52, books Feb. 6 comeback fight",
+      "description": "Mirko \"Cro Cop\" Filipovic, who suffered a stroke after his last bout in 2019 and retired, is set to make a comeback at the age of 52 with a February fight in Munich.",
+      "lastModified": "2026-12-01T16:08:44Z",
+      "published": "2026-12-01T16:08:44Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "deb39bd763c07",
+          "id": 25465575,
+          "type": "header",
+          "name": "Filipovic_Mirko 150121 [600x400] - Copy",
+          "alt": "Mirko FIlipovic",
+          "credit": "Ed Mulholland",
+          "height": 400,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2015/0121/mma_if_filipovic_jv_600x400.jpg"
+        },
+        {
+          "dataSourceIdentifier": "51a982eab87b5",
+          "id": 26113411,
+          "type": "header",
+          "name": "Mirko Cro Cop [600x400]",
+          "caption": "Mirko Cro Cop, right, announced his retirement from mixed martial arts in 2019 after suffering a stroke in the wake of his win over Roy Nelson at Bellator 216.",
+          "credit": "Jason Potterton/ESPN",
+          "height": 400,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2019/0301/r508596_600x400_3-2.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 65116,
+          "type": "athlete",
+          "uid": "s:3301~a:2335875",
+          "guid": "27141d74-5135-0419-a307-4c5d0711ee10",
+          "description": "Mirko Filipovic",
+          "sportId": 3301,
+          "athleteId": 2335875,
+          "athlete": {
+            "id": 2335875,
+            "description": "Mirko Filipovic",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2335875/mirko-filipovic"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2335875/mirko-filipovic"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 181758,
+          "type": "athlete",
+          "uid": "s:3301~a:4309467",
+          "guid": "b003c653-ec35-d03f-6537-ba9cb9288464",
+          "description": "Hatef Moeil",
+          "sportId": 3301,
+          "athleteId": 4309467,
+          "athlete": {
+            "id": 4309467,
+            "description": "Hatef Moeil",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4309467/hatef-moeil"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4309467/hatef-moeil"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50654134"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50654134"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50654134"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50654134/mma-legend-mirko-cro-cop-filipovic-unretiring-52"
+        }
+      },
+      "premium": false,
+      "headlineEs": "La leyenda de las MMA Mirko 'Cro Cop' Filipovic, de 52 años, reserva una pelea de regreso para el 6 de febrero",
+      "descriptionEs": "Mirko \"Cro Cop\" Filipovic, quien sufrió un derrame cerebral después de su última pelea en 2019 y se retiró, regresará a la edad de 52 años con una pelea en febrero en Munich.",
+      "headlinePt": "Lenda do MMA Mirko 'Cro Cop' Filipovic, 52, marca luta de retorno em 6 de fevereiro",
+      "descriptionPt": "Mirko “Cro Cop” Filipovic, que sofreu um derrame após sua última luta em 2019 e se aposentou, deve retornar aos 52 anos com uma luta em fevereiro, em Munique."
+    },
     {
       "id": 50600403,
       "nowId": "1-50600403",
@@ -136,9 +317,9 @@
       },
       "premium": false,
       "headlineEs": "Los kiwis Carlos Ulberg y Navajo Stirling no pelearán por el título de UFC",
-      "descriptionEs": "City Kickboxing coach Eugene Bareman has confirmed his star light heavyweights Carlos Ulberg and Navajo Stirling won't ever fight each other for the UFC title.",
+      "descriptionEs": "El entrenador de City Kickboxing, Eugene Bareman, ha confirmado que sus pesos semipesados ​​estrella Carlos Ulberg y Navajo Stirling nunca pelearán entre sí por el título de UFC.",
       "headlinePt": "Kiwis Carlos Ulberg e Navajo Stirling não vão lutar entre si pelo título do UFC",
-      "descriptionPt": "City Kickboxing coach Eugene Bareman has confirmed his star light heavyweights Carlos Ulberg and Navajo Stirling won't ever fight each other for the UFC title."
+      "descriptionPt": "O técnico do City Kickboxing, Eugene Bareman, confirmou que seus astros meio-pesados ​​Carlos Ulberg e Navajo Stirling nunca lutarão entre si pelo título do UFC."
     },
     {
       "id": 50599581,
@@ -3352,168 +3533,6 @@
       "descriptionEs": "Kayla Harrison obtuvo la mayor victoria de su carrera, sometiendo a la ex campeona Amanda Nunes por estrangulamiento trasero en la cuarta ronda para retener su título en UFC 334.",
       "headlinePt": "Kayla Harrison estraga retorno de Amanda Nunes e vence por finalização no UFC 334",
       "descriptionPt": "Kayla Harrison conquistou a maior vitória de sua carreira ao finalizar a ex-campeã Amanda Nunes com um mata-leão no quarto round para manter o título no UFC 334."
-    },
-    {
-      "id": 50486254,
-      "nowId": "1-50486254",
-      "contentKey": "50486254-1-5-1",
-      "dataSourceIdentifier": "841de5f0a3b36",
-      "type": "HeadlineNews",
-      "headline": "Stephen Thompson scores spinning-kick knockout in retirement bout at UFC 334",
-      "description": "Stephen \"Wonderboy\" Thompson closed his MMA career by knocking out Charles Radtke with a spinning kick to the head Saturday night at UFC 334.",
-      "lastModified": "2026-11-15T03:17:07Z",
-      "published": "2026-11-15T03:17:07Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "6991931aa9398",
-          "id": 50486233,
-          "type": "header",
-          "name": "Stephen Thompson [600x400]",
-          "caption": "Stephen Thompson capped his 16-year MMA career by knocking out Charles Radtke with a spinning kick to the head Saturday at UFC 334.",
-          "credit": "Brad Penner-Imagn Images",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2026/1115/r1745964_600x400_3-2.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 100674,
-          "type": "athlete",
-          "uid": "s:3301~a:2615077",
-          "guid": "e09357d0-cd89-0616-198c-8af27ab0b51c",
-          "description": "Stephen Thompson",
-          "sportId": 3301,
-          "athleteId": 2615077,
-          "athlete": {
-            "id": 2615077,
-            "description": "Stephen Thompson",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2615077/stephen-thompson"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2615077/stephen-thompson"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 376199,
-          "type": "athlete",
-          "uid": "s:3301~a:4416297",
-          "guid": "b1d3a41f-f257-a473-56e0-4c5abae8c703",
-          "description": "Charles Radtke",
-          "sportId": 3301,
-          "athleteId": 4416297,
-          "athlete": {
-            "id": 4416297,
-            "description": "Charles Radtke",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4416297/charles-radtke"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4416297/charles-radtke"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 696374,
-          "type": "contributor",
-          "guid": "05fea946-05df-3d32-bb13-78576d434371",
-          "description": "Jeff Wagenheim",
-          "slug": "jeff-wagenheim",
-          "contributor": {
-            "id": 3331,
-            "description": "Jeff Wagenheim"
-          }
-        }
-      ],
-      "byline": "Jeff Wagenheim",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50486254"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50486254"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50486254"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50486254/stephen-thompson-caps-career-spinning-kick-ko-ufc-334"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Stephen Thompson logra nocaut con patada giratoria en pelea de retiro en UFC 334",
-      "descriptionEs": "Stephen \"Wonderboy\" Thompson cerró su carrera en MMA noqueando a Charles Radtke con una patada giratoria en la cabeza el sábado por la noche en UFC 334.",
-      "headlinePt": "Stephen Thompson marca nocaute com chute giratório em luta de aposentadoria no UFC 334",
-      "descriptionPt": "Stephen “Wonderboy” Thompson encerrou sua carreira no MMA nocauteando Charles Radtke com um chute giratório na cabeça na noite de sábado, no UFC 334."
     }
   ]
 }

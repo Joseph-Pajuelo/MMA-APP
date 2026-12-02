@@ -7,7 +7,7 @@
     "shortTabEn": "Dec 5 • Riyadh",
     "dateIso": "2026-12-05",
     "venue": "ANB Arena (The Venue), Riad, Arabia Saudita",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "bouts": [
       {
         "id": "adesanya-vs-shara",
@@ -124,7 +124,7 @@
         ],
         "fighterA": {
           "fighterId": "ian-machado-garry",
-          "americanOdds": -162,
+          "americanOdds": -166,
           "koOdds": 260,
           "subOdds": 850,
           "decOdds": 130,
@@ -151,7 +151,7 @@
         },
         "fighterB": {
           "fighterId": "yaroslav-amosov",
-          "americanOdds": 136,
+          "americanOdds": 140,
           "koOdds": 680,
           "subOdds": 320,
           "decOdds": 280,
@@ -209,7 +209,7 @@
         ],
         "fighterA": {
           "fighterId": "levan-chokheli",
-          "americanOdds": 150,
+          "americanOdds": 140,
           "koOdds": 320,
           "subOdds": 900,
           "decOdds": 480,
@@ -236,7 +236,7 @@
         },
         "fighterB": {
           "fighterId": "islam-dulatov",
-          "americanOdds": -180,
+          "americanOdds": -166,
           "koOdds": 115,
           "subOdds": 380,
           "decOdds": 420,
@@ -294,7 +294,7 @@
         ],
         "fighterA": {
           "fighterId": "mairon-santos-alves",
-          "americanOdds": 260,
+          "americanOdds": 275,
           "koOdds": 420,
           "subOdds": 1100,
           "decOdds": 460,
@@ -321,7 +321,7 @@
         },
         "fighterB": {
           "fighterId": "akbar-abdullaev",
-          "americanOdds": -325,
+          "americanOdds": -345,
           "koOdds": -120,
           "subOdds": 450,
           "decOdds": 380,
@@ -360,8 +360,8 @@
         "isTitleOrSpecialEs": "Lucha Daguestaní vs Potencia Bruta",
         "isTitleOrSpecialEn": "Undefeated Grappling vs Raw Power",
         "overUnderRounds": 1.5,
-        "overOdds": -140,
-        "underOdds": 110,
+        "overOdds": -135,
+        "underOdds": 105,
         "styleMatchupTitleEs": "Control de Lucha (8.00 TD) vs. Caos de Cutelaba",
         "styleMatchupTitleEn": "Relentless Control (8.00 TD) vs. Hulk Chaos",
         "styleAdvantageFighterId": "magomed-tuchalov",
@@ -379,7 +379,7 @@
         ],
         "fighterA": {
           "fighterId": "magomed-tuchalov",
-          "americanOdds": -185,
+          "americanOdds": -175,
           "koOdds": 290,
           "subOdds": 340,
           "decOdds": 170,
@@ -406,7 +406,7 @@
         },
         "fighterB": {
           "fighterId": "ion-cutelaba",
-          "americanOdds": 154,
+          "americanOdds": 145,
           "koOdds": 250,
           "subOdds": 1100,
           "decOdds": 520,
@@ -444,7 +444,7 @@
     "shortTabEn": "Dec 12 • Vegas 335",
     "dateIso": "2026-12-12",
     "venue": "T-Mobile Arena, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "bouts": [
       {
         "id": "oliveira-vs-lopes",
@@ -476,7 +476,7 @@
         ],
         "fighterA": {
           "fighterId": "charles-oliveira",
-          "americanOdds": -148,
+          "americanOdds": -142,
           "koOdds": 290,
           "subOdds": 175,
           "decOdds": 420,
@@ -503,7 +503,7 @@
         },
         "fighterB": {
           "fighterId": "diego-lopes",
-          "americanOdds": 124,
+          "americanOdds": 120,
           "koOdds": 215,
           "subOdds": 460,
           "decOdds": 440,
@@ -561,7 +561,7 @@
         ],
         "fighterA": {
           "fighterId": "alex-pereira",
-          "americanOdds": 164,
+          "americanOdds": 170,
           "koOdds": 215,
           "subOdds": 2800,
           "decOdds": 620,
@@ -588,7 +588,7 @@
         },
         "fighterB": {
           "fighterId": "sergei-pavlovich",
-          "americanOdds": -198,
+          "americanOdds": -205,
           "koOdds": -130,
           "subOdds": 2500,
           "decOdds": 500,
@@ -966,7 +966,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -1488,7 +1488,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -1520,7 +1520,7 @@
         ],
         "fighterA": {
           "fighterId": "sean-brady",
-          "americanOdds": -130,
+          "americanOdds": 130,
           "koOdds": 480,
           "subOdds": 290,
           "decOdds": 175,
@@ -1547,7 +1547,7 @@
         },
         "fighterB": {
           "fighterId": "gabriel-bonfim",
-          "americanOdds": 110,
+          "americanOdds": -155,
           "koOdds": 260,
           "subOdds": 420,
           "decOdds": 290,
@@ -1585,7 +1585,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -2022,7 +2022,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
