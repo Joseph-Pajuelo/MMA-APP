@@ -1,6 +1,150 @@
 {
-  "savedAt": "2026-12-02T09:05:19.209Z",
+  "savedAt": "2026-12-03T13:32:53.368Z",
   "articles": [
+    {
+      "id": 50669517,
+      "nowId": "1-50669517",
+      "contentKey": "50669517-1-5-1",
+      "dataSourceIdentifier": "bd62cf7efe675",
+      "type": "HeadlineNews",
+      "headline": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+      "description": "Ian Machado Garry said he would like he odds at beating Islam Makhachev in future fights after coming up just short back in August.",
+      "lastModified": "2026-12-03T01:12:35Z",
+      "published": "2026-12-03T01:12:35Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "c50e87fe757f2",
+          "id": 49169407,
+          "type": "header",
+          "name": "Ian Machado Garry [600x400]",
+          "credit": "Josh Hedges/Zuffa LLC",
+          "height": 400,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2026/0624/r1679040_600x400_3-2.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 465385,
+          "type": "athlete",
+          "uid": "s:3301~a:4738092",
+          "guid": "60b279d6-4954-3763-8848-6bc026095b10",
+          "description": "Ian Machado Garry",
+          "sportId": 3301,
+          "athleteId": 4738092,
+          "athlete": {
+            "id": 4738092,
+            "description": "Ian Machado Garry",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4738092/ian-machado-garry"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4738092/ian-machado-garry"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 135934,
+          "type": "athlete",
+          "uid": "s:3301~a:3332412",
+          "guid": "0307627d-bc0e-007f-26b4-11aa3895374d",
+          "description": "Islam Makhachev",
+          "sportId": 3301,
+          "athleteId": 3332412,
+          "athlete": {
+            "id": 3332412,
+            "description": "Islam Makhachev",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50669517"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50669517"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50669517"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Ian Machado Garry confía en poder vencer a Islam Makhachev en futuros combates",
+      "descriptionEs": "Ian Machado Garry dijo que le gustaría tener probabilidades de vencer a Islam Makhachev en futuras peleas después de quedarse corto en agosto.",
+      "headlinePt": "Ian Machado Garry confiante de que pode vencer Islam Makhachev em lutas futuras",
+      "descriptionPt": "Ian Machado Garry disse que gostaria de ter chances de derrotar Islam Makhachev em lutas futuras, depois de ter vencido em agosto."
+    },
     {
       "id": 50654134,
       "nowId": "1-50654134",
@@ -1233,8 +1377,8 @@
       },
       "premium": false,
       "headlineEs": "La luchadora de UFC Manon Fiorot suspendida durante 3 meses por violar la política antidopaje",
-      "descriptionEs": "La luchadora de UFC Manon Fiorot de Francia ha sido suspendida por tres meses por violar su política antidopaje, dijo la competencia de artes marciales mixtas.",
-      "headlinePt": "Lutador do UFC Manon Fiorot suspenso por 3 meses por violar política antidoping",
+      "descriptionEs": "La luchadora francesa Manon Fiorot de UFC ha sido suspendida durante tres meses por violar su política antidopaje, dijo la competencia de artes marciales mixtas.",
+      "headlinePt": "Lutador do UFC Manon Fiorot banido por 3 meses por violar política antidoping",
       "descriptionPt": "O lutador do UFC Manon Fiorot, da França, foi suspenso por três meses por violar sua política antidoping, informou a competição de artes marciais mistas."
     },
     {
@@ -2247,7 +2391,7 @@
       "headlineEs": "Tribunal de Abu Dabi reduce sentencias para ocho personas en la pelea entre Nurmagomedov y Dvalishvili",
       "descriptionEs": "Un tribunal de Abu Dhabi ha reducido las sentencias de ocho acusados, incluidos seis miembros del Equipo Nurmagomedov, por su participación en la salvaje pelea de hotel de la semana pasada en la capital de los Emiratos Árabes Unidos.",
       "headlinePt": "Tribunal de Abu Dhabi reduz sentenças para 8 pessoas na briga Nurmagomedov-Dvalishvili",
-      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga da semana passada em um hotel na capital dos Emirados Árabes Unidos."
+      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga de um hotel na semana passada na capital dos Emirados Árabes Unidos."
     },
     {
       "id": 50504744,
@@ -2938,7 +3082,7 @@
       },
       "premium": false,
       "headlineEs": "Gane merece una pelea en casa; Nunes luchó directo a las manos de Harrison",
-      "descriptionEs": "Ciryl Gane merece una oportunidad de ganarse a los fanáticos, mientras que Amanda Nunes peleó mal contra Kayla Harrison.",
+      "descriptionEs": "Ciryl Gane merece la oportunidad de ganarse a los fanáticos, mientras que Amanda Nunes peleó mal contra Kayla Harrison.",
       "headlinePt": "Gane merece uma luta em casa; Nunes lutou direto nas mãos de Harrison",
       "descriptionPt": "Ciryl Gane merece uma chance de conquistar os fãs, enquanto Amanda Nunes fez a luta errada contra Kayla Harrison."
     },
@@ -3109,7 +3253,7 @@
       "premium": false,
       "headlineEs": "Ciryl Gane sobrevive al ataque inicial y supera a Josh Hokit en el evento principal de UFC 334",
       "descriptionEs": "Ciryl Gane obtuvo todo lo que pudo de Josh Hokit en una pelea de cinco asaltos, pero tomó el mando tarde para defender su título de peso pesado en UFC 334.",
-      "headlinePt": "Ciryl Gane sobrevive ao ataque inicial e vence Josh Hokit na luta principal do UFC 334",
+      "headlinePt": "Ciryl Gane sobrevive ao ataque inicial e derrota Josh Hokit na luta principal do UFC 334",
       "descriptionPt": "Ciryl Gane conseguiu tudo o que pôde de Josh Hokit em uma luta de cinco rounds, mas assumiu o comando tarde para defender seu título dos pesos pesados ​​no UFC 334."
     },
     {
@@ -3347,192 +3491,6 @@
       "descriptionEs": "Ambos campeones retuvieron sus títulos en UFC 334. Revive toda la acción desde el Madison Square Garden.",
       "headlinePt": "Resultados do UFC 334: Gane derrota Hokit, Harrison finaliza Nunes",
       "descriptionPt": "Ambos os campeões mantiveram seus títulos no UFC 334. Reviva toda a ação do Madison Square Garden."
-    },
-    {
-      "id": 50487730,
-      "nowId": "1-50487730",
-      "contentKey": "50487730-1-5-1",
-      "dataSourceIdentifier": "0edbecba7604b",
-      "type": "HeadlineNews",
-      "headline": "Kayla Harrison spoils Amanda Nunes' return, wins by submission at UFC 334",
-      "description": "Kayla Harrison scored the biggest victory of her career, submitting former champion Amanda Nunes by rear-naked choke in Round 4 to retain her title at UFC 334.",
-      "lastModified": "2026-11-15T13:52:54Z",
-      "published": "2026-11-15T13:52:54Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "3c74489e2364f",
-          "id": 50487443,
-          "type": "header",
-          "name": "Kayla Harrison [600x400]",
-          "caption": "Kayla Harrison was outstruck by Amanda Nunes but showcased her grappling superiority in all four rounds, winning by submission with a rear-naked choke to retain her bantamweight crown.",
-          "credit": "Sarah Stier/Getty Images",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2026/1115/r1745993_600x400_3-2.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Kayla Harrison lands a huge elbow in win over Amanda Nunes",
-          "caption": "Kayla Harrison lands a huge elbow in win over Amanda Nunes",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1115/fbb83b8c-8fb5-44ae-a64e-a9ff00b8cb6f/fbb83b8c-8fb5-44ae-a64e-a9ff00b8cb6f.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 184423,
-          "type": "athlete",
-          "uid": "s:3301~a:4332765",
-          "guid": "5b3a79bb-df46-1b51-6876-c8bd3c0cfdf1",
-          "description": "Kayla Harrison",
-          "sportId": 3301,
-          "athleteId": 4332765,
-          "athlete": {
-            "id": 4332765,
-            "description": "Kayla Harrison",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 100018,
-          "type": "athlete",
-          "uid": "s:3301~a:2516131",
-          "guid": "2bb03338-6f60-062f-cb6a-3bf34a352a24",
-          "description": "Amanda Nunes",
-          "sportId": 3301,
-          "athleteId": 2516131,
-          "athlete": {
-            "id": 2516131,
-            "description": "Amanda Nunes",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2516131/amanda-nunes"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2516131/amanda-nunes"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 116550,
-          "type": "topic",
-          "guid": "fe879255-6324-4784-385f-a1a18c22b5cc",
-          "description": "espnw",
-          "sportId": 0,
-          "topicId": 5
-        },
-        {
-          "id": 145735,
-          "type": "topic",
-          "guid": "4ef13d07-6321-66b2-1545-7accd81e7618",
-          "description": "espnw - sports",
-          "sportId": 0,
-          "topicId": 385
-        },
-        {
-          "id": 696374,
-          "type": "contributor",
-          "guid": "05fea946-05df-3d32-bb13-78576d434371",
-          "description": "Jeff Wagenheim",
-          "slug": "jeff-wagenheim",
-          "contributor": {
-            "id": 3331,
-            "description": "Jeff Wagenheim"
-          }
-        }
-      ],
-      "byline": "Jeff Wagenheim",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50487730"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50487730"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50487730"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50487730/kayla-harrison-submits-amanda-nunes-retain-title-ufc-334"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Kayla Harrison arruina el regreso de Amanda Nunes y gana por sumisión en UFC 334",
-      "descriptionEs": "Kayla Harrison obtuvo la mayor victoria de su carrera, sometiendo a la ex campeona Amanda Nunes por estrangulamiento trasero en la cuarta ronda para retener su título en UFC 334.",
-      "headlinePt": "Kayla Harrison estraga retorno de Amanda Nunes e vence por finalização no UFC 334",
-      "descriptionPt": "Kayla Harrison conquistou a maior vitória de sua carreira ao finalizar a ex-campeã Amanda Nunes com um mata-leão no quarto round para manter o título no UFC 334."
     }
   ]
 }
