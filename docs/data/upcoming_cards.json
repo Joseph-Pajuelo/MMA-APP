@@ -7,101 +7,16 @@
     "shortTabEn": "Dec 5 • Riyadh",
     "dateIso": "2026-12-05",
     "venue": "ANB Arena (The Venue), Riad, Arabia Saudita",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
     "bouts": [
-      {
-        "id": "adesanya-vs-shara",
-        "slotEs": "MAIN EVENT • 5 ROUNDS",
-        "slotEn": "MAIN EVENT • 5 ROUNDS",
-        "division": "Middleweight",
-        "weightLb": "185 lb",
-        "rounds": 5,
-        "isMainEvent": true,
-        "isTitleOrSpecialEs": "Estelar Peso Medio",
-        "isTitleOrSpecialEn": "Middleweight Main Event",
-        "overUnderRounds": 3.5,
-        "overOdds": -195,
-        "underOdds": 150,
-        "styleMatchupTitleEs": "Kickboxing de Alcance vs. Volumen Muay Thai",
-        "styleMatchupTitleEn": "Long-Range Kickboxing vs. Muay Thai Volume",
-        "styleAdvantageFighterId": "shara-magomedov",
-        "styleAdvantageReasonEs": "Adesanya suma 4 derrotas al hilo y viene de caer por TKO ante Joe Pyfer en marzo. Shara conecta 5.55 golpes/min con 63% de precisión y 0 derribos esperados en contra, lo que favorece intercambios largos donde su volumen fresco pesa.",
-        "styleAdvantageReasonEn": "Adesanya enters on a 4-fight skid including a March TKO loss to Joe Pyfer. Magomedov lands 5.55 SLpM at 63% accuracy with virtually zero takedown threat expected.",
-        "keyFactorsEs": [
-          "Adesanya (24-6) acumula 4 derrotas seguidas; Shara (17-1) ganó 4 de sus últimas 5.",
-          "Diferencia de precisión: Shara 63% vs Adesanya 48% y mayor ritmo de golpeo (5.55 vs 4.03 SLpM).",
-          "Adesanya mantiene 18 cm más de alcance (203 vs 185 cm) para intentar frenar el ritmo en 5 rounds."
-        ],
-        "keyFactorsEn": [
-          "Adesanya (24-6) rides a 4-bout skid while Magomedov (17-1) won 4 of his last 5.",
-          "Accuracy and output gap: Shara 63% / 5.55 SLpM vs Adesanya 48% / 4.03 SLpM.",
-          "Adesanya retains an 18 cm reach edge (203 vs 185 cm) if he controls distance late."
-        ],
-        "fighterA": {
-          "fighterId": "israel-adesanya",
-          "americanOdds": -166,
-          "koOdds": 195,
-          "subOdds": 1400,
-          "decOdds": 175,
-          "slpm": 4.03,
-          "strAccPct": 48,
-          "sapm": 3.22,
-          "strDefPct": 56,
-          "tdAvg": 0.05,
-          "tdDefPct": 76,
-          "avgFightTime": "17:09",
-          "campPrepEs": "Campamento en City Kickboxing (Auckland) enfocado en defensa en retroceso.",
-          "campPrepEn": "City Kickboxing camp (Auckland) rebuilding pocket defense and exits.",
-          "layoffEs": "8 meses fuera • Última pelea el 28 Mar 2026",
-          "layoffEn": "8-month layoff • Last fought Mar 28, 2026",
-          "lastFightEs": "Cayó por TKO en R2 (4:18) frente a Joe Pyfer; acumula 4 derrotas consecutivas.",
-          "lastFightEn": "Lost via R2 TKO (4:18) to Joe Pyfer, extending his slide to 0-4.",
-          "lastFive": [
-            "W",
-            "L",
-            "L",
-            "L",
-            "L"
-          ]
-        },
-        "fighterB": {
-          "fighterId": "shara-magomedov",
-          "americanOdds": 140,
-          "koOdds": 245,
-          "subOdds": 1800,
-          "decOdds": 310,
-          "slpm": 5.55,
-          "strAccPct": 63,
-          "sapm": 3.62,
-          "strDefPct": 45,
-          "tdAvg": 0,
-          "tdDefPct": 73,
-          "avgFightTime": "13:54",
-          "campPrepEs": "Preparación en Daguestán y aclimatación temprana en Riad junto a su equipo de Muay Thai.",
-          "campPrepEn": "Dagestan Muay Thai camp plus early Riyadh heat acclimation.",
-          "layoffEs": "5 meses • Última pelea el 27 Jun 2026",
-          "layoffEn": "5 months off • Last fought Jun 27, 2026",
-          "lastFightEs": "Venció a Michel Pereira por decisión unánime mostrando 63% de precisión.",
-          "lastFightEn": "Defeated Michel Pereira by Unanimous Decision behind crisp 63% striking.",
-          "lastFive": [
-            "W",
-            "W",
-            "L",
-            "W",
-            "W"
-          ]
-        },
-        "tacticalAngleEs": "Cuota en vivo: Adesanya -160 vs Shara +135. Con Adesanya 0-4 desde 2023 y su quijada exigida en 3 de esas caídas, el +135 de Magomedov y Shara por KO/Dec muestran valor claro frente al favoritismo por nombre.",
-        "tacticalAngleEn": "Live line: Adesanya -160 vs Magomedov +135. With Adesanya 0-4 since 2023 and stopped 3 times, +135 on younger volume striker Shara carries clear edge."
-      },
       {
         "id": "garry-vs-amosov",
         "slotEs": "CO-MAIN EVENT • 3 ROUNDS",
         "slotEn": "CO-MAIN EVENT • 3 ROUNDS",
         "division": "Welterweight",
         "weightLb": "170 lb",
-        "rounds": 3,
-        "isMainEvent": false,
+        "rounds": 5,
+        "isMainEvent": true,
         "isTitleOrSpecialEs": "Choque de Estilos",
         "isTitleOrSpecialEn": "Stylistic Clash",
         "overUnderRounds": 4.5,
@@ -124,7 +39,7 @@
         ],
         "fighterA": {
           "fighterId": "ian-machado-garry",
-          "americanOdds": -155,
+          "americanOdds": -148,
           "koOdds": 260,
           "subOdds": 850,
           "decOdds": 130,
@@ -151,7 +66,7 @@
         },
         "fighterB": {
           "fighterId": "yaroslav-amosov",
-          "americanOdds": 130,
+          "americanOdds": 124,
           "koOdds": 680,
           "subOdds": 320,
           "decOdds": 280,
@@ -190,8 +105,8 @@
         "isTitleOrSpecialEs": "Prospectos 170 lb",
         "isTitleOrSpecialEn": "Welterweight Surge",
         "overUnderRounds": 1.5,
-        "overOdds": 145,
-        "underOdds": -188,
+        "overOdds": 135,
+        "underOdds": -175,
         "styleMatchupTitleEs": "Pegada Explosiva vs. Finalizador de ATT (12-1)",
         "styleMatchupTitleEn": "Explosive Striking vs. 12-1 ATT Finisher",
         "styleAdvantageFighterId": "islam-dulatov",
@@ -209,7 +124,7 @@
         ],
         "fighterA": {
           "fighterId": "levan-chokheli",
-          "americanOdds": 136,
+          "americanOdds": 130,
           "koOdds": 320,
           "subOdds": 900,
           "decOdds": 480,
@@ -236,7 +151,7 @@
         },
         "fighterB": {
           "fighterId": "islam-dulatov",
-          "americanOdds": -162,
+          "americanOdds": -155,
           "koOdds": 115,
           "subOdds": 380,
           "decOdds": 420,
@@ -275,8 +190,8 @@
         "isTitleOrSpecialEs": "Fighting Nerds vs Invicto Kirguís",
         "isTitleOrSpecialEn": "Fighting Nerds vs Undefeated Prospect",
         "overUnderRounds": 2.5,
-        "overOdds": 130,
-        "underOdds": -166,
+        "overOdds": 114,
+        "underOdds": -145,
         "styleMatchupTitleEs": "Striking Técnico de 66% Defensa vs. Ritmo Asfixiante",
         "styleMatchupTitleEn": "66% StrDef Kickboxing vs. Blistering Pressure",
         "styleAdvantageFighterId": "akbar-abdullaev",
@@ -294,7 +209,7 @@
         ],
         "fighterA": {
           "fighterId": "mairon-santos-alves",
-          "americanOdds": 260,
+          "americanOdds": 250,
           "koOdds": 420,
           "subOdds": 1100,
           "decOdds": 460,
@@ -321,7 +236,7 @@
         },
         "fighterB": {
           "fighterId": "akbar-abdullaev",
-          "americanOdds": -325,
+          "americanOdds": -310,
           "koOdds": -120,
           "subOdds": 450,
           "decOdds": 380,
@@ -379,7 +294,7 @@
         ],
         "fighterA": {
           "fighterId": "magomed-tuchalov",
-          "americanOdds": -170,
+          "americanOdds": -185,
           "koOdds": 290,
           "subOdds": 340,
           "decOdds": 170,
@@ -406,7 +321,7 @@
         },
         "fighterB": {
           "fighterId": "ion-cutelaba",
-          "americanOdds": 142,
+          "americanOdds": 154,
           "koOdds": 250,
           "subOdds": 1100,
           "decOdds": 520,
@@ -444,7 +359,7 @@
     "shortTabEn": "Dec 12 • Vegas 335",
     "dateIso": "2026-12-12",
     "venue": "T-Mobile Arena, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
     "bouts": [
       {
         "id": "oliveira-vs-lopes",
@@ -646,7 +561,7 @@
         ],
         "fighterA": {
           "fighterId": "brandon-moreno",
-          "americanOdds": -225,
+          "americanOdds": -218,
           "koOdds": 440,
           "subOdds": 330,
           "decOdds": 110,
@@ -673,7 +588,7 @@
         },
         "fighterB": {
           "fighterId": "charles-johnson",
-          "americanOdds": 185,
+          "americanOdds": 180,
           "koOdds": 500,
           "subOdds": 680,
           "decOdds": 255,
@@ -700,91 +615,6 @@
         },
         "tacticalAngleEs": "Moreno (cuota proyectada -170) es más completo en 3 rounds, aunque Johnson (+145) está muy activo y suele robar asaltos por volumen.",
         "tacticalAngleEn": "Projected -170 Moreno leads in well-roundedness; active Johnson (+145) makes Over 2.5 (-185) the safest play."
-      },
-      {
-        "id": "pinas-vs-susurkaev",
-        "slotEs": "MAIN CARD • MEDIO • 3R",
-        "slotEn": "MAIN CARD • MIDDLEWEIGHT • 3R",
-        "division": "Middleweight",
-        "weightLb": "185 lb",
-        "rounds": 3,
-        "isMainEvent": false,
-        "isTitleOrSpecialEs": "Finalizadores Invictos",
-        "isTitleOrSpecialEn": "Finishing Firefight",
-        "overUnderRounds": 1.5,
-        "overOdds": 120,
-        "underOdds": -150,
-        "styleMatchupTitleEs": "Tormenta R1 (02:34 Prom.) vs. Invicto 12-0 de Kill Cliff",
-        "styleMatchupTitleEn": "R1 Tornado (02:34 Avg) vs. 12-0 Complete Attack",
-        "styleAdvantageFighterId": "baisangur-susurkaev",
-        "styleAdvantageReasonEs": "Pinas noqueó en R1 sus últimas 3 peleas pero absorbe 5.56 SApM; Susurkaev (12-0) defiende el 59% en pie y promedia 2.09 derribos/15m para controlar tras R1.",
-        "styleAdvantageReasonEn": "Pinas scored 3 straight R1 KOs yet absorbs 5.56 SApM; unbeaten 12-0 Susurkaev blends 59% StrDef & 2.09 TD/15m.",
-        "keyFactorsEs": [
-          "Damian Pinas (11-1) promedia apenas 02:34 de tiempo por pelea con 3 KOs en R1 en 2026.",
-          "Susurkaev (12-0) llega con triunfos en sumisión y TKO desde Kill Cliff FC.",
-          "Under 1.5 rounds (-150) capitaliza el caos inicial de Pinas."
-        ],
-        "keyFactorsEn": [
-          "Pinas (11-1) brings a blistering 02:34 average fight time with three R1 KOs in 2026.",
-          "Unbeaten Susurkaev (12-0) mixes submissions and TKO finishes out of Kill Cliff FC.",
-          "Under 1.5 rounds (-150) captures Pinas kill-or-be-killed pace."
-        ],
-        "fighterA": {
-          "fighterId": "damian-pinas",
-          "americanOdds": 135,
-          "koOdds": 185,
-          "subOdds": 1400,
-          "decOdds": 600,
-          "slpm": 6.05,
-          "strAccPct": 64,
-          "sapm": 5.56,
-          "strDefPct": 42,
-          "tdAvg": 0,
-          "tdDefPct": 86,
-          "avgFightTime": "02:34",
-          "campPrepEs": "Campamento en Porrada Training Center apostando por presión total en R1.",
-          "campPrepEn": "Porrada Training Center camp sharpening R1 pocket combinations.",
-          "layoffEs": "Muy activo • Ganó el 3 Oct 2026 en R1",
-          "layoffEn": "Super active • R1 KO on Oct 3, 2026",
-          "lastFightEs": "Noqueó en 1:15 a Pulyaev en octubre; sumó 3 KOs en primer round en 2026.",
-          "lastFightEn": "Scored his 3rd consecutive R1 KO of 2026 vs Pulyaev in October (1:15).",
-          "lastFive": [
-            "W",
-            "L",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        "fighterB": {
-          "fighterId": "baisangur-susurkaev",
-          "americanOdds": -165,
-          "koOdds": 230,
-          "subOdds": 290,
-          "decOdds": 380,
-          "slpm": 5.74,
-          "strAccPct": 54,
-          "sapm": 4.45,
-          "strDefPct": 59,
-          "tdAvg": 2.09,
-          "tdDefPct": 100,
-          "avgFightTime": "08:59",
-          "campPrepEs": "Campamento en Kill Cliff FC afinando derribos oportunos ante strikers.",
-          "campPrepEn": "Kill Cliff FC camp drilling level changes against aggressive boxers.",
-          "layoffEs": "6 meses • Sometió el 9 May 2026",
-          "layoffEn": "6 months • Sub win May 9, 2026",
-          "lastFightEs": "Mantuvo su invicto 12-0 sometiendo en R3 tras encadenar TKO y sumisión.",
-          "lastFightEn": "Moved to 12-0 with a R3 submission in May following R2 & R3 finishes.",
-          "lastFive": [
-            "W",
-            "W",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        "tacticalAngleEs": "Pinas en R1 vs Susurkaev (-165 proyectado) a largo plazo: la defensa de 42% de Pinas lo expone si la pelea supera los 4 minutos.",
-        "tacticalAngleEn": "Pinas R1 sprint vs Susurkaev (-165 projected) depth; Pinas 42% striking defense leaves openings if it extends."
       },
       {
         "id": "phillips-vs-ewing",
@@ -955,6 +785,91 @@
         },
         "tacticalAngleEs": "Cuota en vivo: Junior Tafa (+381) vs Quentin Pasley (-495). Con línea O/U en 2.5 rounds, el ritmo de golpeo y los intentos de derribo marcarán el valor en vivo.",
         "tacticalAngleEn": "Live line: Junior Tafa (+381) vs Quentin Pasley (-495). With the total set at 2.5 rounds, pace and takedown defense will dictate the edge."
+      },
+      {
+        "id": "jacqueline-cavalcanti-vs-michelle-montague",
+        "slotEs": "MAIN CARD • 3 ROUNDS",
+        "slotEn": "MAIN CARD • 3 ROUNDS",
+        "division": "Women's Bantamweight",
+        "weightLb": "135 lb",
+        "rounds": 3,
+        "isMainEvent": false,
+        "isTitleOrSpecialEs": "Choque en Women's Bantamweight",
+        "isTitleOrSpecialEn": "Women's Bantamweight Clash",
+        "overUnderRounds": 2.5,
+        "overOdds": -115,
+        "underOdds": -110,
+        "styleMatchupTitleEs": "Striker vs. Wrestler",
+        "styleMatchupTitleEn": "Striker vs. Wrestler",
+        "styleAdvantageFighterId": "jacqueline-cavalcanti",
+        "styleAdvantageReasonEs": "Jacqueline Cavalcanti llega con ventaja estadística en ritmo (5.30 SLpM) y defensa de derribo (86%) frente a Michelle Montague.",
+        "styleAdvantageReasonEn": "Jacqueline Cavalcanti brings stronger statistical output (5.30 SLpM) and 86% takedown defense into this matchup against Michelle Montague.",
+        "keyFactorsEs": [
+          "Volumen de golpeo: Jacqueline Cavalcanti (5.30 SLpM) vs Michelle Montague (2.77 SLpM).",
+          "Lucha y defensa: 86% vs 0% de defensa de derribos.",
+          "Envergadura: 178 cm frente a 174 cm en 3 asaltos."
+        ],
+        "keyFactorsEn": [
+          "Striking volume: Jacqueline Cavalcanti (5.30 SLpM) vs Michelle Montague (2.77 SLpM).",
+          "Grappling defense: 86% vs 0% takedown defense.",
+          "Reach battle: 178 cm vs 174 cm scheduled for 3 rounds."
+        ],
+        "fighterA": {
+          "fighterId": "jacqueline-cavalcanti",
+          "americanOdds": -125,
+          "koOdds": 548,
+          "subOdds": 2330,
+          "decOdds": 178,
+          "slpm": 5.3,
+          "strAccPct": 47,
+          "sapm": 2.98,
+          "strDefPct": 69,
+          "tdAvg": 1.1,
+          "tdDefPct": 86,
+          "avgFightTime": "15:00",
+          "campPrepEs": "Campamento en Syndicate MMA enfocado en Striker.",
+          "campPrepEn": "Training camp at Syndicate MMA sharpening Striker.",
+          "layoffEs": "Activo en la cartelera actual • Récord 10-2",
+          "layoffEn": "Active roster contender • Record 10-2",
+          "lastFightEs": "Récord profesional 10-2 (3 KO, 0 SUB, 7 DEC).",
+          "lastFightEn": "Pro record 10-2 (3 KO, 0 SUB, 7 DEC).",
+          "lastFive": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "fighterB": {
+          "fighterId": "michelle-montague",
+          "americanOdds": 106,
+          "koOdds": 1823,
+          "subOdds": 208,
+          "decOdds": 823,
+          "slpm": 2.77,
+          "strAccPct": 49,
+          "sapm": 2.47,
+          "strDefPct": 42,
+          "tdAvg": 3.5,
+          "tdDefPct": 66,
+          "avgFightTime": "11:20",
+          "campPrepEs": "Campamento en American Top Team enfocado en Wrestler.",
+          "campPrepEn": "Training camp at American Top Team sharpening Wrestler.",
+          "layoffEs": "Activo en la cartelera actual • Récord 8-0",
+          "layoffEn": "Active roster contender • Record 8-0",
+          "lastFightEs": "Récord profesional 8-0 (0 KO, 6 SUB, 2 DEC).",
+          "lastFightEn": "Pro record 8-0 (0 KO, 6 SUB, 2 DEC).",
+          "lastFive": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "tacticalAngleEs": "Cuota en vivo: Jacqueline Cavalcanti (-125) vs Michelle Montague (+106). Con línea O/U en 2.5 rounds, el ritmo de golpeo y los intentos de derribo marcarán el valor en vivo.",
+        "tacticalAngleEn": "Live line: Jacqueline Cavalcanti (-125) vs Michelle Montague (+106). With the total set at 2.5 rounds, pace and takedown defense will dictate the edge."
       }
     ]
   },
@@ -966,7 +881,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -1488,7 +1403,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -1585,7 +1500,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -2022,7 +1937,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
