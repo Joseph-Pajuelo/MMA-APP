@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-04T19:44:59.673Z",
+  "savedAt": "2026-12-05T19:20:01.440Z",
   "articles": [
     {
       "id": 50666818,
@@ -9,8 +9,8 @@
       "type": "HeadlineNews",
       "headline": "Adesanya to face Kopylov after UFC pulls Magomedov from bout with illness",
       "description": "Former champion Israel Adesanya will now face Roman Kopylov on Saturday night's Fight Night card after the UFC pulled Shara Magomedov from the bout due to an illness.",
-      "lastModified": "2026-12-03T18:35:08Z",
-      "published": "2026-12-03T18:35:08Z",
+      "lastModified": "2026-12-04T20:00:46Z",
+      "published": "2026-12-04T20:00:46Z",
       "images": [
         {
           "dataSourceIdentifier": "eec61382aa791",
@@ -2769,7 +2769,7 @@
         }
       },
       "premium": false,
-      "headlineEs": "Amanda Nunes quiere revancha tras perder por sumisión ante Kayla Harrison en UFC 334",
+      "headlineEs": "Amanda Nunes quiere revancha tras derrota por sumisión ante Kayla Harrison en UFC 334",
       "descriptionEs": "Amanda Nunes está pidiendo una revancha contra Kayla Harrison después de que ella se rindiera y sufriera una derrota por sumisión en su pelea por el título de peso gallo en UFC 334.",
       "headlinePt": "Amanda Nunes quer revanche após derrota por finalização para Kayla Harrison no UFC 334",
       "descriptionPt": "Amanda Nunes está pedindo uma revanche contra Kayla Harrison depois que ela bateu e sofreu uma derrota por finalização na luta pelo título peso galo no UFC 334."
@@ -3448,7 +3448,7 @@
       "premium": false,
       "headlineEs": "Ciryl Gane sobrevive al ataque inicial y supera a Josh Hokit en el evento principal de UFC 334",
       "descriptionEs": "Ciryl Gane obtuvo todo lo que pudo de Josh Hokit en una pelea de cinco asaltos, pero tomó el mando tarde para defender su título de peso pesado en UFC 334.",
-      "headlinePt": "Ciryl Gane sobrevive ao ataque inicial e derrota Josh Hokit na luta principal do UFC 334",
+      "headlinePt": "Ciryl Gane sobrevive ao ataque inicial e vence Josh Hokit na luta principal do UFC 334",
       "descriptionPt": "Ciryl Gane conseguiu tudo o que pôde de Josh Hokit em uma luta de cinco rounds, mas assumiu o comando tarde para defender seu título dos pesos pesados ​​no UFC 334."
     }
   ]
