@@ -1,201 +1,6 @@
 {
-  "savedAt": "2026-12-05T19:20:01.440Z",
+  "savedAt": "2026-12-06T19:20:49.078Z",
   "articles": [
-    {
-      "id": 50666818,
-      "nowId": "1-50666818",
-      "contentKey": "50666818-1-5-1",
-      "dataSourceIdentifier": "d072c7a0313c8",
-      "type": "HeadlineNews",
-      "headline": "Adesanya to face Kopylov after UFC pulls Magomedov from bout with illness",
-      "description": "Former champion Israel Adesanya will now face Roman Kopylov on Saturday night's Fight Night card after the UFC pulled Shara Magomedov from the bout due to an illness.",
-      "lastModified": "2026-12-04T20:00:46Z",
-      "published": "2026-12-04T20:00:46Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "eec61382aa791",
-          "id": 48300620,
-          "type": "header",
-          "name": "Israel Adesanya [600x400]",
-          "caption": "Israel Adesanya isn't ready to enter the 'final chapter' of his UFC career, saying he still loves the feeling of 'winning'",
-          "credit": "Chris Unger/Zuffa LLC",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2026/0325/r1633510_600x400_3-2.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 409224,
-          "type": "topic",
-          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-          "description": "news",
-          "sportId": 0,
-          "topicId": 781
-        },
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 180477,
-          "type": "athlete",
-          "uid": "s:3301~a:4285679",
-          "guid": "d8b87175-656c-6805-bc26-64325a566122",
-          "description": "Israel Adesanya",
-          "sportId": 3301,
-          "athleteId": 4285679,
-          "athlete": {
-            "id": 4285679,
-            "description": "Israel Adesanya",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4285679/israel-adesanya"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4285679/israel-adesanya"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 379244,
-          "type": "athlete",
-          "uid": "s:3301~a:4421784",
-          "guid": "1610eec0-ae78-d8de-3fe2-7c397fc528d3",
-          "description": "Shara Magomedov",
-          "sportId": 3301,
-          "athleteId": 4421784,
-          "athlete": {
-            "id": 4421784,
-            "description": "Shara Magomedov",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4421784/shara-magomedov"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4421784/shara-magomedov"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 181270,
-          "type": "athlete",
-          "uid": "s:3301~a:4300149",
-          "guid": "0180f755-bea6-22fd-2788-2ce490a578da",
-          "description": "Roman Kopylov",
-          "sportId": 3301,
-          "athleteId": 4300149,
-          "athlete": {
-            "id": 4300149,
-            "description": "Roman Kopylov",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4300149/roman-kopylov"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4300149/roman-kopylov"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50666818"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50666818"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50666818"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50666818/adesanya-face-kopylov-magomedov-pulls-illness"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Adesanya se enfrentará a Kopylov después de que UFC sacara a Magomedov de la pelea por enfermedad",
-      "descriptionEs": "El ex campeón Israel Adesanya ahora se enfrentará a Roman Kopylov en la cartelera Fight Night del sábado por la noche después de que UFC retirara a Shara Magomedov de la pelea debido a una enfermedad.",
-      "headlinePt": "Adesanya enfrentará Kopylov após UFC tirar Magomedov da luta por doença",
-      "descriptionPt": "O ex-campeão Israel Adesanya agora enfrentará Roman Kopylov no card Fight Night de sábado à noite, depois que o UFC retirou Shara Magomedov da luta devido a uma doença."
-    },
     {
       "id": 50669517,
       "nowId": "1-50669517",
@@ -2586,7 +2391,7 @@
       "headlineEs": "Tribunal de Abu Dabi reduce sentencias para ocho personas en la pelea entre Nurmagomedov y Dvalishvili",
       "descriptionEs": "Un tribunal de Abu Dhabi ha reducido las sentencias de ocho acusados, incluidos seis miembros del Equipo Nurmagomedov, por su participación en la salvaje pelea de hotel de la semana pasada en la capital de los Emiratos Árabes Unidos.",
       "headlinePt": "Tribunal de Abu Dhabi reduz sentenças para 8 pessoas na briga Nurmagomedov-Dvalishvili",
-      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga na semana passada em um hotel na capital dos Emirados Árabes Unidos."
+      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga da semana passada em um hotel na capital dos Emirados Árabes Unidos."
     },
     {
       "id": 50504744,
@@ -3277,7 +3082,7 @@
       },
       "premium": false,
       "headlineEs": "Gane merece una pelea en casa; Nunes luchó directo a las manos de Harrison",
-      "descriptionEs": "Ciryl Gane merece una oportunidad de ganarse a los fanáticos, mientras que Amanda Nunes peleó mal contra Kayla Harrison.",
+      "descriptionEs": "Ciryl Gane merece la oportunidad de ganarse a los fanáticos, mientras que Amanda Nunes peleó mal contra Kayla Harrison.",
       "headlinePt": "Gane merece uma luta em casa; Nunes lutou direto nas mãos de Harrison",
       "descriptionPt": "Ciryl Gane merece uma chance de conquistar os fãs, enquanto Amanda Nunes fez a luta errada contra Kayla Harrison."
     },
@@ -3448,8 +3253,244 @@
       "premium": false,
       "headlineEs": "Ciryl Gane sobrevive al ataque inicial y supera a Josh Hokit en el evento principal de UFC 334",
       "descriptionEs": "Ciryl Gane obtuvo todo lo que pudo de Josh Hokit en una pelea de cinco asaltos, pero tomó el mando tarde para defender su título de peso pesado en UFC 334.",
-      "headlinePt": "Ciryl Gane sobrevive ao ataque inicial e vence Josh Hokit na luta principal do UFC 334",
+      "headlinePt": "Ciryl Gane sobrevive ao ataque inicial e derrota Josh Hokit na luta principal do UFC 334",
       "descriptionPt": "Ciryl Gane conseguiu tudo o que pôde de Josh Hokit em uma luta de cinco rounds, mas assumiu o comando tarde para defender seu título dos pesos pesados ​​no UFC 334."
+    },
+    {
+      "id": 50444358,
+      "nowId": "1-50444358",
+      "contentKey": "50444358-1-6-1",
+      "dataSourceIdentifier": "bae6f9ee18e5a",
+      "type": "Story",
+      "headline": "UFC 334 results: Gane defeats Hokit, Harrison submits Nunes",
+      "description": "Both champions retained their titles at UFC 334. Relive all the action from Madison Square Garden.",
+      "lastModified": "2026-11-15T06:30:23Z",
+      "published": "2026-11-15T06:30:23Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "5dd074e64bf2c",
+          "id": 50488232,
+          "type": "header",
+          "name": "Ciryl Gane vs. Josh Hokit 20261115 [1296x729]",
+          "caption": "Ciryl Gane, left, defeated Josh Hokit by unanimous decision to retain the heavyweight championship at UFC 334 at Madison Square Garden in New York on Saturday.",
+          "alt": "Ciryl Gane of France punches Josh Hokit in their heavyweight championship fight during the UFC 334 event at Madison Square Garden on November 14, 2026 in New York City.",
+          "credit": "Photo by Cooper Neill/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1115/r1746007_2_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "899397ccda5f8",
+          "id": 50488017,
+          "type": "header",
+          "name": "Kayla Harrison vs. Amanda Nunes 20261115 [1296x729]",
+          "caption": "Kayla Harrison, top, submitted Amanda Nunes to retain the women's bantamweight championship at UFC 334 at New York's Madison Square Garden on Saturday.",
+          "alt": "Kayla Harrison (top) submits Amanda Nunes of Brazil in their women's bantamweight championship fight during the UFC 334 event at Madison Square Garden on November 14, 2026 in New York City.",
+          "credit": "Photo by Cooper Neill/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1115/r1746009_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "8cada9bfff865",
+          "id": 50484306,
+          "type": "header",
+          "name": "Ciryl Gane and Josh Hokit 20261114 [1296x729]",
+          "caption": "Ciryl Gane, left, puts his UFC heavyweight championship on the line against Josh Hokit in the main event at UFC 334 on Saturday.",
+          "alt": "Ciryl Gane of France and Josh Hokit face off during the UFC 334 ceremonial weigh-in at Infosys Theater at Madison Square Garden on November 13, 2026 in New York City.",
+          "credit": "Photo by Cooper Neill/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1114/r1745890_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "6a027d2f24141",
+          "id": 50444333,
+          "type": "header",
+          "name": "Ciryl Gane [1296x729]",
+          "caption": "Ciryl Gane puts the UFC heavyweight championship on the line against Josh Hokit in the main event at UFC 334 on Saturday night.",
+          "credit": "Jeff Bottari/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1110/r1744082_1296x729_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 630789,
+          "type": "athlete",
+          "uid": "s:20~l:28~a:4049391",
+          "guid": "46360795-e619-ebf7-0bda-c5d20a45cea9",
+          "description": "Josh Hokit",
+          "sportId": 28,
+          "athleteId": 4049391,
+          "athlete": {
+            "id": 4049391,
+            "description": "Josh Hokit",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/nfl/player/_/id/4049391/josh-hokit"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/nfl/player/_/id/4049391/josh-hokit"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 383821,
+          "type": "athlete",
+          "uid": "s:3301~a:4426000",
+          "guid": "b2bfb778-01a5-a5f9-b95b-364ed305b363",
+          "description": "Ciryl Gane",
+          "sportId": 3301,
+          "athleteId": 4426000,
+          "athlete": {
+            "id": 4426000,
+            "description": "Ciryl Gane",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4426000/ciryl-gane"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4426000/ciryl-gane"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 184423,
+          "type": "athlete",
+          "uid": "s:3301~a:4332765",
+          "guid": "5b3a79bb-df46-1b51-6876-c8bd3c0cfdf1",
+          "description": "Kayla Harrison",
+          "sportId": 3301,
+          "athleteId": 4332765,
+          "athlete": {
+            "id": 4332765,
+            "description": "Kayla Harrison",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 100018,
+          "type": "athlete",
+          "uid": "s:3301~a:2516131",
+          "guid": "2bb03338-6f60-062f-cb6a-3bf34a352a24",
+          "description": "Amanda Nunes",
+          "sportId": 3301,
+          "athleteId": 2516131,
+          "athlete": {
+            "id": 2516131,
+            "description": "Amanda Nunes",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2516131/amanda-nunes"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2516131/amanda-nunes"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50444358"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50444358"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50444358"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50444358/ufc-334-live-results-analysis-ciryl-gane-josh-hokit"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Resultados de UFC 334: Gane derrota a Hokit, Harrison somete a Nunes",
+      "descriptionEs": "Ambos campeones retuvieron sus títulos en UFC 334. Revive toda la acción desde el Madison Square Garden.",
+      "headlinePt": "Resultados do UFC 334: Gane derrota Hokit, Harrison finaliza Nunes",
+      "descriptionPt": "Ambos os campeões mantiveram seus títulos no UFC 334. Reviva toda a ação do Madison Square Garden."
     }
   ]
 }
