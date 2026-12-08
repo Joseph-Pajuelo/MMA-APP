@@ -39,7 +39,7 @@
         ],
         "fighterA": {
           "fighterId": "charles-oliveira",
-          "americanOdds": -142,
+          "americanOdds": -148,
           "koOdds": 290,
           "subOdds": 175,
           "decOdds": 420,
@@ -66,7 +66,7 @@
         },
         "fighterB": {
           "fighterId": "diego-lopes",
-          "americanOdds": 120,
+          "americanOdds": 124,
           "koOdds": 215,
           "subOdds": 460,
           "decOdds": 440,
@@ -124,7 +124,7 @@
         ],
         "fighterA": {
           "fighterId": "alex-pereira",
-          "americanOdds": 180,
+          "americanOdds": 160,
           "koOdds": 215,
           "subOdds": 2800,
           "decOdds": 620,
@@ -151,7 +151,7 @@
         },
         "fighterB": {
           "fighterId": "sergei-pavlovich",
-          "americanOdds": -218,
+          "americanOdds": -192,
           "koOdds": -130,
           "subOdds": 2500,
           "decOdds": 500,
@@ -294,7 +294,7 @@
         ],
         "fighterA": {
           "fighterId": "kyler-phillips",
-          "americanOdds": 220,
+          "americanOdds": 225,
           "koOdds": 360,
           "subOdds": 520,
           "decOdds": 175,
@@ -321,7 +321,7 @@
         },
         "fighterB": {
           "fighterId": "ethyn-ewing",
-          "americanOdds": -270,
+          "americanOdds": -278,
           "koOdds": 260,
           "subOdds": 620,
           "decOdds": 230,
@@ -360,8 +360,8 @@
         "isTitleOrSpecialEs": "Choque en Light Heavyweight",
         "isTitleOrSpecialEn": "Light Heavyweight Clash",
         "overUnderRounds": 1.5,
-        "overOdds": 220,
-        "underOdds": -298,
+        "overOdds": 230,
+        "underOdds": -315,
         "styleMatchupTitleEs": "Striker vs. Wrestler",
         "styleMatchupTitleEn": "Striker vs. Wrestler",
         "styleAdvantageFighterId": "quentin-pasley",
@@ -379,7 +379,7 @@
         ],
         "fighterA": {
           "fighterId": "shiyunia-tafua",
-          "americanOdds": 285,
+          "americanOdds": 275,
           "koOdds": 492,
           "subOdds": 2400,
           "decOdds": 1800,
@@ -406,7 +406,7 @@
         },
         "fighterB": {
           "fighterId": "quentin-pasley",
-          "americanOdds": -360,
+          "americanOdds": -345,
           "koOdds": 1102,
           "subOdds": 1703,
           "decOdds": 110,
@@ -1180,7 +1180,7 @@
         ],
         "fighterA": {
           "fighterId": "joshua-van",
-          "americanOdds": -135,
+          "americanOdds": -125,
           "koOdds": 270,
           "subOdds": 900,
           "decOdds": 165,
