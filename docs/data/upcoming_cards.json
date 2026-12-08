@@ -7,7 +7,7 @@
     "shortTabEn": "Dec 12 • Vegas 335",
     "dateIso": "2026-12-12",
     "venue": "T-Mobile Arena, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-08",
     "bouts": [
       {
         "id": "oliveira-vs-lopes",
@@ -20,8 +20,8 @@
         "isTitleOrSpecialEs": "Título BMF • Ligero",
         "isTitleOrSpecialEn": "BMF Title • Lightweight",
         "overUnderRounds": 2.5,
-        "overOdds": 110,
-        "underOdds": -140,
+        "overOdds": -110,
+        "underOdds": -120,
         "styleMatchupTitleEs": "Jiu-Jitsu Ofensivo Total (37-11) vs. Explosividad (28-8)",
         "styleMatchupTitleEn": "Record BJJ Threat (37-11) vs. Explosive Hands (28-8)",
         "styleAdvantageFighterId": "charles-oliveira",
@@ -39,7 +39,7 @@
         ],
         "fighterA": {
           "fighterId": "charles-oliveira",
-          "americanOdds": -148,
+          "americanOdds": -142,
           "koOdds": 290,
           "subOdds": 175,
           "decOdds": 420,
@@ -66,7 +66,7 @@
         },
         "fighterB": {
           "fighterId": "diego-lopes",
-          "americanOdds": 124,
+          "americanOdds": 120,
           "koOdds": 215,
           "subOdds": 460,
           "decOdds": 440,
@@ -105,8 +105,8 @@
         "isTitleOrSpecialEs": "Duelo de Poder 265 lb",
         "isTitleOrSpecialEn": "Heavyweight Power Clash",
         "overUnderRounds": 1.5,
-        "overOdds": -105,
-        "underOdds": -125,
+        "overOdds": -110,
+        "underOdds": -120,
         "styleMatchupTitleEs": "Calf Kicks & Gancho Izquierdo vs. Alcance Masivo (213 cm)",
         "styleMatchupTitleEn": "61% Sniper Precision vs. 213 cm Heavy Hands",
         "styleAdvantageFighterId": "sergei-pavlovich",
@@ -190,8 +190,8 @@
         "isTitleOrSpecialEs": "Ex Campeón #8 vs Contendiente #14",
         "isTitleOrSpecialEn": "Former Champ #8 vs #14 Contender",
         "overUnderRounds": 2.5,
-        "overOdds": -345,
-        "underOdds": 250,
+        "overOdds": -395,
+        "underOdds": 280,
         "styleMatchupTitleEs": "Boxeo + Transiciones (24-10) vs. Volumen Ambidiestro (20-9)",
         "styleMatchupTitleEn": "Championship Boxing + BJJ vs. High-Pace Volume",
         "styleAdvantageFighterId": "brandon-moreno",
@@ -209,7 +209,7 @@
         ],
         "fighterA": {
           "fighterId": "brandon-moreno",
-          "americanOdds": -230,
+          "americanOdds": -238,
           "koOdds": 440,
           "subOdds": 330,
           "decOdds": 110,
@@ -236,7 +236,7 @@
         },
         "fighterB": {
           "fighterId": "charles-johnson",
-          "americanOdds": 190,
+          "americanOdds": 195,
           "koOdds": 500,
           "subOdds": 680,
           "decOdds": 255,
@@ -275,8 +275,8 @@
         "isTitleOrSpecialEs": "Veterano vs Prospecto 10-2",
         "isTitleOrSpecialEn": "Veteran vs Rising 10-2 Prospect",
         "overUnderRounds": 2.5,
-        "overOdds": -210,
-        "underOdds": 160,
+        "overOdds": -215,
+        "underOdds": 165,
         "styleMatchupTitleEs": "Lucha Dinámica (2.82 TD) vs. Volumen Brutal (7.44 SLpM)",
         "styleMatchupTitleEn": "Matrix Grappling (2.82 TD) vs. 7.44 SLpM Surge",
         "styleAdvantageFighterId": "ethyn-ewing",
@@ -294,7 +294,7 @@
         ],
         "fighterA": {
           "fighterId": "kyler-phillips",
-          "americanOdds": 225,
+          "americanOdds": 220,
           "koOdds": 360,
           "subOdds": 520,
           "decOdds": 175,
@@ -321,7 +321,7 @@
         },
         "fighterB": {
           "fighterId": "ethyn-ewing",
-          "americanOdds": -278,
+          "americanOdds": -270,
           "koOdds": 260,
           "subOdds": 620,
           "decOdds": 230,
@@ -359,9 +359,9 @@
         "isMainEvent": false,
         "isTitleOrSpecialEs": "Choque en Light Heavyweight",
         "isTitleOrSpecialEn": "Light Heavyweight Clash",
-        "overUnderRounds": 2.5,
-        "overOdds": -115,
-        "underOdds": -110,
+        "overUnderRounds": 1.5,
+        "overOdds": 220,
+        "underOdds": -298,
         "styleMatchupTitleEs": "Striker vs. Wrestler",
         "styleMatchupTitleEn": "Striker vs. Wrestler",
         "styleAdvantageFighterId": "quentin-pasley",
@@ -379,7 +379,7 @@
         ],
         "fighterA": {
           "fighterId": "shiyunia-tafua",
-          "americanOdds": 275,
+          "americanOdds": 285,
           "koOdds": 492,
           "subOdds": 2400,
           "decOdds": 1800,
@@ -406,7 +406,7 @@
         },
         "fighterB": {
           "fighterId": "quentin-pasley",
-          "americanOdds": -355,
+          "americanOdds": -360,
           "koOdds": 1102,
           "subOdds": 1703,
           "decOdds": 110,
@@ -445,8 +445,8 @@
         "isTitleOrSpecialEs": "Choque en Women's Bantamweight",
         "isTitleOrSpecialEn": "Women's Bantamweight Clash",
         "overUnderRounds": 2.5,
-        "overOdds": -115,
-        "underOdds": -110,
+        "overOdds": -230,
+        "underOdds": 175,
         "styleMatchupTitleEs": "Striker vs. Wrestler",
         "styleMatchupTitleEn": "Striker vs. Wrestler",
         "styleAdvantageFighterId": "jacqueline-cavalcanti",
@@ -464,7 +464,7 @@
         ],
         "fighterA": {
           "fighterId": "jacqueline-cavalcanti",
-          "americanOdds": 130,
+          "americanOdds": 136,
           "koOdds": 548,
           "subOdds": 2330,
           "decOdds": 178,
@@ -491,7 +491,7 @@
         },
         "fighterB": {
           "fighterId": "michelle-montague",
-          "americanOdds": -155,
+          "americanOdds": -162,
           "koOdds": 1823,
           "subOdds": 208,
           "decOdds": 823,
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-08",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -1051,7 +1051,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-08",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -1148,7 +1148,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-08",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -1265,7 +1265,7 @@
         ],
         "fighterA": {
           "fighterId": "carlos-prates",
-          "americanOdds": -180,
+          "americanOdds": -185,
           "koOdds": 155,
           "subOdds": 1400,
           "decOdds": 420,
@@ -1292,7 +1292,7 @@
         },
         "fighterB": {
           "fighterId": "michael-morales",
-          "americanOdds": 150,
+          "americanOdds": 154,
           "koOdds": 225,
           "subOdds": 1200,
           "decOdds": 360,
@@ -1585,7 +1585,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-08",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1767,7 +1767,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-08",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",
