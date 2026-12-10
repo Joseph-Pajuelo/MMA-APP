@@ -2,7 +2,7 @@
     <uses-permission android:name="android.permission.INTERNET"/>
 
     <application
-        android:label="MMA Quiz &amp; News"
+        android:label="Banger Fighters"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

@@ -110,15 +110,18 @@ class HomeScreen extends StatelessWidget {
                                 ),
                                 const SizedBox(width: 8),
                                 Expanded(
-                                  child: Text(
-                                    t.appName.toUpperCase(),
-                                    maxLines: 1,
-                                    overflow: TextOverflow.ellipsis,
-                                    style: TextStyle(
-                                      color: AppColors.text,
-                                      fontSize: isCompact ? 18 : 24,
-                                      fontWeight: FontWeight.w900,
-                                      letterSpacing: 0.8,
+                                  child: FittedBox(
+                                    fit: BoxFit.scaleDown,
+                                    alignment: Alignment.centerLeft,
+                                    child: Text(
+                                      t.appName.toUpperCase(),
+                                      maxLines: 1,
+                                      style: TextStyle(
+                                        color: AppColors.text,
+                                        fontSize: isCompact ? 18 : 22,
+                                        fontWeight: FontWeight.w900,
+                                        letterSpacing: 0.6,
+                                      ),
                                     ),
                                   ),
                                 ),
