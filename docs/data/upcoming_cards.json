@@ -7,7 +7,7 @@
     "shortTabEn": "Dec 12 • Vegas 335",
     "dateIso": "2026-12-12",
     "venue": "T-Mobile Arena, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "bouts": [
       {
         "id": "oliveira-vs-lopes",
@@ -39,7 +39,7 @@
         ],
         "fighterA": {
           "fighterId": "charles-oliveira",
-          "americanOdds": -148,
+          "americanOdds": -155,
           "koOdds": 290,
           "subOdds": 175,
           "decOdds": 420,
@@ -66,7 +66,7 @@
         },
         "fighterB": {
           "fighterId": "diego-lopes",
-          "americanOdds": 124,
+          "americanOdds": 130,
           "koOdds": 215,
           "subOdds": 460,
           "decOdds": 440,
@@ -190,8 +190,8 @@
         "isTitleOrSpecialEs": "Ex Campeón #8 vs Contendiente #14",
         "isTitleOrSpecialEn": "Former Champ #8 vs #14 Contender",
         "overUnderRounds": 2.5,
-        "overOdds": -395,
-        "underOdds": 280,
+        "overOdds": -410,
+        "underOdds": 290,
         "styleMatchupTitleEs": "Boxeo + Transiciones (24-10) vs. Volumen Ambidiestro (20-9)",
         "styleMatchupTitleEn": "Championship Boxing + BJJ vs. High-Pace Volume",
         "styleAdvantageFighterId": "brandon-moreno",
@@ -360,8 +360,8 @@
         "isTitleOrSpecialEs": "Choque en Light Heavyweight",
         "isTitleOrSpecialEn": "Light Heavyweight Clash",
         "overUnderRounds": 1.5,
-        "overOdds": 230,
-        "underOdds": -315,
+        "overOdds": 190,
+        "underOdds": -280,
         "styleMatchupTitleEs": "Striker vs. Wrestler",
         "styleMatchupTitleEn": "Striker vs. Wrestler",
         "styleAdvantageFighterId": "quentin-pasley",
@@ -379,7 +379,7 @@
         ],
         "fighterA": {
           "fighterId": "shiyunia-tafua",
-          "americanOdds": 275,
+          "americanOdds": 280,
           "koOdds": 492,
           "subOdds": 2400,
           "decOdds": 1800,
@@ -406,7 +406,7 @@
         },
         "fighterB": {
           "fighterId": "quentin-pasley",
-          "americanOdds": -345,
+          "americanOdds": -355,
           "koOdds": 1102,
           "subOdds": 1703,
           "decOdds": 110,
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -1051,7 +1051,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -1148,7 +1148,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -1585,7 +1585,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1767,7 +1767,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-10",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",
