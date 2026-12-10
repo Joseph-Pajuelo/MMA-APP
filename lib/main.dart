@@ -35,7 +35,7 @@ class OctaPlayApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'MMA Predictions, Quiz & News',
+      title: 'Banger Fighters',
       debugShowCheckedModeBanner: false,
       theme: ThemeData.dark().copyWith(
         scaffoldBackgroundColor: AppColors.bg,

@@ -107,6 +107,29 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
     }
   }
 
+  void _toggleCustomPick(String slipKey, String displayName, int odds) {
+    HapticFeedback.selectionClick();
+    var addedMultiLeg = false;
+    setState(() {
+      final existing = _slip[slipKey];
+      if (existing != null && existing.fighterName == displayName) {
+        _slip.remove(slipKey);
+      } else {
+        _slip[slipKey] = BettingSlipSelection(
+          boutId: slipKey,
+          fighterId: slipKey,
+          fighterName: displayName,
+          americanOdds: odds,
+        );
+        addedMultiLeg = _slip.length >= 2;
+      }
+    });
+    SoundService.instance.playHit();
+    if (addedMultiLeg) {
+      _confetti.burst(mega: false);
+    }
+  }
+
   Future<void> _unlockTacticalAngle(String boutId) async {
     final earned = await AdManager.instance.showRewardedAd();
     if (!mounted || !earned) return;
@@ -773,10 +796,198 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
     BoutAnalysis analysis,
     AppStrings t,
   ) {
+    final safeKey = '${bout.id}_safe';
+    final riskyKey = '${bout.id}_risky';
+    final ouKey = '${bout.id}_ou';
+    final safeSelected = _slip[safeKey]?.fighterName == analysis.safePlay.label(widget.lang);
+    final riskySelected = _slip[riskyKey]?.fighterName == analysis.riskyPlay.label(widget.lang);
+    final ou = bout.overUnderRounds;
+    final overLabel = t.overRoundsLabel(ou);
+    final underLabel = t.underRoundsLabel(ou);
+    final overSelected = _slip[ouKey]?.fighterName == '${a.name.split(' ').last}/${b.name.split(' ').last} $overLabel';
+    final underSelected = _slip[ouKey]?.fighterName == '${a.name.split(' ').last}/${b.name.split(' ').last} $underLabel';
+    final lastPair = '${a.name.split(' ').last}/${b.name.split(' ').last}';
+
     return Column(
       key: ValueKey('stats_${bout.id}'),
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        // 1. Recommended 2 Plays: Safe Pick vs Bold Value Pick
+        Container(
+          padding: const EdgeInsets.all(12),
+          decoration: BoxDecoration(
+            color: AppColors.bg,
+            borderRadius: BorderRadius.circular(14),
+            border: Border.all(color: AppColors.gold.withValues(alpha: 0.45)),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Expanded(
+                    child: Text(
+                      t.suggestedPlaysTitle.toUpperCase(),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        color: AppColors.gold,
+                        fontSize: 10.5,
+                        fontWeight: FontWeight.w900,
+                        letterSpacing: 0.7,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 6),
+                  Text(
+                    t.tapToSimulate,
+                    style: const TextStyle(
+                      color: AppColors.textDim,
+                      fontSize: 10,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 8),
+              LayoutBuilder(
+                builder: (_, playBox) {
+                  final safeCard = _buildSuggestedPlayCard(
+                    play: analysis.safePlay,
+                    badge: t.safePlayBadge,
+                    accent: AppColors.exact,
+                    selected: safeSelected,
+                    onTap: () => _toggleCustomPick(
+                      safeKey,
+                      analysis.safePlay.label(widget.lang),
+                      analysis.safePlay.americanOdds,
+                    ),
+                  );
+                  final riskyCard = _buildSuggestedPlayCard(
+                    play: analysis.riskyPlay,
+                    badge: t.riskyPlayBadge,
+                    accent: AppColors.primaryBright,
+                    selected: riskySelected,
+                    onTap: () => _toggleCustomPick(
+                      riskyKey,
+                      analysis.riskyPlay.label(widget.lang),
+                      analysis.riskyPlay.americanOdds,
+                    ),
+                  );
+                  if (playBox.maxWidth >= 540) {
+                    return IntrinsicHeight(
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Expanded(child: safeCard),
+                          const SizedBox(width: 8),
+                          Expanded(child: riskyCard),
+                        ],
+                      ),
+                    );
+                  }
+                  return Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      safeCard,
+                      const SizedBox(height: 8),
+                      riskyCard,
+                    ],
+                  );
+                },
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 10),
+
+        // 2. Total Rounds Over / Under Prediction + Interactive Odds
+        Container(
+          padding: const EdgeInsets.all(12),
+          decoration: BoxDecoration(
+            color: AppColors.bg,
+            borderRadius: BorderRadius.circular(14),
+            border: Border.all(color: AppColors.border),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Expanded(
+                    child: Text(
+                      t.roundsMarketTitle.toUpperCase(),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        color: AppColors.cyan,
+                        fontSize: 10,
+                        fontWeight: FontWeight.w900,
+                        letterSpacing: 0.7,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 6),
+                  Text(
+                    'O/U $ou ROUNDS',
+                    style: const TextStyle(
+                      color: AppColors.textMuted,
+                      fontSize: 10.5,
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 8),
+              _ProbRow(
+                nameA: overLabel,
+                nameB: underLabel,
+                pctA: analysis.overProb,
+                pctB: analysis.underProb,
+                label: '',
+                colorA: AppColors.cyan,
+                colorB: AppColors.purple,
+              ),
+              const SizedBox(height: 8),
+              Row(
+                children: [
+                  Expanded(
+                    child: _buildRoundsPickBtn(
+                      label: overLabel,
+                      odds: bout.overOdds,
+                      selected: overSelected,
+                      accent: AppColors.cyan,
+                      onTap: () => _toggleCustomPick(
+                        ouKey,
+                        '$lastPair $overLabel',
+                        bout.overOdds,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: _buildRoundsPickBtn(
+                      label: underLabel,
+                      odds: bout.underOdds,
+                      selected: underSelected,
+                      accent: AppColors.purple,
+                      onTap: () => _toggleCustomPick(
+                        ouKey,
+                        '$lastPair $underLabel',
+                        bout.underOdds,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 10),
+
+        // 3. Model vs Market & Method Projection
         Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(
@@ -802,7 +1013,7 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
                 nameB: b.name.split(' ').last,
                 pctA: analysis.modelProbA,
                 pctB: analysis.modelProbB,
-                label: 'OctaPlay Model',
+                label: t.modelLabel,
                 colorA: AppColors.primary,
                 colorB: AppColors.blueCorner,
               ),
@@ -884,6 +1095,163 @@ class _FightCardsScreenState extends State<FightCardsScreen> {
           ),
         ),
       ],
+    );
+  }
+
+  Widget _buildSuggestedPlayCard({
+    required RecommendedPlay play,
+    required String badge,
+    required Color accent,
+    required bool selected,
+    required VoidCallback onTap,
+  }) {
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(12),
+      child: Container(
+        padding: const EdgeInsets.all(10),
+        decoration: BoxDecoration(
+          color: selected ? accent.withValues(alpha: 0.16) : AppColors.surface,
+          borderRadius: BorderRadius.circular(12),
+          border: Border.all(
+            color: selected ? accent : accent.withValues(alpha: 0.42),
+            width: selected ? 1.5 : 1,
+          ),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Expanded(
+                  child: Row(
+                    children: [
+                      Flexible(
+                        child: Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: accent.withValues(alpha: 0.18),
+                            borderRadius: BorderRadius.circular(6),
+                          ),
+                          child: Text(
+                            badge,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              color: accent,
+                              fontSize: 9.5,
+                              fontWeight: FontWeight.w900,
+                              letterSpacing: 0.4,
+                            ),
+                          ),
+                        ),
+                      ),
+                      const SizedBox(width: 6),
+                      Text(
+                        '${play.confidencePct}%',
+                        style: const TextStyle(
+                          color: AppColors.textDim,
+                          fontSize: 10.5,
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 6),
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+                  decoration: BoxDecoration(
+                    color: selected ? accent : AppColors.bg,
+                    borderRadius: BorderRadius.circular(7),
+                    border: Border.all(color: accent.withValues(alpha: 0.65)),
+                  ),
+                  child: Text(
+                    formatOdds(play.americanOdds, decimalMode: _decimalOdds),
+                    style: TextStyle(
+                      color: selected ? AppColors.bg : AppColors.text,
+                      fontSize: 11.5,
+                      fontWeight: FontWeight.w900,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 6),
+            Text(
+              play.label(widget.lang),
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(
+                color: AppColors.text,
+                fontSize: 13,
+                fontWeight: FontWeight.w900,
+              ),
+            ),
+            const SizedBox(height: 3),
+            Text(
+              play.reason(widget.lang),
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(
+                color: AppColors.textMuted,
+                fontSize: 11,
+                height: 1.3,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildRoundsPickBtn({
+    required String label,
+    required int odds,
+    required bool selected,
+    required Color accent,
+    required VoidCallback onTap,
+  }) {
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(10),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+        decoration: BoxDecoration(
+          color: selected ? accent.withValues(alpha: 0.2) : AppColors.surface,
+          borderRadius: BorderRadius.circular(10),
+          border: Border.all(
+            color: selected ? accent : AppColors.borderLight,
+            width: selected ? 1.4 : 1,
+          ),
+        ),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Flexible(
+              child: Text(
+                label,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(
+                  color: AppColors.text,
+                  fontSize: 11.5,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+            ),
+            const SizedBox(width: 6),
+            Text(
+              formatOdds(odds, decimalMode: _decimalOdds),
+              style: TextStyle(
+                color: selected ? accent : AppColors.gold,
+                fontSize: 12,
+                fontWeight: FontWeight.w900,
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 
@@ -1459,17 +1827,18 @@ class _ProbRow extends StatelessWidget {
                 ),
               ),
             ),
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 4),
-              child: Text(
-                label,
-                style: const TextStyle(
-                  color: AppColors.textDim,
-                  fontSize: 10.5,
-                  fontWeight: FontWeight.w700,
+            if (label.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 4),
+                child: Text(
+                  label,
+                  style: const TextStyle(
+                    color: AppColors.textDim,
+                    fontSize: 10.5,
+                    fontWeight: FontWeight.w700,
+                  ),
                 ),
               ),
-            ),
             Flexible(
               child: Text(
                 '${pctB.toStringAsFixed(1)}% $nameB',

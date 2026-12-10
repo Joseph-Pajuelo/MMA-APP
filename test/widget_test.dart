@@ -139,7 +139,7 @@ void main() {
     );
     await tester.pump();
 
-    expect(find.text('Noticias MMA'), findsOneWidget);
+    expect(find.text('Último Minuto MMA'), findsOneWidget);
     expect(find.textContaining('En vivo'), findsOneWidget);
 
     final personalFilter = find.textContaining('Personal y Retiros');
@@ -147,15 +147,15 @@ void main() {
     await tester.tap(personalFilter.first);
     await tester.pumpAndSettle();
 
-    // Scroll Brian Ortega fighter chip into test viewport and open Tale of the Tape sheet
-    final ortegaChip = find.text('Brian Ortega');
-    expect(ortegaChip, findsWidgets);
-    await tester.ensureVisible(ortegaChip.first);
-    await tester.pumpAndSettle();
-    await tester.tap(ortegaChip.first);
+    // News cards display pure story content without fighter chips
+    expect(find.text('Brian Ortega'), findsNothing);
+    final storyHeadline = find.text('Brian Ortega anunció su retiro tras caer ante Dan Hooker');
+    expect(storyHeadline, findsOneWidget);
+    await tester.ensureVisible(storyHeadline);
+    await tester.tap(storyHeadline);
     await tester.pumpAndSettle();
 
-    expect(find.text('TALE OF THE TAPE'), findsOneWidget);
+    expect(find.text('Leer nota completa'), findsOneWidget);
   });
 
   testWidgets('LanguageSelectorButton switches cleanly between ES, PT and EN', (WidgetTester tester) async {

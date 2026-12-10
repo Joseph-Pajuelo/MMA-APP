@@ -11,7 +11,7 @@ class AppStrings {
 
   String _tr(String es, String pt, String en) => isEs ? es : (isPt ? pt : en);
 
-  String get appName => 'MMA Quiz & News';
+  String get appName => 'Banger Fighters';
   String get tagline => _tr(
         'FIGHT NIGHT • Duelos, Blitz y Pronósticos',
         'FIGHT NIGHT • Duelos, Blitz e Palpites',
@@ -30,19 +30,19 @@ class AppStrings {
   String get gamesPlayed => _tr('Partidas', 'Partidas', 'Played');
 
   String get heroEyebrow => _tr(
-        'CARTELERAS EN VIVO • DIC 2026 - ENE 2027',
-        'CARDS AO VIVO • DEZ 2026 - JAN 2027',
-        'LIVE SCHEDULE • DEC 2026 - JAN 2027',
+        'CARTELERAS EN VIVO',
+        'CARDS AO VIVO',
+        'LIVE FIGHT CARDS',
       );
   String get heroTitle => _tr(
-        'RIAD, VEGAS 335, DALLAS & TORONTO 336',
-        'RIADE, VEGAS 335, DALLAS & TORONTO 336',
-        'RIYADH, VEGAS 335, DALLAS & TORONTO 336',
+        'PRÓXIMAS CARTELERAS UFC',
+        'PRÓXIMOS CARDS UFC',
+        'UPCOMING UFC CARDS',
       );
   String get heroSubtitle => _tr(
-        'Cuotas actualizadas, campamentos, récord al día, ventajas de estilo y combinada virtual.',
-        'Odds atualizadas, camps, cartel em dia, vantagens de estilo e múltipla virtual.',
-        'Live odds, camp prep, verified records, style edges & virtual parlay builder.',
+        'Momios diarios, jugada segura vs. arriesgada y simulador virtual.',
+        'Odds diárias, palpite seguro vs. ousado e simulador virtual.',
+        'Daily odds, safe vs. bold picks & virtual pick slip.',
       );
   String get heroCta => _tr('VER 5 CARTELERAS', 'VER 5 CARDS', 'VIEW 5 FIGHT CARDS');
 
@@ -173,15 +173,27 @@ class AppStrings {
 
   // Upcoming Fight Cards / Fight Picks
   String get cardsHeaderTitle => _tr(
-        'Carteleras & Pronósticos',
-        'Cards & Palpites',
-        'Fight Cards & Pick Lab',
+        'Carteleras y Jugadas',
+        'Cards e Palpites',
+        'Cards & Picks',
       );
   String get cardsLegalBadge => _tr(
-        'Solo análisis estadístico • Simulador virtual sin dinero real ni apuestas',
-        'Apenas análise estatística • Simulador virtual sem dinheiro real ou apostas',
-        'Statistical analysis only • Virtual simulator (no real money or wagering)',
+        'Simulador virtual • Sin dinero real',
+        'Simulador virtual • Sem dinheiro real',
+        'Virtual simulator • No real money',
       );
+  String get suggestedPlaysTitle => _tr(
+        'Jugadas recomendadas',
+        'Palpites recomendados',
+        'Suggested Plays',
+      );
+  String get safePlayBadge => _tr('CUOTA SEGURA', 'ODD SEGURA', 'SAFE PICK');
+  String get riskyPlayBadge => _tr('ARRIESGADA', 'OUSADA', 'BOLD VALUE');
+  String get roundsMarketTitle => _tr('Total de Rounds', 'Total de Rounds', 'Total Rounds');
+  String overRoundsLabel(double ou) => _tr('Más de ${ou}R', 'Mais de ${ou}R', 'Over ${ou}R');
+  String underRoundsLabel(double ou) => _tr('Menos de ${ou}R', 'Menos de ${ou}R', 'Under ${ou}R');
+  String get tapToSimulate => _tr('Toca para simular', 'Toque para simular', 'Tap to simulate');
+  String get modelLabel => 'Modelo Banger';
   String liveUpdatedLabel(String date) => _tr(
         'En vivo • Actualizado $date',
         'Ao vivo • Atualizado $date',
@@ -289,7 +301,7 @@ class AppStrings {
   String get allDivisions => _tr('Todas (11)', 'Todas (11)', 'All (11)');
 
   // MMA News Feed
-  String get newsHeaderTitle => _tr('Noticias MMA', 'Notícias MMA', 'MMA News');
+  String get newsHeaderTitle => _tr('Último Minuto MMA', 'Última Hora MMA', 'Breaking MMA News');
   String get newsSubtitle => _tr(
         'Actualidad personal, retiros, lesiones, carteleras y resultados en vivo.',
         'Notícias pessoais, aposentadorias, lesões, cards e resultados ao vivo.',
@@ -316,8 +328,11 @@ class AppStrings {
   String get newsCatFights => _tr('Peleas y Rumores', 'Lutas e Rumores', 'Fights & Rumors');
   String get newsCatResults =>
       _tr('Resultados y Rankings', 'Resultados e Rankings', 'Results & Rankings');
-  String get newsBreakingHomeTitle =>
-      _tr('Última hora MMA', 'Últimas do MMA', 'Breaking MMA News');
+  String get newsBreakingHomeTitle => _tr(
+        'Noticias de último minuto en el mundo de las MMA',
+        'Notícias de última hora no mundo do MMA',
+        'Breaking News in the MMA World',
+      );
   String get newsSeeAll => _tr('Ver noticias', 'Ver notícias', 'All news');
   String get newsReadFull => _tr('Leer nota completa', 'Ler matéria completa', 'Read full article');
   String get newsCopyLink => _tr('Copiar enlace', 'Copiar link', 'Copy link');

@@ -20,6 +20,122 @@ class NewsFeedResult {
   });
 }
 
+const Set<String> _nonMmaLeagueNames = {
+  'nfl',
+  'nba',
+  'mlb',
+  'nhl',
+  'mls',
+  'ncaa football',
+  "ncaa men's basketball",
+  "ncaa women's basketball",
+  'wnba',
+  'soccer',
+  'golf',
+  'pga tour',
+  'tennis',
+  'f1',
+  'formula 1',
+  'nascar',
+  'cricket',
+  'rugby',
+  'boxing',
+};
+
+const List<String> _nonMmaUrlPaths = [
+  '/espn/betting/',
+  '/nfl/',
+  '/nba/',
+  '/mlb/',
+  '/nhl/',
+  '/soccer/',
+  '/college-football/',
+  '/mens-college-basketball/',
+  '/womens-college-basketball/',
+  '/golf/',
+  '/tennis/',
+  '/f1/',
+  '/boxing/',
+];
+
+const List<String> _mmaKeywords = [
+  'ufc',
+  'mma',
+  'pfl',
+  'bellator',
+  'octagon',
+  'dana white',
+  'bmf',
+  'fight night',
+  'knockout',
+  'submission',
+  'strawweight',
+  'flyweight',
+  'bantamweight',
+  'featherweight',
+  'lightweight',
+  'welterweight',
+  'middleweight',
+  'light heavyweight',
+  'heavyweight',
+  'mixed martial',
+  'artes marciales',
+  'octagono',
+  'peleador',
+  'lutador',
+  'noquea',
+  'sumision',
+  'peso pluma',
+  'peso ligero',
+  'peso welter',
+  'peso medio',
+  'peso pesado',
+];
+
+bool isStrictMmaEspnArticle(Map<String, dynamic> raw) {
+  final links = raw['links'] as Map<String, dynamic>?;
+  final web = links?['web'] as Map<String, dynamic>?;
+  final url = (web?['href'] as String? ?? '').toLowerCase();
+  final hasMmaUrl = url.contains('/mma/') || url.contains('/ufc/');
+
+  if (!hasMmaUrl) {
+    for (final badPath in _nonMmaUrlPaths) {
+      if (url.contains(badPath)) return false;
+    }
+  }
+
+  final headNorm = normalizeSearchText(raw['headline'] as String? ?? '');
+  final descNorm = normalizeSearchText(raw['description'] as String? ?? '');
+  final bodyNorm = '$headNorm $descNorm';
+
+  final cats = (raw['categories'] as List<dynamic>?) ?? const [];
+  final nonMmaLeagues = <String>{};
+  bool hasMmaLeague = false;
+  for (final c in cats) {
+    if (c is! Map<String, dynamic>) continue;
+    final cType = (c['type'] as String? ?? '').toLowerCase();
+    final cDesc = (c['description'] as String? ?? '').trim().toLowerCase();
+    if (cDesc == 'ufc' || cDesc == 'mma' || cDesc == 'professional fighters league') {
+      hasMmaLeague = true;
+    } else if (cType == 'league' && _nonMmaLeagueNames.contains(cDesc)) {
+      nonMmaLeagues.add(cDesc);
+    }
+  }
+
+  final hasExplicitMmaHead = headNorm.contains('ufc') || headNorm.contains('mma');
+  if (nonMmaLeagues.length >= 2 && !hasExplicitMmaHead) {
+    return false;
+  }
+
+  if (hasMmaUrl) return true;
+  if (hasMmaLeague && nonMmaLeagues.isEmpty) return true;
+
+  for (final kw in _mmaKeywords) {
+    if (bodyNorm.contains(kw)) return true;
+  }
+  return false;
+}
+
 List<NewsArticle> parseAndDedupeEspnArticles(
   List<dynamic> rawArticles, {
   required String lang,
@@ -30,6 +146,7 @@ List<NewsArticle> parseAndDedupeEspnArticles(
 
   for (final entry in rawArticles) {
     if (entry is! Map<String, dynamic>) continue;
+    if (!isStrictMmaEspnArticle(entry)) continue;
     final parsed = NewsArticle.fromEspnJson(entry, lang: lang, fighters: fighters);
     if (parsed.headline.isEmpty) continue;
     final normKey = normalizeSearchText(parsed.headline).replaceAll(RegExp(r'\s+'), ' ').trim();
@@ -42,10 +159,13 @@ List<NewsArticle> parseAndDedupeEspnArticles(
 }
 
 class NewsService {
-  static const _canonicalCacheKey = 'octaplay_news_canonical_v2';
-  static const _canonicalTsKey = 'octaplay_news_canonical_ts_v2';
-  static const _trCachePrefix = 'octaplay_news_tr_v2_';
+  static const _canonicalCacheKey = 'octaplay_news_canonical_v3';
+  static const _canonicalTsKey = 'octaplay_news_canonical_ts_v3';
+  static const _trCachePrefix = 'octaplay_news_tr_v3_';
   static const _cacheMaxAge = Duration(minutes: 10);
+
+  static String _trEntryKey(NewsArticle a) =>
+      '${a.id}::${normalizeSearchText(a.headline).replaceAll(RegExp(r'\s+'), ' ').trim()}';
 
   static final Uri _canonicalEndpoint = Uri.parse(
     'https://site.api.espn.com/apis/site/v2/sports/mma/ufc/news?lang=en&region=us&limit=25',
@@ -180,7 +300,7 @@ class NewsService {
       }
     }
 
-    final missing = articles.where((a) => !trCache.containsKey(a.id)).toList();
+    final missing = articles.where((a) => !trCache.containsKey(_trEntryKey(a))).toList();
     if (missing.isNotEmpty) {
       const batchSize = 5;
       for (int i = 0; i < missing.length; i += batchSize) {
@@ -194,15 +314,15 @@ class NewsService {
         for (int j = 0; j < chunk.length; j++) {
           final res = results[j];
           if (res != null) {
-            trCache[chunk[j].id] = res;
+            trCache[_trEntryKey(chunk[j])] = res;
           }
         }
       }
 
       if (prefs != null && trCache.isNotEmpty) {
         if (trCache.length > 60) {
-          final activeIds = articles.map((a) => a.id).toSet();
-          trCache.removeWhere((k, _) => !activeIds.contains(k));
+          final activeKeys = articles.map(_trEntryKey).toSet();
+          trCache.removeWhere((k, _) => !activeKeys.contains(k));
         }
         try {
           await prefs.setString(trKey, jsonEncode(trCache));
@@ -211,7 +331,7 @@ class NewsService {
     }
 
     return articles.map((a) {
-      final cached = trCache[a.id];
+      final cached = trCache[_trEntryKey(a)];
       if (cached == null) return a;
       return a.copyWith(
         headline: (cached['h']?.isNotEmpty ?? false) ? cached['h'] : a.headline,

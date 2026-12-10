@@ -124,18 +124,6 @@ class HomeScreen extends StatelessWidget {
                                 ),
                               ],
                             ),
-                            const SizedBox(height: 2),
-                            Text(
-                              t.tagline,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: TextStyle(
-                                color: AppColors.gold,
-                                fontSize: isCompact ? 10.5 : 11.5,
-                                fontWeight: FontWeight.w800,
-                                letterSpacing: 0.5,
-                              ),
-                            ),
                           ],
                         ),
                       ),
@@ -415,7 +403,7 @@ class HomeScreen extends StatelessWidget {
                                 Flexible(
                                   child: Text(
                                     t.newsBreakingHomeTitle,
-                                    maxLines: 1,
+                                    maxLines: 2,
                                     overflow: TextOverflow.ellipsis,
                                     style: const TextStyle(
                                       color: AppColors.text,

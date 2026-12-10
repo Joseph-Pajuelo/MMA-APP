@@ -225,6 +225,18 @@ void main() {
       final analysis = computeBoutAnalysis(oliveira, lopes, vegasMain);
       expect(analysis.modelProbA + analysis.modelProbB, closeTo(100.0, 0.01));
       expect(analysis.koProb + analysis.subProb + analysis.decProb, closeTo(100.0, 0.01));
+      expect(analysis.overProb + analysis.underProb, closeTo(100.0, 0.01));
+      expect(analysis.safePlay.isSafe, isTrue);
+      expect(analysis.riskyPlay.isSafe, isFalse);
+      expect(analysis.safePlay.id, isNot(equals(analysis.riskyPlay.id)));
+      expect(analysis.safePlay.americanOdds.abs(), greaterThanOrEqualTo(100));
+      expect(analysis.riskyPlay.americanOdds.abs(), greaterThanOrEqualTo(100));
+      for (final l in const ['es', 'pt', 'en']) {
+        expect(analysis.safePlay.label(l), isNotEmpty);
+        expect(analysis.safePlay.reason(l), isNotEmpty);
+        expect(analysis.riskyPlay.label(l), isNotEmpty);
+        expect(analysis.riskyPlay.reason(l), isNotEmpty);
+      }
 
       final parlay = calculateParlay([
         const BettingSlipSelection(
@@ -366,6 +378,37 @@ void main() {
       expect(koStory.category, NewsCategory.results);
       expect(koStory.matchedFighterIds, contains('navajo-stirling'));
       expect(koStory.matchedFighterIds, contains('jiri-prochazka'));
+
+      final nonMmaBettingScandal = <String, dynamic>{
+        'id': 39908218,
+        'headline': 'Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA',
+        'description': 'Tracking the latest scandals since the Supreme Court struck down the ban.',
+        'links': {
+          'web': {'href': 'https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018'},
+        },
+        'categories': [
+          {'type': 'league', 'description': 'NFL'},
+          {'type': 'league', 'description': 'NBA'},
+          {'type': 'league', 'description': 'MLB'},
+          {'type': 'league', 'description': 'MMA'},
+          {'type': 'league', 'description': 'UFC'},
+        ],
+      };
+      expect(isStrictMmaEspnArticle(nonMmaBettingScandal), isFalse);
+
+      final genuineUfcArticle = <String, dynamic>{
+        'id': 50724241,
+        'headline': 'The BMF belt needs a makeover; here are 5 ideas for new UFC titles',
+        'description': 'Title suggestions for the UFC.',
+        'links': {
+          'web': {'href': 'https://www.espn.com/mma/story/_/id/50724241/ufc-belts-bmf'},
+        },
+        'categories': [
+          {'type': 'league', 'description': 'MMA'},
+          {'type': 'league', 'description': 'UFC'},
+        ],
+      };
+      expect(isStrictMmaEspnArticle(genuineUfcArticle), isTrue);
     });
   });
 }

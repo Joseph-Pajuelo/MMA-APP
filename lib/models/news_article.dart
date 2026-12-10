@@ -45,16 +45,7 @@ class NewsArticle {
     final isVideo = typeRaw == 'media';
 
     final images = (json['images'] as List<dynamic>?) ?? const [];
-    String? imageUrl;
-    for (final img in images) {
-      if (img is Map<String, dynamic>) {
-        final u = img['url'] as String?;
-        if (u != null && u.startsWith('http')) {
-          imageUrl = u;
-          break;
-        }
-      }
-    }
+    final imageUrl = selectBestEspnImage(images, baseHeadline);
 
     final links = json['links'] as Map<String, dynamic>?;
     final web = links?['web'] as Map<String, dynamic>?;
@@ -134,6 +125,53 @@ class NewsArticle {
       matchedFighterIds: matchedFighterIds ?? this.matchedFighterIds,
     );
   }
+}
+
+String? selectBestEspnImage(List<dynamic> images, String headline) {
+  final valid = <Map<String, dynamic>>[];
+  for (final img in images) {
+    if (img is Map<String, dynamic>) {
+      final u = img['url'] as String?;
+      if (u != null && u.startsWith('http')) {
+        valid.add(img);
+      }
+    }
+  }
+  if (valid.isEmpty) return null;
+
+  final headWords = normalizeSearchText(headline)
+      .split(RegExp(r'\s+'))
+      .where((w) => w.length >= 4)
+      .toSet();
+
+  if (headWords.isNotEmpty) {
+    Map<String, dynamic>? best;
+    int bestScore = 0;
+    for (final img in valid) {
+      final meta = normalizeSearchText(
+        '${img['name'] ?? ''} ${img['alt'] ?? ''} ${img['caption'] ?? ''}',
+      );
+      int score = 0;
+      for (final hw in headWords) {
+        if (meta.contains(hw)) score++;
+      }
+      if ((img['type'] as String? ?? '') == 'header') score += 0; // tie-break below
+      if (score > bestScore) {
+        bestScore = score;
+        best = img;
+      }
+    }
+    if (best != null && bestScore > 0) {
+      return best['url'] as String?;
+    }
+  }
+
+  for (final img in valid) {
+    if ((img['type'] as String? ?? '').toLowerCase() == 'header') {
+      return img['url'] as String?;
+    }
+  }
+  return valid.first['url'] as String?;
 }
 
 const List<String> _personalKeywords = [

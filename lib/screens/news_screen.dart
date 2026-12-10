@@ -8,9 +8,7 @@ import '../models/news_article.dart';
 import '../theme/app_colors.dart';
 import '../utils/responsive.dart';
 import '../utils/text_utils.dart';
-import '../widgets/fighter_avatar.dart';
 import '../widgets/language_selector_button.dart';
-import '../widgets/tale_of_tape_sheet.dart';
 
 class NewsScreen extends StatefulWidget {
   final List<NewsArticle> articles;
@@ -106,19 +104,13 @@ class _NewsScreenState extends State<NewsScreen> {
                 final left = _CompactNewsCard(
                   article: items[i],
                   lang: widget.lang,
-                  fighterById: _fighterById,
                   onTapArticle: () => _openArticleSheet(items[i]),
-                  onTapFighter: (f) =>
-                      showTaleOfTapeSheet(context, fighter: f, lang: widget.lang),
                 );
                 final right = (i + 1 < items.length)
                     ? _CompactNewsCard(
                         article: items[i + 1],
                         lang: widget.lang,
-                        fighterById: _fighterById,
                         onTapArticle: () => _openArticleSheet(items[i + 1]),
-                        onTapFighter: (f) =>
-                            showTaleOfTapeSheet(context, fighter: f, lang: widget.lang),
                       )
                     : null;
                 compactCards.add(
@@ -145,10 +137,7 @@ class _NewsScreenState extends State<NewsScreen> {
                   _CompactNewsCard(
                     article: items[i],
                     lang: widget.lang,
-                    fighterById: _fighterById,
                     onTapArticle: () => _openArticleSheet(items[i]),
-                    onTapFighter: (f) =>
-                        showTaleOfTapeSheet(context, fighter: f, lang: widget.lang),
                   ),
                 );
                 if (kAdsEnabled && i == 4 && items.length > 5) {
@@ -184,15 +173,7 @@ class _NewsScreenState extends State<NewsScreen> {
                                 fontWeight: FontWeight.w900,
                               ),
                             ),
-                        const SizedBox(height: 2),
-                        Text(
-                          t.newsSubtitle,
-                          style: const TextStyle(
-                            color: AppColors.textMuted,
-                            fontSize: 12,
-                          ),
-                        ),
-                        const SizedBox(height: 7),
+                        const SizedBox(height: 6),
                         Container(
                           padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
                           decoration: BoxDecoration(
@@ -338,10 +319,8 @@ class _NewsScreenState extends State<NewsScreen> {
                 _HeroNewsCard(
                   article: items.first,
                   lang: widget.lang,
-                  fighterById: _fighterById,
                   wideDesktop: isTwoCol,
                   onTapArticle: () => _openArticleSheet(items.first),
-                  onTapFighter: (f) => showTaleOfTapeSheet(context, fighter: f, lang: widget.lang),
                 ),
                 const SizedBox(height: 12),
                 ...compactCards,
@@ -363,11 +342,6 @@ class _NewsScreenState extends State<NewsScreen> {
       builder: (_) => _ArticleDetailSheet(
         article: article,
         lang: widget.lang,
-        fighterById: _fighterById,
-        onTapFighter: (f) {
-          Navigator.of(context).pop();
-          showTaleOfTapeSheet(context, fighter: f, lang: widget.lang);
-        },
       ),
     );
   }
@@ -402,18 +376,14 @@ class _NewsScreenState extends State<NewsScreen> {
 class _HeroNewsCard extends StatelessWidget {
   final NewsArticle article;
   final String lang;
-  final Map<String, Fighter> fighterById;
   final bool wideDesktop;
   final VoidCallback onTapArticle;
-  final void Function(Fighter) onTapFighter;
 
   const _HeroNewsCard({
     required this.article,
     required this.lang,
-    required this.fighterById,
     this.wideDesktop = false,
     required this.onTapArticle,
-    required this.onTapFighter,
   });
 
   @override
@@ -579,14 +549,6 @@ class _HeroNewsCard extends StatelessWidget {
                       ),
                     ),
                   ],
-                  if (article.matchedFighterIds.isNotEmpty) ...[
-                    const SizedBox(height: 10),
-                    _MatchedFightersRow(
-                      fighterIds: article.matchedFighterIds,
-                      fighterById: fighterById,
-                      onTapFighter: onTapFighter,
-                    ),
-                  ],
                   const SizedBox(height: 8),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -622,16 +584,12 @@ class _HeroNewsCard extends StatelessWidget {
 class _CompactNewsCard extends StatelessWidget {
   final NewsArticle article;
   final String lang;
-  final Map<String, Fighter> fighterById;
   final VoidCallback onTapArticle;
-  final void Function(Fighter) onTapFighter;
 
   const _CompactNewsCard({
     required this.article,
     required this.lang,
-    required this.fighterById,
     required this.onTapArticle,
-    required this.onTapFighter,
   });
 
   @override
@@ -742,70 +700,9 @@ class _CompactNewsCard extends StatelessWidget {
                 ),
               ],
             ),
-            if (article.matchedFighterIds.isNotEmpty) ...[
-              const SizedBox(height: 9),
-              _MatchedFightersRow(
-                fighterIds: article.matchedFighterIds,
-                fighterById: fighterById,
-                onTapFighter: onTapFighter,
-              ),
-            ],
           ],
         ),
       ),
-    );
-  }
-}
-
-class _MatchedFightersRow extends StatelessWidget {
-  final List<String> fighterIds;
-  final Map<String, Fighter> fighterById;
-  final void Function(Fighter) onTapFighter;
-
-  const _MatchedFightersRow({
-    required this.fighterIds,
-    required this.fighterById,
-    required this.onTapFighter,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final matched = fighterIds.map((id) => fighterById[id]).whereType<Fighter>().toList();
-    if (matched.isEmpty) return const SizedBox.shrink();
-
-    return Wrap(
-      spacing: 6,
-      runSpacing: 6,
-      children: [
-        for (final f in matched)
-          InkWell(
-            onTap: () => onTapFighter(f),
-            borderRadius: BorderRadius.circular(999),
-            child: Container(
-              padding: const EdgeInsets.fromLTRB(3, 3, 9, 3),
-              decoration: BoxDecoration(
-                color: AppColors.bg,
-                borderRadius: BorderRadius.circular(999),
-                border: Border.all(color: AppColors.borderLight),
-              ),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  FighterAvatar(fighter: f, size: 22, borderRadius: 11),
-                  const SizedBox(width: 6),
-                  Text(
-                    f.name,
-                    style: const TextStyle(
-                      color: AppColors.text,
-                      fontSize: 11,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-      ],
     );
   }
 }
@@ -871,14 +768,10 @@ class _NativeNewsAdCard extends StatelessWidget {
 class _ArticleDetailSheet extends StatefulWidget {
   final NewsArticle article;
   final String lang;
-  final Map<String, Fighter> fighterById;
-  final void Function(Fighter) onTapFighter;
 
   const _ArticleDetailSheet({
     required this.article,
     required this.lang,
-    required this.fighterById,
-    required this.onTapFighter,
   });
 
   @override
@@ -1008,24 +901,6 @@ class _ArticleDetailSheetState extends State<_ArticleDetailSheet> {
                     height: 1.5,
                   ),
                 ),
-                if (article.matchedFighterIds.isNotEmpty) ...[
-                  const SizedBox(height: 16),
-                  Text(
-                    t.newsMentionedFighters.toUpperCase(),
-                    style: const TextStyle(
-                      color: AppColors.cyan,
-                      fontSize: 10.5,
-                      fontWeight: FontWeight.w900,
-                      letterSpacing: 0.7,
-                    ),
-                  ),
-                  const SizedBox(height: 8),
-                  _MatchedFightersRow(
-                    fighterIds: article.matchedFighterIds,
-                    fighterById: widget.fighterById,
-                    onTapFighter: widget.onTapFighter,
-                  ),
-                ],
                 const SizedBox(height: 18),
                 ElevatedButton.icon(
                   style: ElevatedButton.styleFrom(
