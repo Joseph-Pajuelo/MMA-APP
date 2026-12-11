@@ -7,7 +7,7 @@
     "shortTabEn": "Dec 12 • Vegas 335",
     "dateIso": "2026-12-12",
     "venue": "T-Mobile Arena, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11",
     "bouts": [
       {
         "id": "oliveira-vs-lopes",
@@ -124,7 +124,7 @@
         ],
         "fighterA": {
           "fighterId": "alex-pereira",
-          "americanOdds": 160,
+          "americanOdds": 154,
           "koOdds": 215,
           "subOdds": 2800,
           "decOdds": 620,
@@ -151,7 +151,7 @@
         },
         "fighterB": {
           "fighterId": "sergei-pavlovich",
-          "americanOdds": -192,
+          "americanOdds": -185,
           "koOdds": -130,
           "subOdds": 2500,
           "decOdds": 500,
@@ -294,7 +294,7 @@
         ],
         "fighterA": {
           "fighterId": "kyler-phillips",
-          "americanOdds": 225,
+          "americanOdds": 230,
           "koOdds": 360,
           "subOdds": 520,
           "decOdds": 175,
@@ -321,7 +321,7 @@
         },
         "fighterB": {
           "fighterId": "ethyn-ewing",
-          "americanOdds": -278,
+          "americanOdds": -285,
           "koOdds": 260,
           "subOdds": 620,
           "decOdds": 230,
@@ -360,8 +360,8 @@
         "isTitleOrSpecialEs": "Choque en Light Heavyweight",
         "isTitleOrSpecialEn": "Light Heavyweight Clash",
         "overUnderRounds": 1.5,
-        "overOdds": 190,
-        "underOdds": -280,
+        "overOdds": 200,
+        "underOdds": -270,
         "styleMatchupTitleEs": "Striker vs. Wrestler",
         "styleMatchupTitleEn": "Striker vs. Wrestler",
         "styleAdvantageFighterId": "quentin-pasley",
@@ -379,7 +379,7 @@
         ],
         "fighterA": {
           "fighterId": "shiyunia-tafua",
-          "americanOdds": 280,
+          "americanOdds": 275,
           "koOdds": 492,
           "subOdds": 2400,
           "decOdds": 1800,
@@ -406,7 +406,7 @@
         },
         "fighterB": {
           "fighterId": "quentin-pasley",
-          "americanOdds": -355,
+          "americanOdds": -345,
           "koOdds": 1102,
           "subOdds": 1703,
           "decOdds": 110,
@@ -445,8 +445,8 @@
         "isTitleOrSpecialEs": "Choque en Women's Bantamweight",
         "isTitleOrSpecialEn": "Women's Bantamweight Clash",
         "overUnderRounds": 2.5,
-        "overOdds": -230,
-        "underOdds": 175,
+        "overOdds": -250,
+        "underOdds": 190,
         "styleMatchupTitleEs": "Striker vs. Wrestler",
         "styleMatchupTitleEn": "Striker vs. Wrestler",
         "styleAdvantageFighterId": "jacqueline-cavalcanti",
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -1051,7 +1051,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -1148,7 +1148,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -1585,7 +1585,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1767,7 +1767,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-11",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",

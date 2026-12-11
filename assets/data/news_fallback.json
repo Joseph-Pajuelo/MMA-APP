@@ -1,6 +1,242 @@
 {
-  "savedAt": "2026-12-10T05:06:25.760Z",
+  "savedAt": "2026-12-11T04:27:56.019Z",
   "articles": [
+    {
+      "id": 50742200,
+      "nowId": "1-50742200",
+      "contentKey": "50742200-1-5-1",
+      "dataSourceIdentifier": "f055da3c38ba5",
+      "type": "HeadlineNews",
+      "headline": "Ex-UFC fighters, trainer indicted, accused of rigging fights",
+      "description": "Multiple former UFC fighters, a trainer, a bookmaker and a professional bettor have been accused of conspiring in a gambling scheme that included rigged fights and attempts to bribe UFC judges, according to an indictment unsealed Thursday.",
+      "lastModified": "2026-12-10T22:23:42Z",
+      "published": "2026-12-10T22:23:42Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "ede3387a7b0ec",
+          "id": 50742242,
+          "type": "header",
+          "name": "Darrick Minner [1296x729]",
+          "caption": "UFC fighter Darrick Minner went down with an apparent knee injury in the first round of a Nov. 5, 2022 fight after attempting a leg kick and lost by TKO.",
+          "credit": "Photo by Chris Unger/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1210/r1758163_1296x729_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 137817,
+          "type": "topic",
+          "guid": "14f579db-79ec-a898-9405-8fec63e16063",
+          "description": "news – sports betting",
+          "sportId": 0,
+          "topicId": 179
+        },
+        {
+          "id": 129414,
+          "type": "topic",
+          "guid": "be725d55-c429-0a13-fa80-d4dcf114b9d3",
+          "description": "news - mma",
+          "sportId": 0,
+          "topicId": 133
+        },
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 101056,
+          "type": "athlete",
+          "uid": "s:3301~a:2486970",
+          "guid": "6c07e10e-36a6-6ed0-6912-eea644a0edd6",
+          "description": "James Krause",
+          "sportId": 3301,
+          "athleteId": 2486970,
+          "athlete": {
+            "id": 2486970,
+            "description": "James Krause",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2486970/james-krause"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2486970/james-krause"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 129378,
+          "type": "athlete",
+          "uid": "s:3301~a:3121961",
+          "guid": "14096fe5-b3d5-78e6-35b6-b3e465969ea2",
+          "description": "Darrick Minner",
+          "sportId": 3301,
+          "athleteId": 3121961,
+          "athlete": {
+            "id": 3121961,
+            "description": "Darrick Minner",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3121961/darrick-minner"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3121961/darrick-minner"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 438067,
+          "type": "athlete",
+          "uid": "s:3301~a:4684238",
+          "guid": "db1c115b-578c-3476-ae57-b8eb3cd31707",
+          "description": "Jeff Molina",
+          "sportId": 3301,
+          "athleteId": 4684238,
+          "athlete": {
+            "id": 4684238,
+            "description": "Jeff Molina",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4684238/jeff-molina"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4684238/jeff-molina"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 522625,
+          "type": "athlete",
+          "uid": "s:3301~a:4918083",
+          "guid": "0eeeb735-e600-3070-805e-019a7b0561d3",
+          "description": "Isaac Dulgarian",
+          "sportId": 3301,
+          "athleteId": 4918083,
+          "athlete": {
+            "id": 4918083,
+            "description": "Isaac Dulgarian",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4918083/isaac-dulgarian"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4918083/isaac-dulgarian"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701818,
+          "type": "contributor",
+          "guid": "f8c6cade-d20b-3941-9e88-d78b2a6b7920",
+          "description": "David Purdum",
+          "slug": "david-purdum",
+          "contributor": {
+            "id": 2373,
+            "description": "David Purdum"
+          }
+        }
+      ],
+      "byline": "David Purdum",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50742200"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50742200"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50742200"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Ex peleadores de UFC y entrenador acusados ​​de manipular peleas",
+      "descriptionEs": "Varios ex peleadores de UFC, un entrenador, un corredor de apuestas y un apostador profesional han sido acusados ​​de conspirar en un plan de apuestas que incluía peleas amañadas e intentos de sobornar a los jueces de UFC, según una acusación revelada el jueves.",
+      "headlinePt": "Ex-lutadores do UFC, treinador indiciado e acusado de fraudar lutas",
+      "descriptionPt": "Vários ex-lutadores do UFC, um treinador, um agente de apostas e um apostador profissional foram acusados ​​de conspirar em um esquema de jogos de azar que incluía lutas fraudulentas e tentativas de subornar juízes do UFC, de acordo com uma acusação divulgada quinta-feira."
+    },
     {
       "id": 50724241,
       "nowId": "1-50724241",
@@ -2917,7 +3153,7 @@
       "headlineEs": "Tribunal de Abu Dabi reduce sentencias para ocho personas en la pelea entre Nurmagomedov y Dvalishvili",
       "descriptionEs": "Un tribunal de Abu Dhabi ha reducido las sentencias de ocho acusados, incluidos seis miembros del Equipo Nurmagomedov, por su participación en la salvaje pelea de hotel de la semana pasada en la capital de los Emiratos Árabes Unidos.",
       "headlinePt": "Tribunal de Abu Dhabi reduz sentenças para 8 pessoas na briga Nurmagomedov-Dvalishvili",
-      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga da semana passada em um hotel na capital dos Emirados Árabes Unidos."
+      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga de um hotel na semana passada na capital dos Emirados Árabes Unidos."
     },
     {
       "id": 50504744,
@@ -3104,265 +3340,6 @@
       "descriptionEs": "Amanda Nunes está pidiendo una revancha contra Kayla Harrison después de que ella se rindiera y sufriera una derrota por sumisión en su pelea por el título de peso gallo en UFC 334.",
       "headlinePt": "Amanda Nunes quer revanche após derrota por finalização para Kayla Harrison no UFC 334",
       "descriptionPt": "Amanda Nunes está pedindo uma revanche contra Kayla Harrison depois que ela bateu e sofreu uma derrota por finalização na luta pelo título peso galo no UFC 334."
-    },
-    {
-      "id": 50494167,
-      "nowId": "1-50494167",
-      "contentKey": "50494167-1-6-1",
-      "dataSourceIdentifier": "6402f7d1e243e",
-      "type": "Story",
-      "headline": "Kayla Harrison could take on a familiar foe in next fight",
-      "description": "What options do Ciryl Gane and Kayla Harrison have after the first defenses of their titles at UFC 334?",
-      "lastModified": "2026-11-16T12:48:11Z",
-      "published": "2026-11-16T12:48:11Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "043bccd893258",
-          "id": 50494496,
-          "type": "header",
-          "name": "Kayla Harrison [1296x729]",
-          "caption": "Kayla Harrison beat Amanda Nunes by fourth-round submission at UFC 334 to retain the UFC women's bantamweight championship.",
-          "credit": "Jeff Bottari/Zuffa LLC",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1115/r1746333_2_1296x729_16-9.jpg"
-        },
-        {
-          "dataSourceIdentifier": "7c29ff12badb2",
-          "id": 50494471,
-          "type": "header",
-          "name": "Ciryl Gane [1296x729]",
-          "caption": "Ciryl Gane beat Josh Hokit by unanimous decision in the UFC 334 main event on Saturday night.",
-          "credit": "Jeff Bottari/Zuffa LLC",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1115/r1746325_2_1296x729_16-9.jpg"
-        },
-        {
-          "dataSourceIdentifier": "f073d35fdd2d6",
-          "id": 50494377,
-          "type": "header",
-          "name": "Uroš Medić [1296x729]",
-          "caption": "Uroš Medić, left, had a point deducted against Kevin Holland, right, following a pair of incidental low kicks at UFC 334.",
-          "credit": "Jeff Bottari/Zuffa LLC",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1115/r1746322_2_1296x729_16-9.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 184423,
-          "type": "athlete",
-          "uid": "s:3301~a:4332765",
-          "guid": "5b3a79bb-df46-1b51-6876-c8bd3c0cfdf1",
-          "description": "Kayla Harrison",
-          "sportId": 3301,
-          "athleteId": 4332765,
-          "athlete": {
-            "id": 4332765,
-            "description": "Kayla Harrison",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 383821,
-          "type": "athlete",
-          "uid": "s:3301~a:4426000",
-          "guid": "b2bfb778-01a5-a5f9-b95b-364ed305b363",
-          "description": "Ciryl Gane",
-          "sportId": 3301,
-          "athleteId": 4426000,
-          "athlete": {
-            "id": 4426000,
-            "description": "Ciryl Gane",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4426000/ciryl-gane"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4426000/ciryl-gane"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 630789,
-          "type": "athlete",
-          "uid": "s:20~l:28~a:4049391",
-          "guid": "46360795-e619-ebf7-0bda-c5d20a45cea9",
-          "description": "Josh Hokit",
-          "sportId": 28,
-          "athleteId": 4049391,
-          "athlete": {
-            "id": 4049391,
-            "description": "Josh Hokit",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/nfl/player/_/id/4049391/josh-hokit"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/nfl/player/_/id/4049391/josh-hokit"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 439512,
-          "type": "athlete",
-          "uid": "s:3301~a:4685870",
-          "guid": "ef16591b-8bfd-33ed-909a-e3dce5b8dc35",
-          "description": "Uroš Medić",
-          "sportId": 3301,
-          "athleteId": 4685870,
-          "athlete": {
-            "id": 4685870,
-            "description": "Uroš Medić",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4685870/uros-medic"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4685870/uros-medic"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 158087,
-          "type": "athlete",
-          "uid": "s:3301~a:3943695",
-          "guid": "6cd1dc1f-c395-a0e1-bea6-ff3d774b9a47",
-          "description": "Kevin Holland",
-          "sportId": 3301,
-          "athleteId": 3943695,
-          "athlete": {
-            "id": 3943695,
-            "description": "Kevin Holland",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3943695/kevin-holland"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3943695/kevin-holland"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50494167"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50494167"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50494167"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50494167/ufc-334-next-ciryl-gane-kayla-harrison-more"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Kayla Harrison podría enfrentarse a un enemigo familiar en la próxima pelea",
-      "descriptionEs": "¿Qué opciones tienen Ciryl Gane y Kayla Harrison tras las primeras defensas de sus títulos en UFC 334?",
-      "headlinePt": "Kayla Harrison pode enfrentar um inimigo familiar na próxima luta",
-      "descriptionPt": "Quais opções Ciryl Gane e Kayla Harrison têm após as primeiras defesas de título no UFC 334?"
     }
   ]
 }
