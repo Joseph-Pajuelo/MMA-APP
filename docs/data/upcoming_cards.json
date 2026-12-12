@@ -7,7 +7,7 @@
     "shortTabEn": "Dec 12 • Vegas 335",
     "dateIso": "2026-12-12",
     "venue": "T-Mobile Arena, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "bouts": [
       {
         "id": "oliveira-vs-lopes",
@@ -20,8 +20,8 @@
         "isTitleOrSpecialEs": "Título BMF • Ligero",
         "isTitleOrSpecialEn": "BMF Title • Lightweight",
         "overUnderRounds": 2.5,
-        "overOdds": -110,
-        "underOdds": -120,
+        "overOdds": -115,
+        "underOdds": -115,
         "styleMatchupTitleEs": "Jiu-Jitsu Ofensivo Total (37-11) vs. Explosividad (28-8)",
         "styleMatchupTitleEn": "Record BJJ Threat (37-11) vs. Explosive Hands (28-8)",
         "styleAdvantageFighterId": "charles-oliveira",
@@ -190,8 +190,8 @@
         "isTitleOrSpecialEs": "Ex Campeón #8 vs Contendiente #14",
         "isTitleOrSpecialEn": "Former Champ #8 vs #14 Contender",
         "overUnderRounds": 2.5,
-        "overOdds": -410,
-        "underOdds": 290,
+        "overOdds": -395,
+        "underOdds": 280,
         "styleMatchupTitleEs": "Boxeo + Transiciones (24-10) vs. Volumen Ambidiestro (20-9)",
         "styleMatchupTitleEn": "Championship Boxing + BJJ vs. High-Pace Volume",
         "styleAdvantageFighterId": "brandon-moreno",
@@ -209,7 +209,7 @@
         ],
         "fighterA": {
           "fighterId": "brandon-moreno",
-          "americanOdds": -238,
+          "americanOdds": -245,
           "koOdds": 440,
           "subOdds": 330,
           "decOdds": 110,
@@ -236,7 +236,7 @@
         },
         "fighterB": {
           "fighterId": "charles-johnson",
-          "americanOdds": 195,
+          "americanOdds": 200,
           "koOdds": 500,
           "subOdds": 680,
           "decOdds": 255,
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -1051,7 +1051,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -1148,7 +1148,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -1585,7 +1585,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1767,7 +1767,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-12",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",

@@ -1,6 +1,226 @@
 {
-  "savedAt": "2026-12-11T04:27:56.019Z",
+  "savedAt": "2026-12-12T04:17:10.820Z",
   "articles": [
+    {
+      "id": 50743666,
+      "nowId": "1-50743666",
+      "contentKey": "50743666-1-6-1",
+      "dataSourceIdentifier": "5cdbc7c6cf7ad",
+      "type": "Story",
+      "headline": "UFC 335 preview, picks for Oliveira vs. Lopes and Pereira vs. Pavlovich",
+      "description": "Alex Pereira discusses his next fight at UFC 335 and the possibility of returning to light heavyweight.",
+      "lastModified": "2026-12-11T12:45:07Z",
+      "published": "2026-12-11T12:45:07Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "b77a42f95a0b2",
+          "id": 50743596,
+          "type": "header",
+          "name": "Alex Pereira [1296x729]",
+          "caption": "Alex Pereira squares off with fellow heavyweight contender Serghei Pavlovich in the UFC 335 co-main event on Saturday.",
+          "credit": "Cooper Neill/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1210/r1758261_1296x729_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 167392,
+          "type": "athlete",
+          "uid": "s:3301~a:4217395",
+          "guid": "130d21e4-35fd-d15c-7a91-6566d8d28f55",
+          "description": "Sergei Pavlovich",
+          "sportId": 3301,
+          "athleteId": 4217395,
+          "athlete": {
+            "id": 4217395,
+            "description": "Sergei Pavlovich",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4217395/sergei-pavlovich"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4217395/sergei-pavlovich"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 457927,
+          "type": "athlete",
+          "uid": "s:3301~a:4705658",
+          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
+          "description": "Alex Pereira",
+          "sportId": 3301,
+          "athleteId": 4705658,
+          "athlete": {
+            "id": 4705658,
+            "description": "Alex Pereira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 499113,
+          "type": "athlete",
+          "uid": "s:3301~a:4881999",
+          "guid": "640bd3e0-67af-3f11-8fbf-7859fd260f91",
+          "description": "Diego Lopes",
+          "sportId": 3301,
+          "athleteId": 4881999,
+          "athlete": {
+            "id": 4881999,
+            "description": "Diego Lopes",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 92150,
+          "type": "athlete",
+          "uid": "s:3301~a:2504169",
+          "guid": "8989cfe6-e393-a834-a54b-9de5d5a26e44",
+          "description": "Charles Oliveira",
+          "sportId": 3301,
+          "athleteId": 2504169,
+          "athlete": {
+            "id": 2504169,
+            "description": "Charles Oliveira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 409222,
+          "type": "topic",
+          "guid": "b66e959d-b64e-9bd6-7d5c-1bcb0d53c0cb",
+          "description": "daily",
+          "sportId": 0,
+          "topicId": 779
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50743666"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50743666"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50743666"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50743666/ufc-335-preview-picks-oliveira-lopes-pereira"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Avance de UFC 335, selecciones para Oliveira vs. Lopes y Pereira vs. Pavlovich",
+      "descriptionEs": "Alex Pereira habla sobre su próxima pelea en UFC 335 y la posibilidad de regresar al peso semipesado.",
+      "headlinePt": "Prévia do UFC 335, escolhas de Oliveira x Lopes e Pereira x Pavlovich",
+      "descriptionPt": "Alex Pereira fala sobre sua próxima luta no UFC 335 e a possibilidade de retornar aos meio-pesados."
+    },
     {
       "id": 50742200,
       "nowId": "1-50742200",
@@ -3153,193 +3373,7 @@
       "headlineEs": "Tribunal de Abu Dabi reduce sentencias para ocho personas en la pelea entre Nurmagomedov y Dvalishvili",
       "descriptionEs": "Un tribunal de Abu Dhabi ha reducido las sentencias de ocho acusados, incluidos seis miembros del Equipo Nurmagomedov, por su participación en la salvaje pelea de hotel de la semana pasada en la capital de los Emiratos Árabes Unidos.",
       "headlinePt": "Tribunal de Abu Dhabi reduz sentenças para 8 pessoas na briga Nurmagomedov-Dvalishvili",
-      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga de um hotel na semana passada na capital dos Emirados Árabes Unidos."
-    },
-    {
-      "id": 50504744,
-      "nowId": "1-50504744",
-      "contentKey": "50504744-1-5-1",
-      "dataSourceIdentifier": "45b215632df84",
-      "type": "HeadlineNews",
-      "headline": "Amanda Nunes wants rematch after submission loss to Kayla Harrison at UFC 334",
-      "description": "Amanda Nunes is calling for a rematch against Kayla Harrison after she tapped out and suffered a submission-loss in their bantamweight title fight at UFC 334.",
-      "lastModified": "2026-11-18T13:00:09Z",
-      "published": "2026-11-18T13:00:09Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "73e7032826676",
-          "id": 50504149,
-          "type": "header",
-          "name": "Kayla Harrison  [576x324]",
-          "caption": "Kayla Harrison sinks in the choke that produced her victory over Amanda Nunes in their women's bantamweight title fight at UFC 334.",
-          "credit": "Cooper Neill/Zuffa LLC",
-          "height": 324,
-          "width": 576,
-          "url": "https://a.espncdn.com/photo/2026/1116/r1746784_576x324_16-9.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Kayla Harrison lands a huge elbow in win over Amanda Nunes",
-          "caption": "Kayla Harrison lands a huge elbow in win over Amanda Nunes",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1115/fbb83b8c-8fb5-44ae-a64e-a9ff00b8cb6f/fbb83b8c-8fb5-44ae-a64e-a9ff00b8cb6f.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 409224,
-          "type": "topic",
-          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-          "description": "news",
-          "sportId": 0,
-          "topicId": 781
-        },
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 100018,
-          "type": "athlete",
-          "uid": "s:3301~a:2516131",
-          "guid": "2bb03338-6f60-062f-cb6a-3bf34a352a24",
-          "description": "Amanda Nunes",
-          "sportId": 3301,
-          "athleteId": 2516131,
-          "athlete": {
-            "id": 2516131,
-            "description": "Amanda Nunes",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2516131/amanda-nunes"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2516131/amanda-nunes"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 184423,
-          "type": "athlete",
-          "uid": "s:3301~a:4332765",
-          "guid": "5b3a79bb-df46-1b51-6876-c8bd3c0cfdf1",
-          "description": "Kayla Harrison",
-          "sportId": 3301,
-          "athleteId": 4332765,
-          "athlete": {
-            "id": 4332765,
-            "description": "Kayla Harrison",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 116550,
-          "type": "topic",
-          "guid": "fe879255-6324-4784-385f-a1a18c22b5cc",
-          "description": "espnw",
-          "sportId": 0,
-          "topicId": 5
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50504744"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50504744"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50504744"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50504744/ufc-nunes-calls-rematch-submission-loss-harrison"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Amanda Nunes quiere revancha tras perder por sumisión ante Kayla Harrison en UFC 334",
-      "descriptionEs": "Amanda Nunes está pidiendo una revancha contra Kayla Harrison después de que ella se rindiera y sufriera una derrota por sumisión en su pelea por el título de peso gallo en UFC 334.",
-      "headlinePt": "Amanda Nunes quer revanche após derrota por finalização para Kayla Harrison no UFC 334",
-      "descriptionPt": "Amanda Nunes está pedindo uma revanche contra Kayla Harrison depois que ela bateu e sofreu uma derrota por finalização na luta pelo título peso galo no UFC 334."
+      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga da semana passada em um hotel na capital dos Emirados Árabes Unidos."
     }
   ]
 }
