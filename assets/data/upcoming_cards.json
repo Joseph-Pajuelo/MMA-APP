@@ -7,7 +7,7 @@
     "shortTabEn": "Dec 12 • Vegas 335",
     "dateIso": "2026-12-12",
     "venue": "T-Mobile Arena, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "bouts": [
       {
         "id": "oliveira-vs-lopes",
@@ -39,7 +39,7 @@
         ],
         "fighterA": {
           "fighterId": "charles-oliveira",
-          "americanOdds": -155,
+          "americanOdds": -166,
           "koOdds": 290,
           "subOdds": 175,
           "decOdds": 420,
@@ -66,7 +66,7 @@
         },
         "fighterB": {
           "fighterId": "diego-lopes",
-          "americanOdds": 130,
+          "americanOdds": 140,
           "koOdds": 215,
           "subOdds": 460,
           "decOdds": 440,
@@ -105,8 +105,8 @@
         "isTitleOrSpecialEs": "Duelo de Poder 265 lb",
         "isTitleOrSpecialEn": "Heavyweight Power Clash",
         "overUnderRounds": 1.5,
-        "overOdds": -110,
-        "underOdds": -120,
+        "overOdds": -130,
+        "underOdds": 100,
         "styleMatchupTitleEs": "Calf Kicks & Gancho Izquierdo vs. Alcance Masivo (213 cm)",
         "styleMatchupTitleEn": "61% Sniper Precision vs. 213 cm Heavy Hands",
         "styleAdvantageFighterId": "sergei-pavlovich",
@@ -124,7 +124,7 @@
         ],
         "fighterA": {
           "fighterId": "alex-pereira",
-          "americanOdds": 154,
+          "americanOdds": 160,
           "koOdds": 215,
           "subOdds": 2800,
           "decOdds": 620,
@@ -151,7 +151,7 @@
         },
         "fighterB": {
           "fighterId": "sergei-pavlovich",
-          "americanOdds": -185,
+          "americanOdds": -192,
           "koOdds": -130,
           "subOdds": 2500,
           "decOdds": 500,
@@ -190,8 +190,8 @@
         "isTitleOrSpecialEs": "Ex Campeón #8 vs Contendiente #14",
         "isTitleOrSpecialEn": "Former Champ #8 vs #14 Contender",
         "overUnderRounds": 2.5,
-        "overOdds": -395,
-        "underOdds": 280,
+        "overOdds": -315,
+        "underOdds": 230,
         "styleMatchupTitleEs": "Boxeo + Transiciones (24-10) vs. Volumen Ambidiestro (20-9)",
         "styleMatchupTitleEn": "Championship Boxing + BJJ vs. High-Pace Volume",
         "styleAdvantageFighterId": "brandon-moreno",
@@ -209,7 +209,7 @@
         ],
         "fighterA": {
           "fighterId": "brandon-moreno",
-          "americanOdds": -245,
+          "americanOdds": -270,
           "koOdds": 440,
           "subOdds": 330,
           "decOdds": 110,
@@ -236,7 +236,7 @@
         },
         "fighterB": {
           "fighterId": "charles-johnson",
-          "americanOdds": 200,
+          "americanOdds": 220,
           "koOdds": 500,
           "subOdds": 680,
           "decOdds": 255,
@@ -275,8 +275,8 @@
         "isTitleOrSpecialEs": "Veterano vs Prospecto 10-2",
         "isTitleOrSpecialEn": "Veteran vs Rising 10-2 Prospect",
         "overUnderRounds": 2.5,
-        "overOdds": -215,
-        "underOdds": 165,
+        "overOdds": -188,
+        "underOdds": 145,
         "styleMatchupTitleEs": "Lucha Dinámica (2.82 TD) vs. Volumen Brutal (7.44 SLpM)",
         "styleMatchupTitleEn": "Matrix Grappling (2.82 TD) vs. 7.44 SLpM Surge",
         "styleAdvantageFighterId": "ethyn-ewing",
@@ -294,7 +294,7 @@
         ],
         "fighterA": {
           "fighterId": "kyler-phillips",
-          "americanOdds": 230,
+          "americanOdds": 215,
           "koOdds": 360,
           "subOdds": 520,
           "decOdds": 175,
@@ -321,7 +321,7 @@
         },
         "fighterB": {
           "fighterId": "ethyn-ewing",
-          "americanOdds": -285,
+          "americanOdds": -265,
           "koOdds": 260,
           "subOdds": 620,
           "decOdds": 230,
@@ -360,8 +360,8 @@
         "isTitleOrSpecialEs": "Choque en Light Heavyweight",
         "isTitleOrSpecialEn": "Light Heavyweight Clash",
         "overUnderRounds": 1.5,
-        "overOdds": 200,
-        "underOdds": -270,
+        "overOdds": 210,
+        "underOdds": -280,
         "styleMatchupTitleEs": "Striker vs. Wrestler",
         "styleMatchupTitleEn": "Striker vs. Wrestler",
         "styleAdvantageFighterId": "quentin-pasley",
@@ -379,7 +379,7 @@
         ],
         "fighterA": {
           "fighterId": "shiyunia-tafua",
-          "americanOdds": 275,
+          "americanOdds": 320,
           "koOdds": 492,
           "subOdds": 2400,
           "decOdds": 1800,
@@ -406,7 +406,7 @@
         },
         "fighterB": {
           "fighterId": "quentin-pasley",
-          "americanOdds": -345,
+          "americanOdds": -410,
           "koOdds": 1102,
           "subOdds": 1703,
           "decOdds": 110,
@@ -445,8 +445,8 @@
         "isTitleOrSpecialEs": "Choque en Women's Bantamweight",
         "isTitleOrSpecialEn": "Women's Bantamweight Clash",
         "overUnderRounds": 2.5,
-        "overOdds": -250,
-        "underOdds": 190,
+        "overOdds": -270,
+        "underOdds": 200,
         "styleMatchupTitleEs": "Striker vs. Wrestler",
         "styleMatchupTitleEn": "Striker vs. Wrestler",
         "styleAdvantageFighterId": "jacqueline-cavalcanti",
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -702,91 +702,6 @@
         "tacticalAngleEn": "Projected favorite Soldić (-180) faces an action-heavy target in D-Rod (+150); look closely at Under 2.5."
       },
       {
-        "id": "njokuani-vs-bahamondes",
-        "slotEs": "MAIN CARD • WÉLTER • 3R",
-        "slotEn": "MAIN CARD • WELTERWEIGHT • 3R",
-        "division": "Welterweight",
-        "weightLb": "170 lb",
-        "rounds": 3,
-        "isMainEvent": false,
-        "isTitleOrSpecialEs": "Duelo Muay Thai vs La Jaula",
-        "isTitleOrSpecialEn": "Muay Thai vs High-Kick Craft",
-        "overUnderRounds": 2.5,
-        "overOdds": -135,
-        "underOdds": 110,
-        "styleMatchupTitleEs": "Muay Thai de 63% Precisión vs. Pateo Alto de La Jaula",
-        "styleMatchupTitleEn": "63% Accuracy Muay Thai vs. Elusive High Kicks",
-        "styleAdvantageFighterId": "bruno-korea-0",
-        "styleAdvantageReasonEs": "Njokuani llega con racha ganadora sólida y 63% de precisión en pie (5.78 SLpM). Bahamondes conecta 5.90 SLpM, lo que garantiza una guerra técnica de kickboxing.",
-        "styleAdvantageReasonEn": "Njokuani enters streaking in Welterweight at 63% accuracy vs Bahamondes blistering 5.90 SLpM kickboxing output.",
-        "keyFactorsEs": [
-          "Njokuani venció a Álvarez (Ago 2026), Leal (Feb 2026) y Matthews (Jul 2025).",
-          "Bahamondes rebotó en septiembre venciendo a Muslim Salikhov por decisión unánime.",
-          "Ambos promedian 0.00 derribos/15m: duelo de pie garantizado."
-        ],
-        "keyFactorsEn": [
-          "Njokuani enters off wins vs Alvarez (Aug 2026), Leal (Feb 2026) & Matthews.",
-          "Bahamondes snapped a 2-fight skid defeating Muslim Salikhov in Sep 2026.",
-          "Zero takedowns projected (0.00 TD/15m each): pure kickboxing showcase."
-        ],
-        "fighterA": {
-          "fighterId": "bruno-korea-0",
-          "americanOdds": -135,
-          "koOdds": 230,
-          "subOdds": 1400,
-          "decOdds": 240,
-          "slpm": 5.78,
-          "strAccPct": 63,
-          "sapm": 3.51,
-          "strDefPct": 57,
-          "tdAvg": 0,
-          "tdDefPct": 76,
-          "avgFightTime": "09:41",
-          "campPrepEs": "Campamento en One Kick Gym (Las Vegas) afinando codos en el clinch.",
-          "campPrepEn": "One Kick Gym camp sharpening clinch knees and body kicks.",
-          "layoffEs": "5 meses • Ganó el 15 Ago 2026",
-          "layoffEn": "5 months • Won Aug 15, 2026",
-          "lastFightEs": "Derrotó por decisión unánime a Álvarez en agosto alargando su racha en 170 lb.",
-          "lastFightEn": "Defeated Alvarez by UD in August to continue his 170 lb win streak.",
-          "lastFive": [
-            "L",
-            "W",
-            "W",
-            "W",
-            "W"
-          ]
-        },
-        "fighterB": {
-          "fighterId": "ignacio-bahamondes",
-          "americanOdds": 115,
-          "koOdds": 270,
-          "subOdds": 950,
-          "decOdds": 260,
-          "slpm": 5.9,
-          "strAccPct": 46,
-          "sapm": 3.93,
-          "strDefPct": 56,
-          "tdAvg": 0,
-          "tdDefPct": 69,
-          "avgFightTime": "11:11",
-          "campPrepEs": "Campamento en Valle Flow Striking Academy (Chicago) puliendo rango.",
-          "campPrepEn": "Valle Flow Striking (Chicago) polishing long-range front & spinning kicks.",
-          "layoffEs": "4 meses • Ganó el 12 Sep 2026",
-          "layoffEn": "4 months • Won Sep 12, 2026",
-          "lastFightEs": "Dominó a Muslim Salikhov por decisión unánime en Noche UFC de septiembre.",
-          "lastFightEn": "Outstruck Muslim Salikhov cleanly to earn a Noche UFC UD win.",
-          "lastFive": [
-            "W",
-            "W",
-            "L",
-            "L",
-            "W"
-          ]
-        },
-        "tacticalAngleEs": "Gran duelo técnico de kickboxing (-135 / +115 proyectado) entre dos finalizadores en pie de largo alcance.",
-        "tacticalAngleEn": "High-level kickboxing chess (-135 / +115 projected) between long, accurate Welterweight strikers."
-      },
-      {
         "id": "neal-vs-curtis",
         "slotEs": "MAIN CARD • WÉLTER • 3R",
         "slotEn": "MAIN CARD • WELTERWEIGHT • 3R",
@@ -870,6 +785,91 @@
         },
         "tacticalAngleEs": "Pelea muy cerrada (-125 / +105 proyectado). Si Curtis evita el recto izquierdo en R1, suele ganar ritmo en R2-R3.",
         "tacticalAngleEn": "Projected coin flip (-125 / +105); Curtis durability & Round 2-3 output play well as small dog."
+      },
+      {
+        "id": "njokuani-vs-bahamondes",
+        "slotEs": "MAIN CARD • WÉLTER • 3R",
+        "slotEn": "MAIN CARD • WELTERWEIGHT • 3R",
+        "division": "Welterweight",
+        "weightLb": "170 lb",
+        "rounds": 3,
+        "isMainEvent": false,
+        "isTitleOrSpecialEs": "Duelo Muay Thai vs La Jaula",
+        "isTitleOrSpecialEn": "Muay Thai vs High-Kick Craft",
+        "overUnderRounds": 2.5,
+        "overOdds": -135,
+        "underOdds": 110,
+        "styleMatchupTitleEs": "Muay Thai de 63% Precisión vs. Pateo Alto de La Jaula",
+        "styleMatchupTitleEn": "63% Accuracy Muay Thai vs. Elusive High Kicks",
+        "styleAdvantageFighterId": "bruno-korea-0",
+        "styleAdvantageReasonEs": "Njokuani llega con racha ganadora sólida y 63% de precisión en pie (5.78 SLpM). Bahamondes conecta 5.90 SLpM, lo que garantiza una guerra técnica de kickboxing.",
+        "styleAdvantageReasonEn": "Njokuani enters streaking in Welterweight at 63% accuracy vs Bahamondes blistering 5.90 SLpM kickboxing output.",
+        "keyFactorsEs": [
+          "Njokuani venció a Álvarez (Ago 2026), Leal (Feb 2026) y Matthews (Jul 2025).",
+          "Bahamondes rebotó en septiembre venciendo a Muslim Salikhov por decisión unánime.",
+          "Ambos promedian 0.00 derribos/15m: duelo de pie garantizado."
+        ],
+        "keyFactorsEn": [
+          "Njokuani enters off wins vs Alvarez (Aug 2026), Leal (Feb 2026) & Matthews.",
+          "Bahamondes snapped a 2-fight skid defeating Muslim Salikhov in Sep 2026.",
+          "Zero takedowns projected (0.00 TD/15m each): pure kickboxing showcase."
+        ],
+        "fighterA": {
+          "fighterId": "bruno-korea-0",
+          "americanOdds": -135,
+          "koOdds": 230,
+          "subOdds": 1400,
+          "decOdds": 240,
+          "slpm": 5.78,
+          "strAccPct": 63,
+          "sapm": 3.51,
+          "strDefPct": 57,
+          "tdAvg": 0,
+          "tdDefPct": 76,
+          "avgFightTime": "09:41",
+          "campPrepEs": "Campamento en One Kick Gym (Las Vegas) afinando codos en el clinch.",
+          "campPrepEn": "One Kick Gym camp sharpening clinch knees and body kicks.",
+          "layoffEs": "5 meses • Ganó el 15 Ago 2026",
+          "layoffEn": "5 months • Won Aug 15, 2026",
+          "lastFightEs": "Derrotó por decisión unánime a Álvarez en agosto alargando su racha en 170 lb.",
+          "lastFightEn": "Defeated Alvarez by UD in August to continue his 170 lb win streak.",
+          "lastFive": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "fighterB": {
+          "fighterId": "ignacio-bahamondes",
+          "americanOdds": 115,
+          "koOdds": 270,
+          "subOdds": 950,
+          "decOdds": 260,
+          "slpm": 5.9,
+          "strAccPct": 46,
+          "sapm": 3.93,
+          "strDefPct": 56,
+          "tdAvg": 0,
+          "tdDefPct": 69,
+          "avgFightTime": "11:11",
+          "campPrepEs": "Campamento en Valle Flow Striking Academy (Chicago) puliendo rango.",
+          "campPrepEn": "Valle Flow Striking (Chicago) polishing long-range front & spinning kicks.",
+          "layoffEs": "4 meses • Ganó el 12 Sep 2026",
+          "layoffEn": "4 months • Won Sep 12, 2026",
+          "lastFightEs": "Dominó a Muslim Salikhov por decisión unánime en Noche UFC de septiembre.",
+          "lastFightEn": "Outstruck Muslim Salikhov cleanly to earn a Noche UFC UD win.",
+          "lastFive": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "tacticalAngleEs": "Gran duelo técnico de kickboxing (-135 / +115 proyectado) entre dos finalizadores en pie de largo alcance.",
+        "tacticalAngleEn": "High-level kickboxing chess (-135 / +115 projected) between long, accurate Welterweight strikers."
       },
       {
         "id": "ryan-spann-vs-louie-sutherland",
@@ -1051,7 +1051,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -1148,7 +1148,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -1585,7 +1585,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1767,7 +1767,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-13",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",
