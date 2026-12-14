@@ -1,6 +1,1160 @@
 {
-  "savedAt": "2026-12-13T02:59:22.978Z",
+  "savedAt": "2026-12-14T02:31:33.081Z",
   "articles": [
+    {
+      "id": 50776311,
+      "nowId": "1-50776311",
+      "contentKey": "50776311-1-5-1",
+      "dataSourceIdentifier": "8b09f246f7c26",
+      "type": "HeadlineNews",
+      "headline": "Ciryl Gane to become first active UFC champion to compete in RAF",
+      "description": "Ciryl Gane will become the first active UFC champion to compete in an RAF match when he debuts against Cain Velasquez in February.",
+      "lastModified": "2026-12-14T01:57:03Z",
+      "published": "2026-12-14T01:57:03Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "f3f9c7167a1f0",
+          "id": 50494478,
+          "type": "header",
+          "name": "Ciryl Gane [600x400]",
+          "caption": "Ciryl Gane beat Josh Hokit by unanimous decision in the UFC 334 main event on Saturday night.",
+          "credit": "Jeff Bottari/Zuffa LLC",
+          "height": 400,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2026/1115/r1746325_2_600x400_3-2.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 383821,
+          "type": "athlete",
+          "uid": "s:3301~a:4426000",
+          "guid": "b2bfb778-01a5-a5f9-b95b-364ed305b363",
+          "description": "Ciryl Gane",
+          "sportId": 3301,
+          "athleteId": 4426000,
+          "athlete": {
+            "id": 4426000,
+            "description": "Ciryl Gane",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4426000/ciryl-gane"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4426000/ciryl-gane"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 65128,
+          "type": "athlete",
+          "uid": "s:3301~a:2335654",
+          "guid": "fc9b3136-c5b7-4ecf-ba38-308034dbf4f3",
+          "description": "Cain Velasquez",
+          "sportId": 3301,
+          "athleteId": 2335654,
+          "athlete": {
+            "id": 2335654,
+            "description": "Cain Velasquez",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2335654/cain-velasquez"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2335654/cain-velasquez"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50776311"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50776311"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50776311"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50776311/ciryl-gane-first-active-ufc-champion-compete-raf"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en la RAF",
+      "descriptionEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en un combate de la RAF cuando debute contra Cain Velásquez en febrero.",
+      "headlinePt": "Ciryl Gane se tornará o primeiro campeão ativo do UFC a competir na RAF",
+      "descriptionPt": "Ciryl Gane se tornará o primeiro campeão ativo do UFC a competir em uma luta da RAF quando estrear contra Cain Velasquez em fevereiro."
+    },
+    {
+      "id": 50767993,
+      "nowId": "1-50767993",
+      "contentKey": "50767993-1-6-1",
+      "dataSourceIdentifier": "0e39cda7ee740",
+      "type": "Story",
+      "headline": "UFC 335: Pereira is reinvigorating heavyweight; Lopes is a man on the move",
+      "description": "Alex Pereira is leading a division's resurgence, and Diego Lopes can shine in more than one weight class.",
+      "lastModified": "2026-12-13T14:28:31Z",
+      "published": "2026-12-13T14:28:31Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "f5bd45521b185",
+          "id": 50767700,
+          "type": "header",
+          "name": "Alex Pereira [608x342]",
+          "caption": "Alex Pereira flattened Sergei Pavlovich at UFC 335 to put himself back in the heavyweight title picture.",
+          "credit": "Chris Unger/Zuffa LLC via Getty Images",
+          "height": 342,
+          "width": 608,
+          "url": "https://a.espncdn.com/photo/2026/1213/r1759327_2_608x342_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "ba067156c95b9",
+          "id": 50767745,
+          "type": "header",
+          "name": "Diego Lopes [608x342]",
+          "caption": "Diego Lopes needed just 58 seconds to take away the BMF belt from Charles Oliveira at UFC 335.",
+          "credit": "Chris Unger/Zuffa LLC via Getty Images",
+          "height": 342,
+          "width": 608,
+          "url": "https://a.espncdn.com/photo/2026/1213/r1759332_608x342_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 499113,
+          "type": "athlete",
+          "uid": "s:3301~a:4881999",
+          "guid": "640bd3e0-67af-3f11-8fbf-7859fd260f91",
+          "description": "Diego Lopes",
+          "sportId": 3301,
+          "athleteId": 4881999,
+          "athlete": {
+            "id": 4881999,
+            "description": "Diego Lopes",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 92150,
+          "type": "athlete",
+          "uid": "s:3301~a:2504169",
+          "guid": "8989cfe6-e393-a834-a54b-9de5d5a26e44",
+          "description": "Charles Oliveira",
+          "sportId": 3301,
+          "athleteId": 2504169,
+          "athlete": {
+            "id": 2504169,
+            "description": "Charles Oliveira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 457927,
+          "type": "athlete",
+          "uid": "s:3301~a:4705658",
+          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
+          "description": "Alex Pereira",
+          "sportId": 3301,
+          "athleteId": 4705658,
+          "athlete": {
+            "id": 4705658,
+            "description": "Alex Pereira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 167392,
+          "type": "athlete",
+          "uid": "s:3301~a:4217395",
+          "guid": "130d21e4-35fd-d15c-7a91-6566d8d28f55",
+          "description": "Sergei Pavlovich",
+          "sportId": 3301,
+          "athleteId": 4217395,
+          "athlete": {
+            "id": 4217395,
+            "description": "Sergei Pavlovich",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4217395/sergei-pavlovich"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4217395/sergei-pavlovich"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50767993"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50767993"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50767993"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50767993/ufc-335-takeaways-alex-pereira-diego-lopes"
+        }
+      },
+      "premium": false,
+      "headlineEs": "UFC 335: Pereira está revitalizando el peso pesado; Lopes es un hombre en movimiento",
+      "descriptionEs": "Alex Pereira está liderando el resurgimiento de una división y Diego Lopes puede brillar en más de una categoría de peso.",
+      "headlinePt": "UFC 335: Pereira revigora peso pesado; Lopes é um homem em movimento",
+      "descriptionPt": "Alex Pereira lidera o ressurgimento de uma categoria e Diego Lopes pode brilhar em mais de uma categoria de peso."
+    },
+    {
+      "id": 50767980,
+      "nowId": "1-50767980",
+      "contentKey": "50767980-1-293-1",
+      "dataSourceIdentifier": "0491aeb3c427c",
+      "type": "Media",
+      "headline": "Lopes claims the BMF title after insane knockout",
+      "description": "Diego Lopes stuns Charles Oliveira with a first-round knockout to become the new BMF champion.",
+      "lastModified": "2026-12-13T07:28:01Z",
+      "published": "2026-12-13T07:28:01Z",
+      "images": [
+        {
+          "name": "Lopes claims the BMF title after insane knockout",
+          "caption": "Diego Lopes stuns Charles Oliveira with a first-round knockout to become the new BMF champion.",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_MMA_2_Highlight_Lopes_claims_the_BMF_title_after_insane_knockout_20261213_AUS_ONLY/dm_261213_MMA_2_Highlight_Lopes_claims_the_BMF_title_after_insane_knockout_20261213_AUS_ONLY.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "links": {
+        "api": {
+          "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/6d795867-2a2c-464a-aa34-717a960ba3b5"
+          },
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50767980"
+          }
+        },
+        "sportscenter": {
+          "href": "sportscenter://x-callback-url/showVideo?videoID=50767980&videoDSI=0491aeb3c427c"
+        },
+        "web": {
+          "href": "https://www.espn.com/video/clip/_/id/50767980/lopes-claims-bmf-title-insane-knockout",
+          "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50767980/lopes-claims-bmf-title-insane-knockout",
+            "dsi": {
+              "href": "https://www.espn.com/video/clip?id=0491aeb3c427c"
+            }
+          }
+        }
+      },
+      "premium": false,
+      "headlineEs": "Lopes se adjudica el título de la BMF tras un loco nocaut",
+      "descriptionEs": "Diego Lopes sorprende a Charles Oliveira con un nocaut en el primer asalto para convertirse en el nuevo campeón de la BMF.",
+      "headlinePt": "Lopes reivindica o título do BMF após nocaute insano",
+      "descriptionPt": "Diego Lopes surpreende Charles Oliveira com um nocaute no primeiro round e se torna o novo campeão do BMF."
+    },
+    {
+      "id": 50767482,
+      "nowId": "1-50767482",
+      "contentKey": "50767482-1-293-1",
+      "dataSourceIdentifier": "9d5b6edc8c152",
+      "type": "Media",
+      "headline": "Lopes claims the BMF title after insane knock out",
+      "description": "Diego Lopes stuns Charles Oliveira with a first-round knockout to become the new BMF champion.",
+      "lastModified": "2026-12-13T05:27:02Z",
+      "published": "2026-12-13T05:27:02Z",
+      "images": [
+        {
+          "name": "Lopes claims the BMF title after insane knock out",
+          "caption": "Diego Lopes stuns Charles Oliveira with a first-round knockout to become the new BMF champion.",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_MMA_Highlight_Lopes_claims_the_BMF_title_after_insane_knock_out_20261213_PH_ONLY/dm_261213_MMA_Highlight_Lopes_claims_the_BMF_title_after_insane_knock_out_20261213_PH_ONLY.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "links": {
+        "api": {
+          "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/d2f6ce02-d940-4611-a3e2-8b0cd3e79c91"
+          },
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50767482"
+          }
+        },
+        "sportscenter": {
+          "href": "sportscenter://x-callback-url/showVideo?videoID=50767482&videoDSI=9d5b6edc8c152"
+        },
+        "web": {
+          "href": "https://www.espn.com/video/clip/_/id/50767482/lopes-claims-bmf-title-insane-knock-out",
+          "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50767482/lopes-claims-bmf-title-insane-knock-out",
+            "dsi": {
+              "href": "https://www.espn.com/video/clip?id=9d5b6edc8c152"
+            }
+          }
+        }
+      },
+      "premium": false,
+      "headlineEs": "Lopes se adjudica el título de la BMF tras un loco nocaut",
+      "descriptionEs": "Diego Lopes sorprende a Charles Oliveira con un nocaut en el primer asalto para convertirse en el nuevo campeón de la BMF.",
+      "headlinePt": "Lopes reivindica o título do BMF após nocaute insano",
+      "descriptionPt": "Diego Lopes surpreende Charles Oliveira com um nocaute no primeiro round e se torna o novo campeão do BMF."
+    },
+    {
+      "id": 50767424,
+      "nowId": "1-50767424",
+      "contentKey": "50767424-1-5-1",
+      "dataSourceIdentifier": "e3ba705690987",
+      "type": "HeadlineNews",
+      "headline": "Diego Lopes wins BMF title with first-round KO of Charles Oliveira at UFC 335",
+      "description": "Diego Lopes needed just 58 seconds to finish Charles Oliveira in brutal fashion in their BMF title fight at UFC 335.",
+      "lastModified": "2026-12-13T18:16:43Z",
+      "published": "2026-12-13T18:16:43Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "8c9c44d5c5223",
+          "id": 50767414,
+          "type": "header",
+          "name": "Diego Lopes [600x400]",
+          "caption": "Diego Lopes earned his second straight knockout victory after beginning his 2026 with a lopsided decision loss to Alexander Volkanovski in January.",
+          "credit": "Ian Maule/Getty Images",
+          "height": 400,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2026/1213/r1759322_600x400_3-2.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Diego Lopes lands big kicks and heavy punches on way to BMF title",
+          "caption": "Diego Lopes lands big kicks and heavy punches on way to BMF title",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/ss_20261213_011123906_3788634/ss_20261213_011123906_3788634.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 499113,
+          "type": "athlete",
+          "uid": "s:3301~a:4881999",
+          "guid": "640bd3e0-67af-3f11-8fbf-7859fd260f91",
+          "description": "Diego Lopes",
+          "sportId": 3301,
+          "athleteId": 4881999,
+          "athlete": {
+            "id": 4881999,
+            "description": "Diego Lopes",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 92150,
+          "type": "athlete",
+          "uid": "s:3301~a:2504169",
+          "guid": "8989cfe6-e393-a834-a54b-9de5d5a26e44",
+          "description": "Charles Oliveira",
+          "sportId": 3301,
+          "athleteId": 2504169,
+          "athlete": {
+            "id": 2504169,
+            "description": "Charles Oliveira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50767424"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50767424"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50767424"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Diego Lopes gana el título BMF con KO en el primer asalto de Charles Oliveira en UFC 335",
+      "descriptionEs": "Diego Lopes necesitó solo 58 segundos para acabar con Charles Oliveira de manera brutal en su pelea por el título BMF en UFC 335.",
+      "headlinePt": "Diego Lopes conquista o título da BMF com nocaute no primeiro round sobre Charles Oliveira no UFC 335",
+      "descriptionPt": "Diego Lopes precisou de apenas 58 segundos para finalizar Charles Oliveira de forma brutal na luta pelo título do BMF no UFC 335."
+    },
+    {
+      "id": 50767280,
+      "nowId": "1-50767280",
+      "contentKey": "50767280-1-293-1",
+      "dataSourceIdentifier": "496ea872a751d",
+      "type": "Media",
+      "headline": "Pereira knocks out Pavlovich in the second round",
+      "description": "Alex Pereira defeats Sergei Pavlovich via second-round knockout at UFC 335.",
+      "lastModified": "2026-12-13T05:00:33Z",
+      "published": "2026-12-13T05:00:33Z",
+      "images": [
+        {
+          "name": "Pereira knocks out Pavlovich in the second round",
+          "caption": "Alex Pereira defeats Sergei Pavlovich via second-round knockout at UFC 335.",
+          "alt": "",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1212/dm_261212_MMA_Highlight_Pereira_knocks_out_Pavlovich_in_the_second_round_20261213_PH_ONLY/dm_261212_MMA_Highlight_Pereira_knocks_out_Pavlovich_in_the_second_round_20261213_PH_ONLY.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/50767280"
+          }
+        },
+        "sportscenter": {
+          "href": "sportscenter://x-callback-url/showVideo?videoID=50767280&videoDSI=496ea872a751d"
+        },
+        "web": {
+          "href": "https://www.espn.com/video/clip/_/id/50767280/pereira-knocks-pavlovich-second-round",
+          "self": {
+            "href": "https://www.espn.com/video/clip/_/id/50767280/pereira-knocks-pavlovich-second-round",
+            "dsi": {
+              "href": "https://www.espn.com/video/clip?id=496ea872a751d"
+            }
+          }
+        }
+      },
+      "premium": false,
+      "headlineEs": "Pereira noquea a Pavlovich en el segundo round",
+      "descriptionEs": "Alex Pereira derrota a Sergei Pavlovich por nocaut en el segundo asalto en UFC 335.",
+      "headlinePt": "Pereira nocauteia Pavlovich no segundo round",
+      "descriptionPt": "Alex Pereira derrotou Sergei Pavlovich por nocaute no segundo round no UFC 335."
+    },
+    {
+      "id": 50767243,
+      "nowId": "1-50767243",
+      "contentKey": "50767243-1-5-1",
+      "dataSourceIdentifier": "5696bbda6b3e1",
+      "type": "HeadlineNews",
+      "headline": "Alex Pereira KO's Sergei Pavlovich at UFC 335, back in heavyweight title hunt",
+      "description": "Alex Pereira put himself back in the heavyweight title picture with a devastating second-round knockout of Sergei Pavlovich at UFC 335.",
+      "lastModified": "2026-12-13T18:26:54Z",
+      "published": "2026-12-13T18:26:54Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "de59a2e5989a1",
+          "id": 50767308,
+          "type": "header",
+          "name": "Alex Pereira [600x400]",
+          "caption": "Alex Pereira became just the fifth fighter in UFC history to record knockout victories in three weight classes.",
+          "credit": "Ian Maule/Getty Images",
+          "height": 400,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2026/1213/r1759319_600x400_3-2.jpg"
+        },
+        {
+          "dataSourceIdentifier": "9895864364ce1",
+          "id": 50767223,
+          "type": "header",
+          "name": "Alex Pereira [600x400]",
+          "credit": "Photo by Chris Unger/Zuffa LLC via Getty Images",
+          "height": 400,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2026/1213/r1759313_600x400_3-2.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Diego Lopes lands big kicks and heavy punches on way to BMF title",
+          "caption": "Diego Lopes lands big kicks and heavy punches on way to BMF title",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/ss_20261213_011123906_3788634/ss_20261213_011123906_3788634.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 457927,
+          "type": "athlete",
+          "uid": "s:3301~a:4705658",
+          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
+          "description": "Alex Pereira",
+          "sportId": 3301,
+          "athleteId": 4705658,
+          "athlete": {
+            "id": 4705658,
+            "description": "Alex Pereira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 167392,
+          "type": "athlete",
+          "uid": "s:3301~a:4217395",
+          "guid": "130d21e4-35fd-d15c-7a91-6566d8d28f55",
+          "description": "Sergei Pavlovich",
+          "sportId": 3301,
+          "athleteId": 4217395,
+          "athlete": {
+            "id": 4217395,
+            "description": "Sergei Pavlovich",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4217395/sergei-pavlovich"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4217395/sergei-pavlovich"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50767243"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50767243"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50767243"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50767243/alex-pereira-brutally-knocks-sergei-pavlovich-ufc-335"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Sergei Pavlovich de Alex Pereira KO en UFC 335, de vuelta en la búsqueda del título de peso pesado",
+      "descriptionEs": "Alex Pereira volvió a estar en la imagen del título de peso pesado con un devastador nocaut en el segundo asalto sobre Sergei Pavlovich en UFC 335.",
+      "headlinePt": "Alex Pereira nocauteia Sergei Pavlovich no UFC 335 e volta à luta pelo título dos pesos pesados",
+      "descriptionPt": "Alex Pereira se colocou de volta na disputa pelo título dos pesos pesados ​​com um nocaute devastador no segundo round sobre Sergei Pavlovich no UFC 335."
+    },
+    {
+      "id": 50767036,
+      "nowId": "1-50767036",
+      "contentKey": "50767036-1-5-1",
+      "dataSourceIdentifier": "f1a4279d9a3ee",
+      "type": "HeadlineNews",
+      "headline": "Sean Strickland to defend middleweight title vs. Nassourdine Imavov at UFC 337",
+      "description": "Sean Strickland, who publicly threatened to vacate his middleweight belt in October, will defend his title against Nassourdine Imavov at UFC 337.",
+      "lastModified": "2026-12-13T19:23:05Z",
+      "published": "2026-12-13T19:23:05Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "8d09a91055c5e",
+          "id": 48743516,
+          "type": "header",
+          "name": "Sean Strickland [600x400]",
+          "caption": "Sean Strickland reigns in the middleweight division for a second time after beating Khamzat Chimaev at UFC 328.",
+          "credit": "Chris Unger/Zuffa LLC",
+          "height": 400,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2026/0511/r1656848_600x400_3-2.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 124365,
+          "type": "athlete",
+          "uid": "s:3301~a:3093653",
+          "guid": "979d91c2-6fbf-ac10-e9f9-5d2ab043c70e",
+          "description": "Sean Strickland",
+          "sportId": 3301,
+          "athleteId": 3093653,
+          "athlete": {
+            "id": 3093653,
+            "description": "Sean Strickland",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3093653/sean-strickland"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3093653/sean-strickland"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 444131,
+          "type": "athlete",
+          "uid": "s:3301~a:4690539",
+          "guid": "7a7891ed-93f8-3d8c-9c3f-90e63317e5f0",
+          "description": "Nassourdine Imavov",
+          "sportId": 3301,
+          "athleteId": 4690539,
+          "athlete": {
+            "id": 4690539,
+            "description": "Nassourdine Imavov",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4690539/nassourdine-imavov"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4690539/nassourdine-imavov"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50767036"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50767036"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50767036"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50767036/sean-strickland-defend-title-vs-nassourdine-imavov-ufc-337"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Sean Strickland defenderá el título de peso mediano contra Nassourdine Imavov en UFC 337",
+      "descriptionEs": "Sean Strickland, quien públicamente amenazó con dejar vacante su cinturón de peso mediano en octubre, defenderá su título contra Nassourdine Imavov en UFC 337.",
+      "headlinePt": "Sean Strickland defenderá o título dos médios contra Nassourdine Imavov no UFC 337",
+      "descriptionPt": "Sean Strickland, que ameaçou publicamente desocupar o cinturão dos médios em outubro, defenderá o título contra Nassourdine Imavov no UFC 337."
+    },
     {
       "id": 50743666,
       "nowId": "1-50743666",
@@ -455,7 +1609,7 @@
       "headlineEs": "Ex peleadores de UFC y entrenador acusados ​​de manipular peleas",
       "descriptionEs": "Varios ex peleadores de UFC, un entrenador, un corredor de apuestas y un apostador profesional han sido acusados ​​de conspirar en un plan de apuestas que incluía peleas amañadas e intentos de sobornar a los jueces de UFC, según una acusación revelada el jueves.",
       "headlinePt": "Ex-lutadores do UFC, treinador indiciado e acusado de fraudar lutas",
-      "descriptionPt": "Vários ex-lutadores do UFC, um treinador, um agente de apostas e um apostador profissional foram acusados ​​de conspirar em um esquema de jogos de azar que incluía lutas fraudulentas e tentativas de subornar juízes do UFC, de acordo com uma acusação divulgada quinta-feira."
+      "descriptionPt": "Vários ex-lutadores do UFC, um treinador, um corretor de apostas e um apostador profissional foram acusados ​​de conspirar em um esquema de jogos de azar que incluía lutas fraudulentas e tentativas de subornar juízes do UFC, de acordo com uma acusação divulgada quinta-feira."
     },
     {
       "id": 50724241,
@@ -1728,1652 +2882,6 @@
       "descriptionEs": "Mirko \"Cro Cop\" Filipovic, quien sufrió un derrame cerebral después de su última pelea en 2019 y se retiró, regresará a la edad de 52 años con una pelea en febrero en Munich.",
       "headlinePt": "Lenda do MMA Mirko 'Cro Cop' Filipovic, 52, marca luta de retorno em 6 de fevereiro",
       "descriptionPt": "Mirko “Cro Cop” Filipovic, que sofreu um derrame após sua última luta em 2019 e se aposentou, deve retornar aos 52 anos com uma luta em fevereiro, em Munique."
-    },
-    {
-      "id": 50600403,
-      "nowId": "1-50600403",
-      "contentKey": "50600403-1-5-1",
-      "dataSourceIdentifier": "f8f99e905d065",
-      "type": "HeadlineNews",
-      "headline": "Kiwis Carlos Ulberg, Navajo Stirling won't fight each other for UFC title",
-      "description": "City Kickboxing coach Eugene Bareman has confirmed his star light heavyweights Carlos Ulberg and Navajo Stirling won't ever fight each other for the UFC title.",
-      "lastModified": "2026-11-26T02:34:36Z",
-      "published": "2026-11-26T02:34:36Z",
-      "images": [],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 667299,
-          "type": "athlete",
-          "uid": "s:3301~a:5216713",
-          "guid": "b9ee7c88-b17d-3cd2-aa47-f85b51463b2c",
-          "description": "Navajo Stirling",
-          "sportId": 3301,
-          "athleteId": 5216713,
-          "athlete": {
-            "id": 5216713,
-            "description": "Navajo Stirling",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/5216713/navajo-stirling"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/5216713/navajo-stirling"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 450472,
-          "type": "athlete",
-          "uid": "s:3301~a:4695736",
-          "guid": "c1cd22d3-e99b-3f43-9753-743338fd4493",
-          "description": "Carlos Ulberg",
-          "sportId": 3301,
-          "athleteId": 4695736,
-          "athlete": {
-            "id": 4695736,
-            "description": "Carlos Ulberg",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4695736/carlos-ulberg"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4695736/carlos-ulberg"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "byline": "ESPN",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50600403"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50600403"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50600403"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50600403/carlos-ulberg-navajo-stirling-ufc-title"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Los kiwis Carlos Ulberg y Navajo Stirling no pelearán por el título de UFC",
-      "descriptionEs": "El entrenador de City Kickboxing, Eugene Bareman, ha confirmado que sus pesos semipesados ​​estrella Carlos Ulberg y Navajo Stirling nunca pelearán entre sí por el título de UFC.",
-      "headlinePt": "Kiwis Carlos Ulberg e Navajo Stirling não vão lutar entre si pelo título do UFC",
-      "descriptionPt": "O técnico do City Kickboxing, Eugene Bareman, confirmou que seus astros meio-pesados ​​Carlos Ulberg e Navajo Stirling nunca lutarão entre si pelo título do UFC."
-    },
-    {
-      "id": 50599581,
-      "nowId": "1-50599581",
-      "contentKey": "50599581-1-5-1",
-      "dataSourceIdentifier": "6a0fb9f4eb7c3",
-      "type": "HeadlineNews",
-      "headline": "Felony charges dropped against ex-UFC fighter Anthony Smith",
-      "description": "Former UFC light heavyweight Anthony Smith will not face criminal charges after an alleged domestic violence incident in Nebraska earlier this year.",
-      "lastModified": "2026-11-26T01:07:34Z",
-      "published": "2026-11-26T01:07:34Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "c570a76b47f98",
-          "id": 49475247,
-          "type": "header",
-          "name": "Anthony Smith [600x400]",
-          "credit": "William Purnell-Imagn Images",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2026/0729/r1694919_600x400_3-2.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 409224,
-          "type": "topic",
-          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-          "description": "news",
-          "sportId": 0,
-          "topicId": 781
-        },
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50599581"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50599581"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50599581"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50599581/former-ufc-fighter-anthony-smith-felony-charges-dropped"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Se retiran los cargos por delitos graves contra el ex peleador de UFC Anthony Smith",
-      "descriptionEs": "El ex peso semipesado de UFC Anthony Smith no enfrentará cargos penales luego de un presunto incidente de violencia doméstica en Nebraska a principios de este año.",
-      "headlinePt": "Acusações criminais contra o ex-lutador do UFC Anthony Smith foram retiradas",
-      "descriptionPt": "O ex-meio-pesado do UFC Anthony Smith não enfrentará acusações criminais após um suposto incidente de violência doméstica em Nebraska no início deste ano."
-    },
-    {
-      "id": 50555143,
-      "nowId": "1-50555143",
-      "contentKey": "50555143-1-293-1",
-      "dataSourceIdentifier": "42889bab0f22d",
-      "type": "Media",
-      "headline": "Stirling's superstar ascension continues with Prochazka KO",
-      "description": "New Zealand's Navajo Stirling floors Jiri Prochazka with a devastating right hand in Round 2 at UFC Qatar to extend his unbeaten record to 12-0.",
-      "lastModified": "2026-11-21T23:09:55Z",
-      "published": "2026-11-21T23:09:55Z",
-      "images": [
-        {
-          "name": "Stirling's superstar ascension continues with Prochazka KO",
-          "caption": "New Zealand's Navajo Stirling floors Jiri Prochazka with a devastating right hand in Round 2 at UFC Qatar to extend his unbeaten record to 12-0.",
-          "alt": "",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1121/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_PH_ONLY/dm_261121_UFC_Highlight_Stirlings_superstar_ascension_continues_with_Prochazka_KO_20261122_PH_ONLY.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "type": "event",
-          "uid": "s:3301~l:3321~e:600061665",
-          "guid": "d315a227-91a3-3adc-b283-ebe322749a8d",
-          "description": "Stirling vs. Procházka",
-          "eventId": 401922277,
-          "event": {
-            "id": 401922277,
-            "sport": "mma",
-            "league": "ufc",
-            "description": "Stirling vs. Procházka"
-          }
-        }
-      ],
-      "links": {
-        "api": {
-          "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/a22b7016-2562-4e11-8653-d767e5a9aa71"
-          },
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50555143"
-          }
-        },
-        "sportscenter": {
-          "href": "sportscenter://x-callback-url/showVideo?videoID=50555143&videoDSI=42889bab0f22d"
-        },
-        "web": {
-          "href": "https://www.espn.com/video/clip/_/id/50555143/stirling-superstar-ascension-continues-prochazka-ko",
-          "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50555143/stirling-superstar-ascension-continues-prochazka-ko",
-            "dsi": {
-              "href": "https://www.espn.com/video/clip?id=42889bab0f22d"
-            }
-          }
-        }
-      },
-      "premium": false,
-      "headlineEs": "La ascensión de superestrella de Stirling continúa con Prochazka KO",
-      "descriptionEs": "El navajo Stirling de Nueva Zelanda derriba a Jiri Prochazka con una derecha devastadora en la segunda ronda de UFC Qatar para extender su récord invicto a 12-0.",
-      "headlinePt": "A ascensão de estrela de Stirling continua com Prochazka KO",
-      "descriptionPt": "O neozelandês Navajo Stirling derrubou Jiri Prochazka com uma mão direita devastadora no segundo round do UFC Qatar, ampliando sua invencibilidade para 12-0."
-    },
-    {
-      "id": 50553944,
-      "nowId": "1-50553944",
-      "contentKey": "50553944-1-5-1",
-      "dataSourceIdentifier": "f6fda5e3002f7",
-      "type": "HeadlineNews",
-      "headline": "Navajo Stirling knocks out another ex-champ in Jirí Procházka to cap Fight Night",
-      "description": "Navajo Stirling improved to 7-0 in the UFC after knocking out Jirí Procházka in the second round of their main event fight in Doha, Qatar.",
-      "lastModified": "2026-11-21T21:57:01Z",
-      "published": "2026-11-21T21:57:01Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "c879594d35616",
-          "id": 50553904,
-          "type": "header",
-          "name": "Navajo Stirling [600x400]",
-          "caption": "Navajo Stirling scored his fourth-career knockout in the UFC after felling Jirí Procházka with a right cross directly to the chin.",
-          "credit": "Photo by Ed Mulholland/Zuffa LLC",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2026/1121/r1749161_600x400_3-2.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 409224,
-          "type": "topic",
-          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-          "description": "news",
-          "sportId": 0,
-          "topicId": 781
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 667299,
-          "type": "athlete",
-          "uid": "s:3301~a:5216713",
-          "guid": "b9ee7c88-b17d-3cd2-aa47-f85b51463b2c",
-          "description": "Navajo Stirling",
-          "sportId": 3301,
-          "athleteId": 5216713,
-          "athlete": {
-            "id": 5216713,
-            "description": "Navajo Stirling",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/5216713/navajo-stirling"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/5216713/navajo-stirling"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50553944"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50553944"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50553944"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/ufc/story/_/id/50553944/navajo-stirling-kos-another-ex-champ-jiri-prochazka"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Navajo Stirling noquea a otro ex campeón, Jirí Procházka, para coronar Fight Night",
-      "descriptionEs": "Navajo Stirling mejoró a 7-0 en UFC después de noquear a Jirí Procházka en el segundo asalto de su pelea principal en Doha, Qatar.",
-      "headlinePt": "Navajo Stirling nocauteia outro ex-campeão, Jirí Procházka, para encerrar o Fight Night",
-      "descriptionPt": "Navajo Stirling melhorou para 7 a 0 no UFC depois de nocautear Jirí Procházka no segundo round da luta principal em Doha, no Catar."
-    },
-    {
-      "id": 50540039,
-      "nowId": "1-50540039",
-      "contentKey": "50540039-1-5-1",
-      "dataSourceIdentifier": "9d213ee690f49",
-      "type": "HeadlineNews",
-      "headline": "UFC fighter Manon Fiorot banned for 3 months for violating anti-doping policy",
-      "description": "UFC fighter Manon Fiorot of France has been banned for three months for violating its anti-doping policy, the mixed martial arts competition said.",
-      "lastModified": "2026-11-20T12:13:10Z",
-      "published": "2026-11-20T12:13:10Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "3fba5fe78fcf8",
-          "id": 49722833,
-          "type": "header",
-          "name": "Manon Fiorot [600x400]",
-          "caption": "Manon Fiorot can move closer to another UFC women's flyweight title shot if she wins her top-10 matchup with former champion Alexa Grasso.",
-          "credit": "Jeff Bottari/Zuffa LLC",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2026/0825/r1706727_600x400_3-2.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 419681,
-          "type": "athlete",
-          "uid": "s:3301~a:4608674",
-          "guid": "ceabbfe8-7f08-38b9-8032-f90574aed511",
-          "description": "Manon Fiorot",
-          "sportId": 3301,
-          "athleteId": 4608674,
-          "athlete": {
-            "id": 4608674,
-            "description": "Manon Fiorot",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4608674/manon-fiorot"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4608674/manon-fiorot"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 871806,
-          "type": "series",
-          "guid": "a1f45ebb-b49f-4e9d-a253-b987f511cb55",
-          "description": "espnW",
-          "series": {
-            "description": "espnW"
-          }
-        },
-        {
-          "id": 135577,
-          "type": "topic",
-          "guid": "c53799fe-68b6-072b-ff35-f505b7dc9602",
-          "description": "news - uk mma",
-          "sportId": 0,
-          "topicId": 169
-        }
-      ],
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50540039"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50540039"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50540039"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50540039/ufc-fighter-manon-fiorot-banned-3-months-doping"
-        }
-      },
-      "premium": false,
-      "headlineEs": "La luchadora de UFC Manon Fiorot suspendida durante 3 meses por violar la política antidopaje",
-      "descriptionEs": "La luchadora de UFC Manon Fiorot de Francia ha sido suspendida por tres meses por violar su política antidopaje, dijo la competencia de artes marciales mixtas.",
-      "headlinePt": "Lutador do UFC Manon Fiorot suspenso por 3 meses por violar política antidoping",
-      "descriptionPt": "O lutador do UFC Manon Fiorot, da França, foi suspenso por três meses por violar sua política antidoping, informou a competição de artes marciais mistas."
-    },
-    {
-      "id": 50523092,
-      "nowId": "1-50523092",
-      "contentKey": "50523092-1-5-1",
-      "dataSourceIdentifier": "33ee05552a1de",
-      "type": "HeadlineNews",
-      "headline": "UFC releases Virna Jandiroba, former title challenger, current No. 3 strawweight",
-      "description": "Virna Jandiroba, a former title challenger and the current No. 3-ranked fighter in the women's strawweight division, has been released by the UFC.",
-      "lastModified": "2026-11-18T19:29:08Z",
-      "published": "2026-11-18T19:29:08Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "d767c63c8dff6",
-          "id": 50220812,
-          "type": "header",
-          "name": "Virna Jandiroba [600x400]",
-          "caption": "Virna Jandiroba hasn't fought since April, but now she has a top-10 position to defend in her Nov. 7 fight with fellow P4P-ranked fighter Tatiana Suarez.",
-          "credit": "Jeff Bottari/Zuffa LLC",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2026/1019/r1733054_600x400_3-2.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 409224,
-          "type": "topic",
-          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-          "description": "news",
-          "sportId": 0,
-          "topicId": 781
-        },
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 180228,
-          "type": "athlete",
-          "uid": "s:3301~a:4289516",
-          "guid": "bc7350a2-cec6-06a8-b9bc-8149b25701d3",
-          "description": "Virna Jandiroba",
-          "sportId": 3301,
-          "athleteId": 4289516,
-          "athlete": {
-            "id": 4289516,
-            "description": "Virna Jandiroba",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4289516/virna-jandiroba"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4289516/virna-jandiroba"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 116550,
-          "type": "topic",
-          "guid": "fe879255-6324-4784-385f-a1a18c22b5cc",
-          "description": "espnw",
-          "sportId": 0,
-          "topicId": 5
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50523092"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50523092"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50523092"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50523092/ufc-releases-former-strawweight-title-challenger-jandiroba"
-        }
-      },
-      "premium": false,
-      "headlineEs": "UFC libera a Virna Jandiroba, ex retadora al título y actual número 3 del peso paja",
-      "descriptionEs": "Virna Jandiroba, ex retadora al título y actual peleadora número 3 en la división de peso paja femenino, ha sido liberada por UFC.",
-      "headlinePt": "UFC libera Virna Jandiroba, ex-desafiante ao título e atual número 3 do peso palha",
-      "descriptionPt": "Virna Jandiroba, ex-desafiante ao título e atual lutadora número 3 do ranking peso palha feminino, foi dispensada pelo UFC."
-    },
-    {
-      "id": 24067525,
-      "nowId": "1-24067525",
-      "contentKey": "24067525-1-6-1",
-      "dataSourceIdentifier": "dd14bb727fa7d",
-      "type": "Story",
-      "headline": "Kayla Harrison, Amanda Nunes reclaim leading roles in women's P4P top 10",
-      "description": "Who do Kayla Harrison and Amanda Nunes replace in ESPN's P4P women's top 10?",
-      "lastModified": "2026-11-18T16:06:01Z",
-      "published": "2026-11-18T16:06:01Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "8f37f162e579d",
-          "id": 50511944,
-          "type": "header",
-          "name": "Kayla Harrison [608x342]",
-          "caption": "Kayla Harrison got her hand raised after a UFC 334 fight with Amanda Nunes for supremacy at bantamweight -- and in the women's game in general.",
-          "credit": "Jeff Bottari/Zuffa LLC",
-          "height": 342,
-          "width": 608,
-          "url": "https://a.espncdn.com/photo/2026/1117/r1747131_608x342_16-9.jpg"
-        },
-        {
-          "dataSourceIdentifier": "14d10244dc33c",
-          "id": 50512046,
-          "type": "header",
-          "name": "Ciryl Gane [608x342]",
-          "caption": "Ciryl Gane lands one of his UFC heavyweight-record 237 significant strikes against Josh Hokit in defending his title at UFC 334.",
-          "credit": "Cooper Neill/Zuffa LLC",
-          "height": 342,
-          "width": 608,
-          "url": "https://a.espncdn.com/photo/2026/1117/r1747142_608x342_16-9.jpg"
-        },
-        {
-          "dataSourceIdentifier": "b3cca83934b0c",
-          "id": 50504148,
-          "type": "header",
-          "name": "Kayla Harrison  [608x342]",
-          "caption": "Kayla Harrison sinks in the choke that produced her victory over Amanda Nunes in their women's bantamweight title fight at UFC 334.",
-          "credit": "Cooper Neill/Zuffa LLC",
-          "height": 342,
-          "width": 608,
-          "url": "https://a.espncdn.com/photo/2026/1116/r1746784_608x342_16-9.jpg"
-        },
-        {
-          "type": "Media",
-          "name": "Kayla Harrison lands a huge elbow in win over Amanda Nunes",
-          "caption": "Kayla Harrison lands a huge elbow in win over Amanda Nunes",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1115/fbb83b8c-8fb5-44ae-a64e-a9ff00b8cb6f/fbb83b8c-8fb5-44ae-a64e-a9ff00b8cb6f.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 379213,
-          "type": "league",
-          "uid": "s:3301~l:3347",
-          "guid": "1920b7fe-174b-43b7-8640-af9afcc5c255",
-          "description": "Professional Fighters League",
-          "sportId": 3347,
-          "leagueId": 3347,
-          "league": {
-            "id": 3347,
-            "description": "Professional Fighters League",
-            "abbreviation": "PFL",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/pfl/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/pfl/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 135934,
-          "type": "athlete",
-          "uid": "s:3301~a:3332412",
-          "guid": "0307627d-bc0e-007f-26b4-11aa3895374d",
-          "description": "Islam Makhachev",
-          "sportId": 3301,
-          "athleteId": 3332412,
-          "athlete": {
-            "id": 3332412,
-            "description": "Islam Makhachev",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 181016,
-          "type": "athlete",
-          "uid": "s:3301~a:4293517",
-          "guid": "f67bc380-5325-fd23-7d99-0482c042bfce",
-          "description": "Petr Yan",
-          "sportId": 3301,
-          "athleteId": 4293517,
-          "athlete": {
-            "id": 4293517,
-            "description": "Petr Yan",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4293517/petr-yan"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4293517/petr-yan"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 144553,
-          "type": "athlete",
-          "uid": "s:3301~a:3948572",
-          "guid": "05bc6f17-ca50-6e23-a424-39d4efdc6187",
-          "description": "Merab Dvalishvili",
-          "sportId": 3301,
-          "athleteId": 3948572,
-          "athlete": {
-            "id": 3948572,
-            "description": "Merab Dvalishvili",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3948572/merab-dvalishvili"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3948572/merab-dvalishvili"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 158156,
-          "type": "athlete",
-          "uid": "s:3301~a:4010976",
-          "guid": "29cb2c31-92b0-e697-4443-f5e6a48171d1",
-          "description": "Tom Aspinall",
-          "sportId": 3301,
-          "athleteId": 4010976,
-          "athlete": {
-            "id": 4010976,
-            "description": "Tom Aspinall",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4010976/tom-aspinall"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4010976/tom-aspinall"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 187160,
-          "type": "athlete",
-          "uid": "s:3301~a:4350812",
-          "guid": "7c7452e8-f7d0-bfa0-f6dd-61d531ad856e",
-          "description": "Ilia Topuria",
-          "sportId": 3301,
-          "athleteId": 4350812,
-          "athlete": {
-            "id": 4350812,
-            "description": "Ilia Topuria",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4350812/ilia-topuria"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4350812/ilia-topuria"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 100732,
-          "type": "athlete",
-          "uid": "s:3301~a:2560746",
-          "guid": "a6844ce1-f0cf-9105-d80f-c42cf722889c",
-          "description": "Alexandre Pantoja",
-          "sportId": 3301,
-          "athleteId": 2560746,
-          "athlete": {
-            "id": 2560746,
-            "description": "Alexandre Pantoja",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2560746/alexandre-pantoja"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2560746/alexandre-pantoja"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 112687,
-          "type": "athlete",
-          "uid": "s:3301~a:3022345",
-          "guid": "9eafa488-d359-4697-8978-d93ec761b4cf",
-          "description": "Justin Gaethje",
-          "sportId": 3301,
-          "athleteId": 3022345,
-          "athlete": {
-            "id": 3022345,
-            "description": "Justin Gaethje",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3022345/justin-gaethje"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3022345/justin-gaethje"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 155330,
-          "type": "athlete",
-          "uid": "s:3301~a:3949584",
-          "guid": "94b3fe95-8304-7f5e-7183-57daf49a5c0e",
-          "description": "Alexander Volkanovski",
-          "sportId": 3301,
-          "athleteId": 3949584,
-          "athlete": {
-            "id": 3949584,
-            "description": "Alexander Volkanovski",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3949584/alexander-volkanovski"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3949584/alexander-volkanovski"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 457927,
-          "type": "athlete",
-          "uid": "s:3301~a:4705658",
-          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
-          "description": "Alex Pereira",
-          "sportId": 3301,
-          "athleteId": 4705658,
-          "athlete": {
-            "id": 4705658,
-            "description": "Alex Pereira",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 383821,
-          "type": "athlete",
-          "uid": "s:3301~a:4426000",
-          "guid": "b2bfb778-01a5-a5f9-b95b-364ed305b363",
-          "description": "Ciryl Gane",
-          "sportId": 3301,
-          "athleteId": 4426000,
-          "athlete": {
-            "id": 4426000,
-            "description": "Ciryl Gane",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4426000/ciryl-gane"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4426000/ciryl-gane"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 100852,
-          "type": "athlete",
-          "uid": "s:3301~a:2554705",
-          "guid": "bb07b0c7-13d2-f930-7cf6-89bec33801d6",
-          "description": "Valentina Shevchenko",
-          "sportId": 3301,
-          "athleteId": 2554705,
-          "athlete": {
-            "id": 2554705,
-            "description": "Valentina Shevchenko",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2554705/valentina-shevchenko"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2554705/valentina-shevchenko"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 187153,
-          "type": "athlete",
-          "uid": "s:3301~a:4350762",
-          "guid": "77ae5224-14a4-578f-55d6-b0a9f230a6f1",
-          "description": "Zhang Weili",
-          "sportId": 3301,
-          "athleteId": 4350762,
-          "athlete": {
-            "id": 4350762,
-            "description": "Zhang Weili",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4350762/zhang-weili"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4350762/zhang-weili"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 65904,
-          "type": "athlete",
-          "uid": "s:3301~a:2354564",
-          "guid": "ca36ee87-fa3d-7591-353f-f6c30d6f453f",
-          "description": "Cris Cyborg",
-          "sportId": 3301,
-          "athleteId": 2354564,
-          "athlete": {
-            "id": 2354564,
-            "description": "Cris Cyborg",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2354564/cris-cyborg"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2354564/cris-cyborg"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 156581,
-          "type": "athlete",
-          "uid": "s:3301~a:4054605",
-          "guid": "f9ebf90d-301f-48f4-108a-d59c86afb8c0",
-          "description": "Natalia Silva",
-          "sportId": 3301,
-          "athleteId": 4054605,
-          "athlete": {
-            "id": 4054605,
-            "description": "Natalia Silva",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4054605/natalia-silva"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4054605/natalia-silva"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 419681,
-          "type": "athlete",
-          "uid": "s:3301~a:4608674",
-          "guid": "ceabbfe8-7f08-38b9-8032-f90574aed511",
-          "description": "Manon Fiorot",
-          "sportId": 3301,
-          "athleteId": 4608674,
-          "athlete": {
-            "id": 4608674,
-            "description": "Manon Fiorot",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4608674/manon-fiorot"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4608674/manon-fiorot"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 154002,
-          "type": "athlete",
-          "uid": "s:3301~a:4021217",
-          "guid": "ffdda17c-8726-1f0f-d0e1-e698aae4bac6",
-          "description": "Mackenzie Dern",
-          "sportId": 3301,
-          "athleteId": 4021217,
-          "athlete": {
-            "id": 4021217,
-            "description": "Mackenzie Dern",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4021217/mackenzie-dern"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4021217/mackenzie-dern"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 536211,
-          "type": "athlete",
-          "uid": "s:3301~a:5080570",
-          "guid": "46301684-bac5-3f8f-befb-4d75a2617298",
-          "description": "Dakota Ditcheva",
-          "sportId": 3301,
-          "athleteId": 5080570,
-          "athlete": {
-            "id": 5080570,
-            "description": "Dakota Ditcheva",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/5080570/dakota-ditcheva"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/5080570/dakota-ditcheva"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 153956,
-          "type": "athlete",
-          "uid": "s:3301~a:4020435",
-          "guid": "bae284cc-4c87-4593-1904-3a518c3be32b",
-          "description": "Tatiana Suarez",
-          "sportId": 3301,
-          "athleteId": 4020435,
-          "athlete": {
-            "id": 4020435,
-            "description": "Tatiana Suarez",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4020435/tatiana-suarez"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4020435/tatiana-suarez"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 129719,
-          "type": "athlete",
-          "uid": "s:3301~a:3136287",
-          "guid": "40516b4b-a4fa-931d-8b04-9fc290046218",
-          "description": "Alexa Grasso",
-          "sportId": 3301,
-          "athleteId": 3136287,
-          "athlete": {
-            "id": 3136287,
-            "description": "Alexa Grasso",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3136287/alexa-grasso"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3136287/alexa-grasso"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 116550,
-          "type": "topic",
-          "guid": "fe879255-6324-4784-385f-a1a18c22b5cc",
-          "description": "espnw",
-          "sportId": 0,
-          "topicId": 5
-        },
-        {
-          "id": 409226,
-          "type": "topic",
-          "guid": "89bfd037-10c0-2ae7-21ac-01778e7d545f",
-          "description": "list",
-          "sportId": 0,
-          "topicId": 783
-        },
-        {
-          "id": 180228,
-          "type": "athlete",
-          "uid": "s:3301~a:4289516",
-          "guid": "bc7350a2-cec6-06a8-b9bc-8149b25701d3",
-          "description": "Virna Jandiroba",
-          "sportId": 3301,
-          "athleteId": 4289516,
-          "athlete": {
-            "id": 4289516,
-            "description": "Virna Jandiroba",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4289516/virna-jandiroba"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4289516/virna-jandiroba"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/24067525"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=24067525"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=24067525"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/24067525/mma-pound-rankings-kayla-harrison-returns-top"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Kayla Harrison y Amanda Nunes recuperan papeles protagónicos en el top 10 femenino de P4P",
-      "descriptionEs": "¿A quién reemplazan Kayla Harrison y Amanda Nunes en el top 10 femenino de P4P de ESPN?",
-      "headlinePt": "Kayla Harrison e Amanda Nunes recuperam papéis de liderança no top 10 feminino do P4P",
-      "descriptionPt": "Quem Kayla Harrison e Amanda Nunes substituem no top 10 feminino P4P da ESPN?"
-    },
-    {
-      "id": 50511188,
-      "nowId": "1-50511188",
-      "contentKey": "50511188-1-5-1",
-      "dataSourceIdentifier": "3d492176b7229",
-      "type": "HeadlineNews",
-      "headline": "Abu Dhabi court reduces sentences for 8 in Nurmagomedov-Dvalishvili brawl",
-      "description": "An Abu Dhabi court has reduced the sentences of eight defendants, including six members of Team Nurmagomedov, for their part in last week's wild hotel brawl in the UAE's capital city.",
-      "lastModified": "2026-11-18T12:19:04Z",
-      "published": "2026-11-18T12:19:04Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "42a7fee50744c",
-          "id": 49488361,
-          "type": "header",
-          "name": "Usman Nurmagomedov [1296x729]",
-          "caption": "Usman Nurmagomedov defends his title against Archie Colgan on Friday.",
-          "alt": "Usman Nurmagomedov",
-          "credit": "ALI HAIDER/EPA/Shutterstock",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/0730/r1695561_2_1296x729_16-9.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 409224,
-          "type": "topic",
-          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-          "description": "news",
-          "sportId": 0,
-          "topicId": 781
-        },
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 464952,
-          "type": "athlete",
-          "uid": "s:3301~a:4726566",
-          "guid": "1d040778-910b-388f-a2a8-d0d9d04f9dd3",
-          "description": "Usman Nurmagomedov",
-          "sportId": 3301,
-          "athleteId": 4726566,
-          "athlete": {
-            "id": 4726566,
-            "description": "Usman Nurmagomedov",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4726566/usman-nurmagomedov"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4726566/usman-nurmagomedov"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 144553,
-          "type": "athlete",
-          "uid": "s:3301~a:3948572",
-          "guid": "05bc6f17-ca50-6e23-a424-39d4efdc6187",
-          "description": "Merab Dvalishvili",
-          "sportId": 3301,
-          "athleteId": 3948572,
-          "athlete": {
-            "id": 3948572,
-            "description": "Merab Dvalishvili",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3948572/merab-dvalishvili"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3948572/merab-dvalishvili"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 568810,
-          "type": "league",
-          "guid": "800683ea-c8f0-3a9d-9c8e-5abc2b96ff17",
-          "description": "Pro Wrestling",
-          "sportId": 21098,
-          "leagueId": 21098,
-          "league": {
-            "id": 21098,
-            "description": "Pro Wrestling",
-            "links": {
-              "mobile": {},
-              "web": {}
-            }
-          }
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50511188"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50511188"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50511188"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50511188/eight-nurmagomedov-dvalishvili-brawl-get-reduced-sentences"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Tribunal de Abu Dabi reduce sentencias para ocho personas en la pelea entre Nurmagomedov y Dvalishvili",
-      "descriptionEs": "Un tribunal de Abu Dhabi ha reducido las sentencias de ocho acusados, incluidos seis miembros del Equipo Nurmagomedov, por su participación en la salvaje pelea de hotel de la semana pasada en la capital de los Emiratos Árabes Unidos.",
-      "headlinePt": "Tribunal de Abu Dhabi reduz sentenças para 8 pessoas na briga Nurmagomedov-Dvalishvili",
-      "descriptionPt": "Um tribunal de Abu Dhabi reduziu as sentenças de oito réus, incluindo seis membros da Equipe Nurmagomedov, por sua participação na violenta briga de um hotel na semana passada na capital dos Emirados Árabes Unidos."
     }
   ]
 }
