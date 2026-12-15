@@ -7,7 +7,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -626,7 +626,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -658,7 +658,7 @@
         ],
         "fighterA": {
           "fighterId": "joshua-van",
-          "americanOdds": -122,
+          "americanOdds": -135,
           "koOdds": 270,
           "subOdds": 900,
           "decOdds": 165,
@@ -685,7 +685,7 @@
         },
         "fighterB": {
           "fighterId": "manel-kape",
-          "americanOdds": 102,
+          "americanOdds": 114,
           "koOdds": 230,
           "subOdds": 1100,
           "decOdds": 340,
@@ -1063,7 +1063,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1245,7 +1245,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",
@@ -1342,7 +1342,7 @@
     "shortTabEn": "Feb 20 • Orlando 337",
     "dateIso": "2027-02-20",
     "venue": "Kia Center, Orlando, USA",
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-15",
     "bouts": [
       {
         "id": "sean-strickland-vs-nassourdine-imavov",

@@ -1,6 +1,410 @@
 {
-  "savedAt": "2026-12-14T02:31:33.081Z",
+  "savedAt": "2026-12-15T08:43:18.465Z",
   "articles": [
+    {
+      "id": 50784413,
+      "nowId": "1-50784413",
+      "contentKey": "50784413-1-6-1",
+      "dataSourceIdentifier": "337836f85c5db",
+      "type": "Story",
+      "headline": "UFC announces Road to UFC, Fight Night for IG Arena, Nagoya, in March 2027",
+      "description": "The UFC is returning to Japan for the first time since 2017, with a Fight Night event in Nagoya in March 2027.",
+      "lastModified": "2026-12-15T00:36:05Z",
+      "published": "2026-12-15T00:36:05Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "7dccde21389f3",
+          "id": 50784292,
+          "type": "header",
+          "name": "Road to UFC [1296x729]",
+          "caption": "UFC is returning to Japan for the first time in 10 years, with a Fight Night card and a new Road to UFC format modeled on Dana White's Contender Series.",
+          "credit": "Chris Unger/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1215/r1760112_1296x729_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701887,
+          "type": "contributor",
+          "guid": "3139123a-2bc7-3127-b40d-448cdb859378",
+          "description": "ESPN Staff Profile",
+          "slug": "espn-staff-profile",
+          "contributor": {
+            "id": 2462,
+            "description": "ESPN Staff Profile"
+          }
+        }
+      ],
+      "byline": "ESPN Staff",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50784413"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50784413"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50784413"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/ufc/story/_/id/50784413/ufc-returning-japan"
+        }
+      },
+      "premium": false,
+      "headlineEs": "UFC anuncia Road to UFC, Fight Night para IG Arena, Nagoya, en marzo de 2027",
+      "descriptionEs": "UFC regresa a Japón por primera vez desde 2017, con un evento Fight Night en Nagoya en marzo de 2027.",
+      "headlinePt": "UFC anuncia Road to UFC, Fight Night para IG Arena, Nagoya, em março de 2027",
+      "descriptionPt": "O UFC retorna ao Japão pela primeira vez desde 2017, com um evento Fight Night em Nagoya, em março de 2027."
+    },
+    {
+      "id": 50775106,
+      "nowId": "1-50775106",
+      "contentKey": "50775106-1-6-1",
+      "dataSourceIdentifier": "31aa456b0b401",
+      "type": "Story",
+      "headline": "Diego Lopes is ready for another former champion after UFC 335",
+      "description": "Diego Lopes and Alex Pereira could be in line for even bigger fights following UFC 335.",
+      "lastModified": "2026-12-14T17:21:30Z",
+      "published": "2026-12-14T17:21:30Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "6a682c04cb7b6",
+          "id": 50774912,
+          "type": "header",
+          "name": "Diego Lopes [1296x729]",
+          "caption": "Diego Lopes knocked out Charles Oliveira in his lightweight debut to claim the UFC's BMF title.",
+          "credit": "Chris Unger/Zuffa LLC via Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1213/r1759668_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "4d28361e938e6",
+          "id": 50774724,
+          "type": "header",
+          "name": "Alex Pereira [1296x729]",
+          "caption": "Alex Pereira, right, earned his first win in the UFC's heavyweight division at UFC 335.",
+          "credit": "Ed Mulholland/Zuffa LLC via Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1213/r1759666_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "2eec20e0ecd2f",
+          "id": 50774689,
+          "type": "header",
+          "name": "Ethan Ewing [1296x729]",
+          "caption": "Ethyn Ewing, left, beat Kyler Phillips by unanimous decision at UFC 335 on Saturday night.",
+          "credit": "Ian Maule/Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1213/r1759659_1296x729_16-9.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Diego Lopes lands big kicks and heavy punches on way to BMF title",
+          "caption": "Diego Lopes lands big kicks and heavy punches on way to BMF title",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/ss_20261213_011123906_3788634/ss_20261213_011123906_3788634.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 499113,
+          "type": "athlete",
+          "uid": "s:3301~a:4881999",
+          "guid": "640bd3e0-67af-3f11-8fbf-7859fd260f91",
+          "description": "Diego Lopes",
+          "sportId": 3301,
+          "athleteId": 4881999,
+          "athlete": {
+            "id": 4881999,
+            "description": "Diego Lopes",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 457927,
+          "type": "athlete",
+          "uid": "s:3301~a:4705658",
+          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
+          "description": "Alex Pereira",
+          "sportId": 3301,
+          "athleteId": 4705658,
+          "athlete": {
+            "id": 4705658,
+            "description": "Alex Pereira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 92150,
+          "type": "athlete",
+          "uid": "s:3301~a:2504169",
+          "guid": "8989cfe6-e393-a834-a54b-9de5d5a26e44",
+          "description": "Charles Oliveira",
+          "sportId": 3301,
+          "athleteId": 2504169,
+          "athlete": {
+            "id": 2504169,
+            "description": "Charles Oliveira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 114583,
+          "type": "athlete",
+          "uid": "s:3301~a:3027545",
+          "guid": "93333e10-e801-8cc0-ed34-4c5ea13233e3",
+          "description": "Brandon Moreno",
+          "sportId": 3301,
+          "athleteId": 3027545,
+          "athlete": {
+            "id": 3027545,
+            "description": "Brandon Moreno",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3027545/brandon-moreno"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3027545/brandon-moreno"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 715840,
+          "type": "athlete",
+          "uid": "s:3301~a:5292022",
+          "guid": "2534d618-7a1f-313c-83ff-6771a46a9769",
+          "description": "Damian Pinas",
+          "sportId": 3301,
+          "athleteId": 5292022,
+          "athlete": {
+            "id": 5292022,
+            "description": "Damian Pinas",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/5292022/damian-pinas"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/5292022/damian-pinas"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 521774,
+          "type": "athlete",
+          "uid": "s:3301~a:4917037",
+          "guid": "21c7b692-64af-3820-8ed0-055f4f48d434",
+          "description": "Ethyn Ewing",
+          "sportId": 3301,
+          "athleteId": 4917037,
+          "athlete": {
+            "id": 4917037,
+            "description": "Ethyn Ewing",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4917037/ethyn-ewing"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4917037/ethyn-ewing"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50775106"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50775106"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50775106"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50775106/ufc-335-next-lopes-ready-another-former-champion"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Diego Lopes está listo para otro ex campeón después de UFC 335",
+      "descriptionEs": "Diego Lopes y Alex Pereira podrían estar en la fila para peleas aún más importantes después de UFC 335.",
+      "headlinePt": "Diego Lopes está pronto para mais um ex-campeão após o UFC 335",
+      "descriptionPt": "Diego Lopes e Alex Pereira podem estar na fila para lutas ainda maiores após o UFC 335."
+    },
     {
       "id": 50776311,
       "nowId": "1-50776311",
@@ -2557,331 +2961,6 @@
       "descriptionEs": "Charles Oliveira y Diego Lopes pueden agradecer a Nate Diaz por la oportunidad de agregar BMF a sus legados de UFC.",
       "headlinePt": "A história de origem não contada do título BMF, contada pelo homem que o criou",
       "descriptionPt": "Charles Oliveira e Diego Lopes podem agradecer a Nate Diaz pela chance de adicionar BMF ao seu legado no UFC."
-    },
-    {
-      "id": 50669517,
-      "nowId": "1-50669517",
-      "contentKey": "50669517-1-5-1",
-      "dataSourceIdentifier": "bd62cf7efe675",
-      "type": "HeadlineNews",
-      "headline": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
-      "description": "Ian Machado Garry said he would like he odds at beating Islam Makhachev in future fights after coming up just short back in August.",
-      "lastModified": "2026-12-03T01:12:35Z",
-      "published": "2026-12-03T01:12:35Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "c50e87fe757f2",
-          "id": 49169407,
-          "type": "header",
-          "name": "Ian Machado Garry [600x400]",
-          "credit": "Josh Hedges/Zuffa LLC",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2026/0624/r1679040_600x400_3-2.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 409224,
-          "type": "topic",
-          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-          "description": "news",
-          "sportId": 0,
-          "topicId": 781
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 465385,
-          "type": "athlete",
-          "uid": "s:3301~a:4738092",
-          "guid": "60b279d6-4954-3763-8848-6bc026095b10",
-          "description": "Ian Machado Garry",
-          "sportId": 3301,
-          "athleteId": 4738092,
-          "athlete": {
-            "id": 4738092,
-            "description": "Ian Machado Garry",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4738092/ian-machado-garry"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4738092/ian-machado-garry"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 135934,
-          "type": "athlete",
-          "uid": "s:3301~a:3332412",
-          "guid": "0307627d-bc0e-007f-26b4-11aa3895374d",
-          "description": "Islam Makhachev",
-          "sportId": 3301,
-          "athleteId": 3332412,
-          "athlete": {
-            "id": 3332412,
-            "description": "Islam Makhachev",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50669517"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50669517"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50669517"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Ian Machado Garry confía en poder vencer a Islam Makhachev en futuros combates",
-      "descriptionEs": "Ian Machado Garry dijo que le gustaría tener probabilidades de vencer a Islam Makhachev en futuras peleas después de quedarse corto en agosto.",
-      "headlinePt": "Ian Machado Garry confiante de que pode vencer Islam Makhachev em lutas futuras",
-      "descriptionPt": "Ian Machado Garry disse que gostaria de ter chances de derrotar Islam Makhachev em lutas futuras, depois de ter vencido em agosto."
-    },
-    {
-      "id": 50654134,
-      "nowId": "1-50654134",
-      "contentKey": "50654134-1-5-1",
-      "dataSourceIdentifier": "7fa7331bb0de0",
-      "type": "HeadlineNews",
-      "headline": "MMA legend Mirko 'Cro Cop' Filipovic, 52, books Feb. 6 comeback fight",
-      "description": "Mirko \"Cro Cop\" Filipovic, who suffered a stroke after his last bout in 2019 and retired, is set to make a comeback at the age of 52 with a February fight in Munich.",
-      "lastModified": "2026-12-01T16:08:44Z",
-      "published": "2026-12-01T16:08:44Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "deb39bd763c07",
-          "id": 25465575,
-          "type": "header",
-          "name": "Filipovic_Mirko 150121 [600x400] - Copy",
-          "alt": "Mirko FIlipovic",
-          "credit": "Ed Mulholland",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2015/0121/mma_if_filipovic_jv_600x400.jpg"
-        },
-        {
-          "dataSourceIdentifier": "51a982eab87b5",
-          "id": 26113411,
-          "type": "header",
-          "name": "Mirko Cro Cop [600x400]",
-          "caption": "Mirko Cro Cop, right, announced his retirement from mixed martial arts in 2019 after suffering a stroke in the wake of his win over Roy Nelson at Bellator 216.",
-          "credit": "Jason Potterton/ESPN",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2019/0301/r508596_600x400_3-2.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 409224,
-          "type": "topic",
-          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-          "description": "news",
-          "sportId": 0,
-          "topicId": 781
-        },
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 65116,
-          "type": "athlete",
-          "uid": "s:3301~a:2335875",
-          "guid": "27141d74-5135-0419-a307-4c5d0711ee10",
-          "description": "Mirko Filipovic",
-          "sportId": 3301,
-          "athleteId": 2335875,
-          "athlete": {
-            "id": 2335875,
-            "description": "Mirko Filipovic",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2335875/mirko-filipovic"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2335875/mirko-filipovic"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 181758,
-          "type": "athlete",
-          "uid": "s:3301~a:4309467",
-          "guid": "b003c653-ec35-d03f-6537-ba9cb9288464",
-          "description": "Hatef Moeil",
-          "sportId": 3301,
-          "athleteId": 4309467,
-          "athlete": {
-            "id": 4309467,
-            "description": "Hatef Moeil",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4309467/hatef-moeil"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4309467/hatef-moeil"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50654134"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50654134"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50654134"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50654134/mma-legend-mirko-cro-cop-filipovic-unretiring-52"
-        }
-      },
-      "premium": false,
-      "headlineEs": "La leyenda de las MMA Mirko 'Cro Cop' Filipovic, de 52 años, reserva una pelea de regreso para el 6 de febrero",
-      "descriptionEs": "Mirko \"Cro Cop\" Filipovic, quien sufrió un derrame cerebral después de su última pelea en 2019 y se retiró, regresará a la edad de 52 años con una pelea en febrero en Munich.",
-      "headlinePt": "Lenda do MMA Mirko 'Cro Cop' Filipovic, 52, marca luta de retorno em 6 de fevereiro",
-      "descriptionPt": "Mirko “Cro Cop” Filipovic, que sofreu um derrame após sua última luta em 2019 e se aposentou, deve retornar aos 52 anos com uma luta em fevereiro, em Munique."
     }
   ]
 }
