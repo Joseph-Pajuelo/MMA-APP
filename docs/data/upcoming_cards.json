@@ -7,7 +7,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -39,7 +39,7 @@
         ],
         "fighterA": {
           "fighterId": "yair-rodriguez",
-          "americanOdds": -150,
+          "americanOdds": -105,
           "koOdds": 210,
           "subOdds": 850,
           "decOdds": 260,
@@ -66,7 +66,7 @@
         },
         "fighterB": {
           "fighterId": "steve-garcia",
-          "americanOdds": 125,
+          "americanOdds": -115,
           "koOdds": 210,
           "subOdds": 1400,
           "decOdds": 480,
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -626,7 +626,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -1063,7 +1063,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1245,7 +1245,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",
@@ -1331,6 +1331,91 @@
         },
         "tacticalAngleEs": "Cuota en vivo: Joe Pyfer (+381) vs Bo Nickal (-495). Con línea O/U en 3.5 rounds, el ritmo de golpeo y los intentos de derribo marcarán el valor en vivo.",
         "tacticalAngleEn": "Live line: Joe Pyfer (+381) vs Bo Nickal (-495). With the total set at 3.5 rounds, pace and takedown defense will dictate the edge."
+      },
+      {
+        "id": "wang-cong-vs-manon-fiorot",
+        "slotEs": "CO-MAIN EVENT • 3 ROUNDS",
+        "slotEn": "CO-MAIN EVENT • 3 ROUNDS",
+        "division": "Women's Flyweight",
+        "weightLb": "125 lb",
+        "rounds": 3,
+        "isMainEvent": false,
+        "isTitleOrSpecialEs": "Choque en Women's Flyweight",
+        "isTitleOrSpecialEn": "Women's Flyweight Clash",
+        "overUnderRounds": 2.5,
+        "overOdds": -115,
+        "underOdds": -110,
+        "styleMatchupTitleEs": "Striker vs. Striker",
+        "styleMatchupTitleEn": "Striker vs. Striker",
+        "styleAdvantageFighterId": "wang-cong",
+        "styleAdvantageReasonEs": "Wang Cong llega con ventaja estadística en ritmo (6.08 SLpM) y defensa de derribo (79%) frente a Manon Fiorot.",
+        "styleAdvantageReasonEn": "Wang Cong brings stronger statistical output (6.08 SLpM) and 79% takedown defense into this matchup against Manon Fiorot.",
+        "keyFactorsEs": [
+          "Volumen de golpeo: Wang Cong (6.08 SLpM) vs Manon Fiorot (4.61 SLpM).",
+          "Lucha y defensa: 79% vs 62% de defensa de derribos.",
+          "Envergadura: 166 cm frente a 165 cm en 3 asaltos."
+        ],
+        "keyFactorsEn": [
+          "Striking volume: Wang Cong (6.08 SLpM) vs Manon Fiorot (4.61 SLpM).",
+          "Grappling defense: 79% vs 62% takedown defense.",
+          "Reach battle: 166 cm vs 165 cm scheduled for 3 rounds."
+        ],
+        "fighterA": {
+          "fighterId": "wang-cong",
+          "americanOdds": -205,
+          "koOdds": 644,
+          "subOdds": 644,
+          "decOdds": 148,
+          "slpm": 6.08,
+          "strAccPct": 56,
+          "sapm": 3.15,
+          "strDefPct": 57,
+          "tdAvg": 0.46,
+          "tdDefPct": 79,
+          "avgFightTime": "12:14",
+          "campPrepEs": "Campamento en UFC PI Shanghai enfocado en Striker.",
+          "campPrepEn": "Training camp at UFC PI Shanghai sharpening Striker.",
+          "layoffEs": "Activo en la cartelera actual • Récord 10-2",
+          "layoffEn": "Active roster contender • Record 10-2",
+          "lastFightEs": "Récord profesional 10-2 (2 KO, 2 SUB, 6 DEC).",
+          "lastFightEn": "Pro record 10-2 (2 KO, 2 SUB, 6 DEC).",
+          "lastFive": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "fighterB": {
+          "fighterId": "manon-fiorot",
+          "americanOdds": 172,
+          "koOdds": 446,
+          "subOdds": 2400,
+          "decOdds": 536,
+          "slpm": 4.61,
+          "strAccPct": 53,
+          "sapm": 3.26,
+          "strDefPct": 50,
+          "tdAvg": 1.29,
+          "tdDefPct": 62,
+          "avgFightTime": "12:29",
+          "campPrepEs": "Campamento completo de Striker con énfasis táctico en 3/5 rounds.",
+          "campPrepEn": "Full Striker fight camp tuned for distance and pace control.",
+          "layoffEs": "Activo en la cartelera actual • Récord 13-3",
+          "layoffEn": "Active roster contender • Record 13-3",
+          "lastFightEs": "Récord profesional 13-3 (7 KO, 0 SUB, 6 DEC).",
+          "lastFightEn": "Pro record 13-3 (7 KO, 0 SUB, 6 DEC).",
+          "lastFive": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "tacticalAngleEs": "Cuota en vivo: Wang Cong (-205) vs Manon Fiorot (+172). Con línea O/U en 2.5 rounds, el ritmo de golpeo y los intentos de derribo marcarán el valor en vivo.",
+        "tacticalAngleEn": "Live line: Wang Cong (-205) vs Manon Fiorot (+172). With the total set at 2.5 rounds, pace and takedown defense will dictate the edge."
       }
     ]
   },
@@ -1342,7 +1427,7 @@
     "shortTabEn": "Feb 20 • Orlando 337",
     "dateIso": "2027-02-20",
     "venue": "Kia Center, Orlando, USA",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "bouts": [
       {
         "id": "sean-strickland-vs-nassourdine-imavov",
@@ -1374,7 +1459,7 @@
         ],
         "fighterA": {
           "fighterId": "sean-strickland",
-          "americanOdds": -130,
+          "americanOdds": -135,
           "koOdds": 357,
           "subOdds": 1271,
           "decOdds": 266,
@@ -1401,7 +1486,7 @@
         },
         "fighterB": {
           "fighterId": "nassourdine-imavov",
-          "americanOdds": 110,
+          "americanOdds": 114,
           "koOdds": 410,
           "subOdds": 793,
           "decOdds": 495,
