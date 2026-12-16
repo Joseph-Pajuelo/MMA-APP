@@ -1,6 +1,558 @@
 {
-  "savedAt": "2026-12-16T05:03:42.517Z",
+  "savedAt": "2026-12-16T20:19:38.818Z",
   "articles": [
+    {
+      "id": 50799271,
+      "nowId": "1-50799271",
+      "contentKey": "50799271-1-5-1",
+      "dataSourceIdentifier": "413ca52d28695",
+      "type": "HeadlineNews",
+      "headline": "UFC confirms return of London event at O2 Arena for 2027",
+      "description": "The UFC has confirmed that its London event will return in March 2027 at The O2 Arena.",
+      "lastModified": "2026-12-16T15:32:10Z",
+      "published": "2026-12-16T15:32:10Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "55dfeb6f4fc54",
+          "id": 50799376,
+          "type": "header",
+          "name": "A general view of the Octagon prior to the UFC Fight Night [1296x729]",
+          "alt": "A general view of the Octagon prior to the UFC Fight Night",
+          "credit": "Chris Unger/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1216/r1760716_1296x729_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 135577,
+          "type": "topic",
+          "guid": "c53799fe-68b6-072b-ff35-f505b7dc9602",
+          "description": "news - uk mma",
+          "sportId": 0,
+          "topicId": 169
+        },
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "byline": "ESPN News Services",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50799271"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50799271"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/wireless/story?storyId=50799271"
+        },
+        "web": {
+          "href": "https://www.espn.com/ufc/story/_/id/50799271/ufc-london-mma-2027"
+        }
+      },
+      "premium": false,
+      "headlineEs": "UFC confirma el regreso del evento de Londres en el O2 Arena para 2027",
+      "descriptionEs": "UFC ha confirmado que su evento de Londres regresará en marzo de 2027 en The O2 Arena.",
+      "headlinePt": "UFC confirma retorno do evento de Londres na O2 Arena para 2027",
+      "descriptionPt": "O UFC confirmou que seu evento em Londres retornará em março de 2027 na The O2 Arena."
+    },
+    {
+      "id": 21807736,
+      "nowId": "1-21807736",
+      "contentKey": "21807736-1-33-1",
+      "dataSourceIdentifier": "54816be27790f",
+      "type": "Columnist",
+      "headline": "Diego Lopes storms into lightweight divisional rankings with KO win",
+      "description": "Here's a look at every weight class to determine the best of the best in UFC, PFL and beyond.",
+      "lastModified": "2026-12-16T17:49:19Z",
+      "published": "2026-12-16T17:49:19Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "94dc15f919069",
+          "id": 50790637,
+          "type": "header",
+          "name": "Diego Lopes [1296x729]",
+          "caption": "Diego Lopes beat Charles Oliveira by first-round knockout in the UFC 335 main event to earn a spot in ESPN's lightweight rankings.",
+          "credit": "Chris Unger/Zuffa LLC via Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1215/r1760378_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "6c7e419ba7bf3",
+          "id": 50716778,
+          "type": "header",
+          "name": "Ian Machado Garry [608x342]",
+          "caption": "Ian Machado Garry remains near the top of the welterweight rankings after Saturday's TKO win over Yaroslav Amosov.",
+          "credit": "Ed Mulholland/Zuffa LLC",
+          "height": 342,
+          "width": 608,
+          "url": "https://a.espncdn.com/photo/2026/1207/r1757002_608x342_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 379213,
+          "type": "league",
+          "uid": "s:3301~l:3347",
+          "guid": "1920b7fe-174b-43b7-8640-af9afcc5c255",
+          "description": "Professional Fighters League",
+          "sportId": 3347,
+          "leagueId": 3347,
+          "league": {
+            "id": 3347,
+            "description": "Professional Fighters League",
+            "abbreviation": "PFL",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/pfl/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/pfl/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 409226,
+          "type": "topic",
+          "guid": "89bfd037-10c0-2ae7-21ac-01778e7d545f",
+          "description": "list",
+          "sportId": 0,
+          "topicId": 783
+        },
+        {
+          "id": 135684,
+          "type": "athlete",
+          "uid": "s:3301~a:3166126",
+          "guid": "b6970100-a5e4-e088-b1fc-592aac0ce23b",
+          "description": "Dricus Du Plessis",
+          "sportId": 3301,
+          "athleteId": 3166126,
+          "athlete": {
+            "id": 3166126,
+            "description": "Dricus Du Plessis",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3166126/dricus-du-plessis"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3166126/dricus-du-plessis"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 135934,
+          "type": "athlete",
+          "uid": "s:3301~a:3332412",
+          "guid": "0307627d-bc0e-007f-26b4-11aa3895374d",
+          "description": "Islam Makhachev",
+          "sportId": 3301,
+          "athleteId": 3332412,
+          "athlete": {
+            "id": 3332412,
+            "description": "Islam Makhachev",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 187160,
+          "type": "athlete",
+          "uid": "s:3301~a:4350812",
+          "guid": "7c7452e8-f7d0-bfa0-f6dd-61d531ad856e",
+          "description": "Ilia Topuria",
+          "sportId": 3301,
+          "athleteId": 4350812,
+          "athlete": {
+            "id": 4350812,
+            "description": "Ilia Topuria",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4350812/ilia-topuria"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4350812/ilia-topuria"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 187153,
+          "type": "athlete",
+          "uid": "s:3301~a:4350762",
+          "guid": "77ae5224-14a4-578f-55d6-b0a9f230a6f1",
+          "description": "Zhang Weili",
+          "sportId": 3301,
+          "athleteId": 4350762,
+          "athlete": {
+            "id": 4350762,
+            "description": "Zhang Weili",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4350762/zhang-weili"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4350762/zhang-weili"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 470706,
+          "type": "athlete",
+          "uid": "s:3301~a:4828707",
+          "guid": "7e04ba85-1fc7-38b6-9730-99505c788676",
+          "description": "Jack Della Maddalena",
+          "sportId": 3301,
+          "athleteId": 4828707,
+          "athlete": {
+            "id": 4828707,
+            "description": "Jack Della Maddalena",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4828707/jack-della-maddalena"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4828707/jack-della-maddalena"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 100852,
+          "type": "athlete",
+          "uid": "s:3301~a:2554705",
+          "guid": "bb07b0c7-13d2-f930-7cf6-89bec33801d6",
+          "description": "Valentina Shevchenko",
+          "sportId": 3301,
+          "athleteId": 2554705,
+          "athlete": {
+            "id": 2554705,
+            "description": "Valentina Shevchenko",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2554705/valentina-shevchenko"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2554705/valentina-shevchenko"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 158156,
+          "type": "athlete",
+          "uid": "s:3301~a:4010976",
+          "guid": "29cb2c31-92b0-e697-4443-f5e6a48171d1",
+          "description": "Tom Aspinall",
+          "sportId": 3301,
+          "athleteId": 4010976,
+          "athlete": {
+            "id": 4010976,
+            "description": "Tom Aspinall",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4010976/tom-aspinall"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4010976/tom-aspinall"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 144553,
+          "type": "athlete",
+          "uid": "s:3301~a:3948572",
+          "guid": "05bc6f17-ca50-6e23-a424-39d4efdc6187",
+          "description": "Merab Dvalishvili",
+          "sportId": 3301,
+          "athleteId": 3948572,
+          "athlete": {
+            "id": 3948572,
+            "description": "Merab Dvalishvili",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3948572/merab-dvalishvili"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3948572/merab-dvalishvili"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 184423,
+          "type": "athlete",
+          "uid": "s:3301~a:4332765",
+          "guid": "5b3a79bb-df46-1b51-6876-c8bd3c0cfdf1",
+          "description": "Kayla Harrison",
+          "sportId": 3301,
+          "athleteId": 4332765,
+          "athlete": {
+            "id": 4332765,
+            "description": "Kayla Harrison",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 457927,
+          "type": "athlete",
+          "uid": "s:3301~a:4705658",
+          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
+          "description": "Alex Pereira",
+          "sportId": 3301,
+          "athleteId": 4705658,
+          "athlete": {
+            "id": 4705658,
+            "description": "Alex Pereira",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 584707,
+          "type": "athlete",
+          "uid": "s:3301~a:5120301",
+          "guid": "a04722cf-f3ca-33b5-ba39-7ea64211de1e",
+          "description": "Joshua Van",
+          "sportId": 3301,
+          "athleteId": 5120301,
+          "athlete": {
+            "id": 5120301,
+            "description": "Joshua Van",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/5120301/joshua-van"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/5120301/joshua-van"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/21807736"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=21807736"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=21807736"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-weight-class",
+          "short": {
+            "href": "https://es.pn/2pHyz4Q"
+          }
+        }
+      },
+      "premium": false,
+      "headlineEs": "Diego Lopes irrumpe en el ranking divisional de peso ligero con victoria por KO",
+      "descriptionEs": "A continuación presentamos un vistazo a cada categoría de peso para determinar lo mejor de lo mejor en UFC, PFL y más allá.",
+      "headlinePt": "Diego Lopes invade o ranking da divisão leve com vitória por nocaute",
+      "descriptionPt": "Aqui está uma olhada em cada categoria de peso para determinar o melhor dos melhores no UFC, PFL e além."
+    },
     {
       "id": 50784413,
       "nowId": "1-50784413",
@@ -571,7 +1123,7 @@
       },
       "premium": false,
       "headlineEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en la RAF",
-      "descriptionEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en un combate de la RAF cuando debute contra Cain Velasquez en febrero.",
+      "descriptionEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en un combate de la RAF cuando debute contra Cain Velásquez en febrero.",
       "headlinePt": "Ciryl Gane se tornará o primeiro campeão ativo do UFC a competir na RAF",
       "descriptionPt": "Ciryl Gane se tornará o primeiro campeão ativo do UFC a competir em uma luta da RAF quando estrear contra Cain Velasquez em fevereiro."
     },
@@ -2378,589 +2930,6 @@
       "descriptionEs": "Dana White dice que llamó al ex presidente Barack Obama para disculparse después de que el luchador de UFC Josh Hokit insultara a la ex primera dama Michelle Obama.",
       "headlinePt": "Dana White, do UFC, diz que pediu desculpas aos Obama pelo insulto a Josh Hokit",
       "descriptionPt": "Dana White diz que ligou para o ex-presidente Barack Obama para se desculpar depois que o lutador do UFC Josh Hokit insultou a ex-primeira-dama Michelle Obama."
-    },
-    {
-      "id": 21807736,
-      "nowId": "1-21807736",
-      "contentKey": "21807736-1-33-1",
-      "dataSourceIdentifier": "54816be27790f",
-      "type": "Columnist",
-      "headline": "Ian Machado Garry secures his position in welterweight rankings",
-      "description": "Here's a look at every weight class to determine the best of the best in UFC, PFL and beyond.",
-      "lastModified": "2026-12-08T13:45:37Z",
-      "published": "2026-12-08T13:45:37Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "6c7e419ba7bf3",
-          "id": 50716778,
-          "type": "header",
-          "name": "Ian Machado Garry [608x342]",
-          "caption": "Ian Machado Garry remains near the top of the welterweight rankings after Saturday's TKO win over Yaroslav Amosov.",
-          "credit": "Ed Mulholland/Zuffa LLC",
-          "height": 342,
-          "width": 608,
-          "url": "https://a.espncdn.com/photo/2026/1207/r1757002_608x342_16-9.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 379213,
-          "type": "league",
-          "uid": "s:3301~l:3347",
-          "guid": "1920b7fe-174b-43b7-8640-af9afcc5c255",
-          "description": "Professional Fighters League",
-          "sportId": 3347,
-          "leagueId": 3347,
-          "league": {
-            "id": 3347,
-            "description": "Professional Fighters League",
-            "abbreviation": "PFL",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/pfl/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/pfl/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 409226,
-          "type": "topic",
-          "guid": "89bfd037-10c0-2ae7-21ac-01778e7d545f",
-          "description": "list",
-          "sportId": 0,
-          "topicId": 783
-        },
-        {
-          "id": 135684,
-          "type": "athlete",
-          "uid": "s:3301~a:3166126",
-          "guid": "b6970100-a5e4-e088-b1fc-592aac0ce23b",
-          "description": "Dricus Du Plessis",
-          "sportId": 3301,
-          "athleteId": 3166126,
-          "athlete": {
-            "id": 3166126,
-            "description": "Dricus Du Plessis",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3166126/dricus-du-plessis"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3166126/dricus-du-plessis"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 135934,
-          "type": "athlete",
-          "uid": "s:3301~a:3332412",
-          "guid": "0307627d-bc0e-007f-26b4-11aa3895374d",
-          "description": "Islam Makhachev",
-          "sportId": 3301,
-          "athleteId": 3332412,
-          "athlete": {
-            "id": 3332412,
-            "description": "Islam Makhachev",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 187160,
-          "type": "athlete",
-          "uid": "s:3301~a:4350812",
-          "guid": "7c7452e8-f7d0-bfa0-f6dd-61d531ad856e",
-          "description": "Ilia Topuria",
-          "sportId": 3301,
-          "athleteId": 4350812,
-          "athlete": {
-            "id": 4350812,
-            "description": "Ilia Topuria",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4350812/ilia-topuria"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4350812/ilia-topuria"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 187153,
-          "type": "athlete",
-          "uid": "s:3301~a:4350762",
-          "guid": "77ae5224-14a4-578f-55d6-b0a9f230a6f1",
-          "description": "Zhang Weili",
-          "sportId": 3301,
-          "athleteId": 4350762,
-          "athlete": {
-            "id": 4350762,
-            "description": "Zhang Weili",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4350762/zhang-weili"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4350762/zhang-weili"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 470706,
-          "type": "athlete",
-          "uid": "s:3301~a:4828707",
-          "guid": "7e04ba85-1fc7-38b6-9730-99505c788676",
-          "description": "Jack Della Maddalena",
-          "sportId": 3301,
-          "athleteId": 4828707,
-          "athlete": {
-            "id": 4828707,
-            "description": "Jack Della Maddalena",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4828707/jack-della-maddalena"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4828707/jack-della-maddalena"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 100852,
-          "type": "athlete",
-          "uid": "s:3301~a:2554705",
-          "guid": "bb07b0c7-13d2-f930-7cf6-89bec33801d6",
-          "description": "Valentina Shevchenko",
-          "sportId": 3301,
-          "athleteId": 2554705,
-          "athlete": {
-            "id": 2554705,
-            "description": "Valentina Shevchenko",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2554705/valentina-shevchenko"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2554705/valentina-shevchenko"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 158156,
-          "type": "athlete",
-          "uid": "s:3301~a:4010976",
-          "guid": "29cb2c31-92b0-e697-4443-f5e6a48171d1",
-          "description": "Tom Aspinall",
-          "sportId": 3301,
-          "athleteId": 4010976,
-          "athlete": {
-            "id": 4010976,
-            "description": "Tom Aspinall",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4010976/tom-aspinall"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4010976/tom-aspinall"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 144553,
-          "type": "athlete",
-          "uid": "s:3301~a:3948572",
-          "guid": "05bc6f17-ca50-6e23-a424-39d4efdc6187",
-          "description": "Merab Dvalishvili",
-          "sportId": 3301,
-          "athleteId": 3948572,
-          "athlete": {
-            "id": 3948572,
-            "description": "Merab Dvalishvili",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3948572/merab-dvalishvili"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3948572/merab-dvalishvili"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 184423,
-          "type": "athlete",
-          "uid": "s:3301~a:4332765",
-          "guid": "5b3a79bb-df46-1b51-6876-c8bd3c0cfdf1",
-          "description": "Kayla Harrison",
-          "sportId": 3301,
-          "athleteId": 4332765,
-          "athlete": {
-            "id": 4332765,
-            "description": "Kayla Harrison",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4332765/kayla-harrison"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 457927,
-          "type": "athlete",
-          "uid": "s:3301~a:4705658",
-          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
-          "description": "Alex Pereira",
-          "sportId": 3301,
-          "athleteId": 4705658,
-          "athlete": {
-            "id": 4705658,
-            "description": "Alex Pereira",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 584707,
-          "type": "athlete",
-          "uid": "s:3301~a:5120301",
-          "guid": "a04722cf-f3ca-33b5-ba39-7ea64211de1e",
-          "description": "Joshua Van",
-          "sportId": 3301,
-          "athleteId": 5120301,
-          "athlete": {
-            "id": 5120301,
-            "description": "Joshua Van",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/5120301/joshua-van"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/5120301/joshua-van"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/21807736"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=21807736"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=21807736"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-weight-class",
-          "short": {
-            "href": "https://es.pn/2pHyz4Q"
-          }
-        }
-      },
-      "premium": false,
-      "headlineEs": "Ian Machado Garry asegura su puesto en el ranking de peso welter",
-      "descriptionEs": "A continuación presentamos un vistazo a cada categoría de peso para determinar lo mejor de lo mejor en UFC, PFL y más allá.",
-      "headlinePt": "Ian Machado Garry garante posição no ranking dos meio-médios",
-      "descriptionPt": "Aqui está uma olhada em cada categoria de peso para determinar o melhor dos melhores no UFC, PFL e além."
-    },
-    {
-      "id": 48090414,
-      "nowId": "1-48090414",
-      "contentKey": "48090414-1-6-1",
-      "dataSourceIdentifier": "12c06eebd8799",
-      "type": "Story",
-      "headline": "The untold origin story of the BMF title, told by the man who created it",
-      "description": "Charles Oliveira and Diego Lopes can thank Nate Diaz for the chance to add BMF to their UFC legacies.",
-      "lastModified": "2026-12-07T18:47:15Z",
-      "published": "2026-12-07T18:47:15Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "1b57e6c1ebd62",
-          "id": 48084626,
-          "type": "header",
-          "name": "Nate Diaz [1296x729]",
-          "caption": "The origins of the BMF title go back to Nate Diaz and his brother, Nick, in Stockton, California.",
-          "credit": "Louis Grasse/PxImages/Icon Sportswire",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/0302/r1622328_1296x729_16-9.jpg"
-        },
-        {
-          "dataSourceIdentifier": "4fd5bce843f96",
-          "id": 48084213,
-          "type": "header",
-          "name": "Gilbert Melendez, Nate Diaz, Jake Shields, Nick Diaz and Cesar Gracie [1296x729]",
-          "caption": "Three teammates of Nate Diaz, second from left, held Strikeforce championships in 2011 -- Gilbert Melendez, left, Jake Shields, middle, and Nick Diaz, second from right.",
-          "credit": "Esther Lin/Zuffa LLC via Getty Images",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/0302/r1622303_1296x729_16-9.jpg"
-        },
-        {
-          "dataSourceIdentifier": "ce653298edea2",
-          "id": 48083736,
-          "type": "header",
-          "name": "Nate Diaz, The Rock and Jorge Masvidal [1296x729] - Copy",
-          "caption": "Nate Diaz, right, created a whole new category of fighter and a belt to signify it.",
-          "credit": "Jason Silva / AGIF (via AP)",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2019/1102/r622138_1296x729_16-9.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 65617,
-          "type": "athlete",
-          "uid": "s:3301~a:2335679",
-          "guid": "a3c0f543-a658-cb1a-216d-43e224368074",
-          "description": "Nate Diaz",
-          "sportId": 3301,
-          "athleteId": 2335679,
-          "athlete": {
-            "id": 2335679,
-            "description": "Nate Diaz",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2335679/nate-diaz"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2335679/nate-diaz"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/48090414"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=48090414"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=48090414"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/48090414/the-untold-origin-story-bmf-title-told-man-created-it"
-        }
-      },
-      "premium": false,
-      "headlineEs": "La historia no contada del origen del título BMF, contada por el hombre que lo creó",
-      "descriptionEs": "Charles Oliveira y Diego Lopes pueden agradecer a Nate Diaz por la oportunidad de agregar BMF a sus legados de UFC.",
-      "headlinePt": "A história de origem não contada do título BMF, contada pelo homem que o criou",
-      "descriptionPt": "Charles Oliveira e Diego Lopes podem agradecer a Nate Diaz pela chance de adicionar BMF ao seu legado no UFC."
     }
   ]
 }

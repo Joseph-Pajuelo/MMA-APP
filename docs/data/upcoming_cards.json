@@ -39,7 +39,7 @@
         ],
         "fighterA": {
           "fighterId": "yair-rodriguez",
-          "americanOdds": -105,
+          "americanOdds": 100,
           "koOdds": 210,
           "subOdds": 850,
           "decOdds": 260,
@@ -66,7 +66,7 @@
         },
         "fighterB": {
           "fighterId": "steve-garcia",
-          "americanOdds": -115,
+          "americanOdds": -120,
           "koOdds": 210,
           "subOdds": 1400,
           "decOdds": 480,
@@ -743,7 +743,7 @@
         ],
         "fighterA": {
           "fighterId": "carlos-prates",
-          "americanOdds": -185,
+          "americanOdds": -192,
           "koOdds": 155,
           "subOdds": 1400,
           "decOdds": 420,
@@ -770,7 +770,7 @@
         },
         "fighterB": {
           "fighterId": "michael-morales",
-          "americanOdds": 154,
+          "americanOdds": 160,
           "koOdds": 225,
           "subOdds": 1200,
           "decOdds": 360,
