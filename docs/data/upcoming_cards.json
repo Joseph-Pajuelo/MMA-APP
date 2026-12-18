@@ -7,7 +7,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -39,7 +39,7 @@
         ],
         "fighterA": {
           "fighterId": "yair-rodriguez",
-          "americanOdds": 105,
+          "americanOdds": 114,
           "koOdds": 210,
           "subOdds": 850,
           "decOdds": 260,
@@ -66,7 +66,7 @@
         },
         "fighterB": {
           "fighterId": "steve-garcia",
-          "americanOdds": -125,
+          "americanOdds": -135,
           "koOdds": 210,
           "subOdds": 1400,
           "decOdds": 480,
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -626,7 +626,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -1063,7 +1063,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1245,7 +1245,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",
@@ -1427,7 +1427,7 @@
     "shortTabEn": "Feb 20 • Orlando 337",
     "dateIso": "2027-02-20",
     "venue": "Kia Center, Orlando, USA",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "bouts": [
       {
         "id": "sean-strickland-vs-nassourdine-imavov",
@@ -1513,6 +1513,91 @@
         },
         "tacticalAngleEs": "Cuota en vivo: Sean Strickland (-130) vs Nassourdine Imavov (+110). Con línea O/U en 3.5 rounds, el ritmo de golpeo y los intentos de derribo marcarán el valor en vivo.",
         "tacticalAngleEn": "Live line: Sean Strickland (-130) vs Nassourdine Imavov (+110). With the total set at 3.5 rounds, pace and takedown defense will dictate the edge."
+      },
+      {
+        "id": "gregory-rodrigues-vs-caio-borralho",
+        "slotEs": "CO-MAIN EVENT • 3 ROUNDS",
+        "slotEn": "CO-MAIN EVENT • 3 ROUNDS",
+        "division": "Middleweight",
+        "weightLb": "185 lb",
+        "rounds": 3,
+        "isMainEvent": false,
+        "isTitleOrSpecialEs": "Choque en Middleweight",
+        "isTitleOrSpecialEn": "Middleweight Clash",
+        "overUnderRounds": 2.5,
+        "overOdds": -115,
+        "underOdds": -110,
+        "styleMatchupTitleEs": "Grappler vs. All-Rounder",
+        "styleMatchupTitleEn": "Grappler vs. All-Rounder",
+        "styleAdvantageFighterId": "caio-borralho",
+        "styleAdvantageReasonEs": "Caio Borralho llega con ventaja estadística en ritmo (3.28 SLpM) y defensa de derribo (76%) frente a Gregory Rodrigues.",
+        "styleAdvantageReasonEn": "Caio Borralho brings stronger statistical output (3.28 SLpM) and 76% takedown defense into this matchup against Gregory Rodrigues.",
+        "keyFactorsEs": [
+          "Volumen de golpeo: Gregory Rodrigues (5.78 SLpM) vs Caio Borralho (3.28 SLpM).",
+          "Lucha y defensa: 85% vs 76% de defensa de derribos.",
+          "Envergadura: 191 cm frente a 191 cm en 3 asaltos."
+        ],
+        "keyFactorsEn": [
+          "Striking volume: Gregory Rodrigues (5.78 SLpM) vs Caio Borralho (3.28 SLpM).",
+          "Grappling defense: 85% vs 76% takedown defense.",
+          "Reach battle: 191 cm vs 191 cm scheduled for 3 rounds."
+        ],
+        "fighterA": {
+          "fighterId": "gregory-rodrigues",
+          "americanOdds": 105,
+          "koOdds": 242,
+          "subOdds": 1267,
+          "decOdds": 720,
+          "slpm": 5.78,
+          "strAccPct": 53,
+          "sapm": 4.57,
+          "strDefPct": 50,
+          "tdAvg": 1.57,
+          "tdDefPct": 85,
+          "avgFightTime": "09:34",
+          "campPrepEs": "Campamento en Kill Cliff FC enfocado en Grappler.",
+          "campPrepEn": "Training camp at Kill Cliff FC sharpening Grappler.",
+          "layoffEs": "Activo en la cartelera actual • Récord 20-6",
+          "layoffEn": "Active roster contender • Record 20-6",
+          "lastFightEs": "Récord profesional 20-6 (12 KO, 3 SUB, 5 DEC).",
+          "lastFightEn": "Pro record 20-6 (12 KO, 3 SUB, 5 DEC).",
+          "lastFive": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "fighterB": {
+          "fighterId": "caio-borralho",
+          "americanOdds": -118,
+          "koOdds": 602,
+          "subOdds": 778,
+          "decOdds": 251,
+          "slpm": 3.28,
+          "strAccPct": 56,
+          "sapm": 2.54,
+          "strDefPct": 60,
+          "tdAvg": 1.58,
+          "tdDefPct": 76,
+          "avgFightTime": "14:13",
+          "campPrepEs": "Campamento en The Fighting Nerds enfocado en All-Rounder.",
+          "campPrepEn": "Training camp at The Fighting Nerds sharpening All-Rounder.",
+          "layoffEs": "Activo en la cartelera actual • Récord 19-2",
+          "layoffEn": "Active roster contender • Record 19-2",
+          "lastFightEs": "Récord profesional 19-2 (5 KO, 4 SUB, 10 DEC).",
+          "lastFightEn": "Pro record 19-2 (5 KO, 4 SUB, 10 DEC).",
+          "lastFive": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "tacticalAngleEs": "Cuota en vivo: Gregory Rodrigues (+105) vs Caio Borralho (-118). Con línea O/U en 2.5 rounds, el ritmo de golpeo y los intentos de derribo marcarán el valor en vivo.",
+        "tacticalAngleEn": "Live line: Gregory Rodrigues (+105) vs Caio Borralho (-118). With the total set at 2.5 rounds, pace and takedown defense will dictate the edge."
       }
     ]
   }
