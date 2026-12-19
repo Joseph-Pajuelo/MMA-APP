@@ -7,7 +7,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -561,7 +561,7 @@
         ],
         "fighterA": {
           "fighterId": "sean-brady",
-          "americanOdds": 130,
+          "americanOdds": 124,
           "koOdds": 480,
           "subOdds": 290,
           "decOdds": 175,
@@ -588,7 +588,7 @@
         },
         "fighterB": {
           "fighterId": "gabriel-bonfim",
-          "americanOdds": -155,
+          "americanOdds": -148,
           "koOdds": 260,
           "subOdds": 420,
           "decOdds": 290,
@@ -626,7 +626,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -1063,7 +1063,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1245,7 +1245,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",
@@ -1427,7 +1427,7 @@
     "shortTabEn": "Feb 20 • Orlando 337",
     "dateIso": "2027-02-20",
     "venue": "Kia Center, Orlando, USA",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "bouts": [
       {
         "id": "sean-strickland-vs-nassourdine-imavov",
@@ -1459,7 +1459,7 @@
         ],
         "fighterA": {
           "fighterId": "sean-strickland",
-          "americanOdds": -135,
+          "americanOdds": -125,
           "koOdds": 357,
           "subOdds": 1271,
           "decOdds": 266,
@@ -1486,7 +1486,7 @@
         },
         "fighterB": {
           "fighterId": "nassourdine-imavov",
-          "americanOdds": 114,
+          "americanOdds": 105,
           "koOdds": 410,
           "subOdds": 793,
           "decOdds": 495,
