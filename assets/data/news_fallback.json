@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-19T15:56:00.213Z",
+  "savedAt": "2026-12-20T16:11:56.638Z",
   "articles": [
     {
       "id": 24067525,
@@ -1787,7 +1787,7 @@
       },
       "premium": false,
       "headlineEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en la RAF",
-      "descriptionEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en un combate de la RAF cuando debute contra Cain Velasquez en febrero.",
+      "descriptionEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en un combate de la RAF cuando debute contra Cain Velásquez en febrero.",
       "headlinePt": "Ciryl Gane se tornará o primeiro campeão ativo do UFC a competir na RAF",
       "descriptionPt": "Ciryl Gane se tornará o primeiro campeão ativo do UFC a competir em uma luta da RAF quando estrear contra Cain Velasquez em fevereiro."
     },
@@ -2013,82 +2013,6 @@
       "descriptionEs": "Alex Pereira está liderando el resurgimiento de una división y Diego Lopes puede brillar en más de una categoría de peso.",
       "headlinePt": "UFC 335: Pereira revigora peso pesado; Lopes é um homem em movimento",
       "descriptionPt": "Alex Pereira lidera o ressurgimento de uma categoria e Diego Lopes pode brilhar em mais de uma categoria de peso."
-    },
-    {
-      "id": 50767980,
-      "nowId": "1-50767980",
-      "contentKey": "50767980-1-293-1",
-      "dataSourceIdentifier": "0491aeb3c427c",
-      "type": "Media",
-      "headline": "Lopes claims the BMF title after insane knockout",
-      "description": "Diego Lopes stuns Charles Oliveira with a first-round knockout to become the new BMF champion.",
-      "lastModified": "2026-12-13T07:28:01Z",
-      "published": "2026-12-13T07:28:01Z",
-      "images": [
-        {
-          "name": "Lopes claims the BMF title after insane knockout",
-          "caption": "Diego Lopes stuns Charles Oliveira with a first-round knockout to become the new BMF champion.",
-          "alt": "",
-          "height": 324,
-          "width": 576,
-          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/dm_261213_MMA_2_Highlight_Lopes_claims_the_BMF_title_after_insane_knockout_20261213_AUS_ONLY/dm_261213_MMA_2_Highlight_Lopes_claims_the_BMF_title_after_insane_knockout_20261213_AUS_ONLY.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "links": {
-        "api": {
-          "artwork": {
-            "href": "https://artwork.api.espn.com/artwork/collections/media/6d795867-2a2c-464a-aa34-717a960ba3b5"
-          },
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/video/clips/50767980"
-          }
-        },
-        "sportscenter": {
-          "href": "sportscenter://x-callback-url/showVideo?videoID=50767980&videoDSI=0491aeb3c427c"
-        },
-        "web": {
-          "href": "https://www.espn.com/video/clip/_/id/50767980/lopes-claims-bmf-title-insane-knockout",
-          "self": {
-            "href": "https://www.espn.com/video/clip/_/id/50767980/lopes-claims-bmf-title-insane-knockout",
-            "dsi": {
-              "href": "https://www.espn.com/video/clip?id=0491aeb3c427c"
-            }
-          }
-        }
-      },
-      "premium": false,
-      "headlineEs": "Lopes se adjudica el título de la BMF tras un loco nocaut",
-      "descriptionEs": "Diego Lopes sorprende a Charles Oliveira con un nocaut en el primer asalto para convertirse en el nuevo campeón de la BMF.",
-      "headlinePt": "Lopes reivindica o título do BMF após nocaute insano",
-      "descriptionPt": "Diego Lopes surpreende Charles Oliveira com um nocaute no primeiro round e se torna o novo campeão do BMF."
     },
     {
       "id": 50767482,
@@ -2601,7 +2525,7 @@
       },
       "premium": false,
       "headlineEs": "Sergei Pavlovich de Alex Pereira KO en UFC 335, de vuelta en la búsqueda del título de peso pesado",
-      "descriptionEs": "Alex Pereira volvió a estar en la imagen del título de peso pesado con un devastador nocaut en el segundo asalto sobre Sergei Pavlovich en UFC 335.",
+      "descriptionEs": "Alex Pereira volvió a la escena del título de peso pesado con un devastador nocaut en el segundo asalto sobre Sergei Pavlovich en UFC 335.",
       "headlinePt": "Alex Pereira nocauteia Sergei Pavlovich no UFC 335 e volta à luta pelo título dos pesos pesados",
       "descriptionPt": "Alex Pereira se colocou de volta na disputa pelo título dos pesos pesados ​​com um nocaute devastador no segundo round sobre Sergei Pavlovich no UFC 335."
     },
@@ -3229,7 +3153,7 @@
       "headlineEs": "Ex peleadores de UFC y entrenador acusados ​​de manipular peleas",
       "descriptionEs": "Varios ex peleadores de UFC, un entrenador, un corredor de apuestas y un apostador profesional han sido acusados ​​de conspirar en un plan de apuestas que incluía peleas amañadas e intentos de sobornar a los jueces de UFC, según una acusación revelada el jueves.",
       "headlinePt": "Ex-lutadores do UFC, treinador indiciado e acusado de fraudar lutas",
-      "descriptionPt": "Vários ex-lutadores do UFC, um treinador, um agente de apostas e um apostador profissional foram acusados ​​de conspirar em um esquema de jogos de azar que incluía lutas fraudulentas e tentativas de subornar juízes do UFC, de acordo com uma acusação divulgada quinta-feira."
+      "descriptionPt": "Vários ex-lutadores do UFC, um treinador, um corretor de apostas e um apostador profissional foram acusados ​​de conspirar em um esquema de jogos de azar que incluía lutas fraudulentas e tentativas de subornar juízes do UFC, de acordo com uma acusação divulgada quinta-feira."
     },
     {
       "id": 50724241,
@@ -3450,6 +3374,150 @@
       "descriptionEs": "El cinturón BMF se ha diluido. Vamos a proponer algunas sugerencias de títulos novedosos para UFC.",
       "headlinePt": "O cinto BMF precisa de uma reforma; aqui estão 5 ideias para novos títulos do UFC",
       "descriptionPt": "O cinturão BMF foi diluído. Vamos apresentar algumas sugestões de títulos inovadores para o UFC."
+    },
+    {
+      "id": 50723778,
+      "nowId": "1-50723778",
+      "contentKey": "50723778-1-5-1",
+      "dataSourceIdentifier": "1f603a68b854c",
+      "type": "HeadlineNews",
+      "headline": "UFC's Dana White says he apologized to Obamas for Josh Hokit insult",
+      "description": "Dana White says he called former President Barack Obama to apologize after UFC fighter Josh Hokit insulted former first lady Michelle Obama.",
+      "lastModified": "2026-12-09T11:12:18Z",
+      "published": "2026-12-09T11:12:18Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "44ec170cfd68d",
+          "id": 50723765,
+          "type": "header",
+          "name": "Dana White and Josh Hokit [600x400]",
+          "credit": "Jeff Bottari/Zuffa LLC",
+          "height": 400,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2026/1208/r1757345_600x400_3-2.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 630789,
+          "type": "athlete",
+          "uid": "s:20~l:28~a:4049391",
+          "guid": "46360795-e619-ebf7-0bda-c5d20a45cea9",
+          "description": "Josh Hokit",
+          "sportId": 28,
+          "athleteId": 4049391,
+          "athlete": {
+            "id": 4049391,
+            "description": "Josh Hokit",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/nfl/player/_/id/4049391/josh-hokit"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/nfl/player/_/id/4049391/josh-hokit"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50723778"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50723778"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50723778"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50723778/ufc-white-says-apologized-obamas-hokit-insult"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Dana White de UFC dice que se disculpó con los Obama por el insulto a Josh Hokit",
+      "descriptionEs": "Dana White dice que llamó al ex presidente Barack Obama para disculparse después de que el luchador de UFC Josh Hokit insultara a la ex primera dama Michelle Obama.",
+      "headlinePt": "Dana White, do UFC, diz que pediu desculpas aos Obama pelo insulto a Josh Hokit",
+      "descriptionPt": "Dana White diz que ligou para o ex-presidente Barack Obama para se desculpar depois que o lutador do UFC Josh Hokit insultou a ex-primeira-dama Michelle Obama."
     }
   ]
 }
