@@ -1,6 +1,133 @@
 {
-  "savedAt": "2026-12-21T20:17:16.272Z",
+  "savedAt": "2026-12-22T17:59:40.210Z",
   "articles": [
+    {
+      "id": 50853372,
+      "nowId": "1-50853372",
+      "contentKey": "50853372-1-5-1",
+      "dataSourceIdentifier": "af3777a1806f5",
+      "type": "HeadlineNews",
+      "headline": "Dana White announces he has purchased international online casino, sportsbook",
+      "description": "Dana White, president and CEO of the UFC, announced Monday that he has purchased Goated.com, an international online crypto casino and sportsbook.",
+      "lastModified": "2026-12-22T02:01:12Z",
+      "published": "2026-12-22T02:01:12Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "be28ecb2a53d6",
+          "id": 50853297,
+          "type": "header",
+          "name": "Dana White [600x600]",
+          "credit": "Imagn Images",
+          "height": 600,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2026/1222/r1763068_600x600_1-1.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 137817,
+          "type": "topic",
+          "guid": "14f579db-79ec-a898-9405-8fec63e16063",
+          "description": "news – sports betting",
+          "sportId": 0,
+          "topicId": 179
+        },
+        {
+          "id": 701818,
+          "type": "contributor",
+          "guid": "f8c6cade-d20b-3941-9e88-d78b2a6b7920",
+          "description": "David Purdum",
+          "slug": "david-purdum",
+          "contributor": {
+            "id": 2373,
+            "description": "David Purdum"
+          }
+        }
+      ],
+      "byline": "David Purdum",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50853372"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50853372"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50853372"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50853372/ufc-ceo-dana-white-announces-purchased-online-casino"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Dana White anuncia que ha comprado un casino y apuestas deportivas en línea internacionales",
+      "descriptionEs": "Dana White, presidente y director ejecutivo de UFC, anunció el lunes que compró Goated.com, un criptocasino y apuestas deportivas en línea internacional.",
+      "headlinePt": "Dana White anuncia que comprou cassino online internacional e apostas esportivas",
+      "descriptionPt": "Dana White, presidente e CEO do UFC, anunciou na segunda-feira que comprou Goated.com, um cripto-cassino e apostas esportivas online internacional."
+    },
     {
       "id": 50842758,
       "nowId": "1-50842758",
@@ -2061,7 +2188,7 @@
       },
       "premium": false,
       "headlineEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en la RAF",
-      "descriptionEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en un combate de la RAF cuando debute contra Cain Velásquez en febrero.",
+      "descriptionEs": "Ciryl Gane se convertirá en el primer campeón activo de UFC en competir en un combate de la RAF cuando debute contra Cain Velasquez en febrero.",
       "headlinePt": "Ciryl Gane se tornará o primeiro campeão ativo do UFC a competir na RAF",
       "descriptionPt": "Ciryl Gane se tornará o primeiro campeão ativo do UFC a competir em uma luta da RAF quando estrear contra Cain Velasquez em fevereiro."
     },
@@ -2799,7 +2926,7 @@
       },
       "premium": false,
       "headlineEs": "Sergei Pavlovich de Alex Pereira KO en UFC 335, de vuelta en la búsqueda del título de peso pesado",
-      "descriptionEs": "Alex Pereira volvió a estar en la imagen del título de peso pesado con un devastador nocaut en el segundo asalto sobre Sergei Pavlovich en UFC 335.",
+      "descriptionEs": "Alex Pereira volvió a la escena del título de peso pesado con un devastador nocaut en el segundo asalto sobre Sergei Pavlovich en UFC 335.",
       "headlinePt": "Alex Pereira nocauteia Sergei Pavlovich no UFC 335 e volta à luta pelo título dos pesos pesados",
       "descriptionPt": "Alex Pereira se colocou de volta na disputa pelo título dos pesos pesados ​​com um nocaute devastador no segundo round sobre Sergei Pavlovich no UFC 335."
     },
@@ -3428,226 +3555,6 @@
       "descriptionEs": "Varios ex peleadores de UFC, un entrenador, un corredor de apuestas y un apostador profesional han sido acusados ​​de conspirar en un plan de apuestas que incluía peleas amañadas e intentos de sobornar a los jueces de UFC, según una acusación revelada el jueves.",
       "headlinePt": "Ex-lutadores do UFC, treinador indiciado e acusado de fraudar lutas",
       "descriptionPt": "Vários ex-lutadores do UFC, um treinador, um agente de apostas e um apostador profissional foram acusados ​​de conspirar em um esquema de jogos de azar que incluía lutas fraudulentas e tentativas de subornar juízes do UFC, de acordo com uma acusação divulgada quinta-feira."
-    },
-    {
-      "id": 50724241,
-      "nowId": "1-50724241",
-      "contentKey": "50724241-1-6-1",
-      "dataSourceIdentifier": "4981b19326a53",
-      "type": "Story",
-      "headline": "The BMF belt needs a makeover; here are 5 ideas for new UFC titles",
-      "description": "The BMF belt has been watered down. Let's come up with some novelty title suggestions for the UFC.",
-      "lastModified": "2026-12-09T19:36:32Z",
-      "published": "2026-12-09T19:36:32Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "417d6502af694",
-          "id": 50725526,
-          "type": "header",
-          "name": "Jorge Masvidal [1296x729]",
-          "caption": "Jorge Masvidal stopped Nate Diaz by TKO to win the first BMF title fight at UFC 244.",
-          "credit": "Steven Ryan/Getty Images",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1208/r1757472_2_1296x729_16-9.jpg"
-        },
-        {
-          "dataSourceIdentifier": "7c141e240eae6",
-          "id": 50725487,
-          "type": "header",
-          "name": "BMF title [1296x729]",
-          "caption": "The UFC's BMF title first debuted at UFC 244 in November 2019.",
-          "credit": "Chris Unger/Zuffa LLC",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1208/r1757469_2_1296x729_16-9.jpg"
-        },
-        {
-          "dataSourceIdentifier": "d1afc7465b6ec",
-          "id": 50725775,
-          "type": "header",
-          "name": "Charles Olvieira [1296x729]",
-          "caption": "Charles Oliveira, left, puts the BMF title on the line against Diego Lopes, right, in the main event at UFC 335 on Saturday night.",
-          "credit": "Cooper Neill/Zuffa LLC",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1208/r1757490_2_1296x729_16-9.jpg"
-        },
-        {
-          "dataSourceIdentifier": "f2be0618ebc8a",
-          "id": 50725675,
-          "type": "header",
-          "name": "Stephen Thompson [1296x729]",
-          "caption": "Stephen \"Wonderboy\" Thompson's reputation for being a kind person, could be enough to inspire a new UFC title.",
-          "credit": "Mike Roach/Zuffa LLC",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1208/r1757483_2_1296x729_16-9.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 65617,
-          "type": "athlete",
-          "uid": "s:3301~a:2335679",
-          "guid": "a3c0f543-a658-cb1a-216d-43e224368074",
-          "description": "Nate Diaz",
-          "sportId": 3301,
-          "athleteId": 2335679,
-          "athlete": {
-            "id": 2335679,
-            "description": "Nate Diaz",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2335679/nate-diaz"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2335679/nate-diaz"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 92150,
-          "type": "athlete",
-          "uid": "s:3301~a:2504169",
-          "guid": "8989cfe6-e393-a834-a54b-9de5d5a26e44",
-          "description": "Charles Oliveira",
-          "sportId": 3301,
-          "athleteId": 2504169,
-          "athlete": {
-            "id": 2504169,
-            "description": "Charles Oliveira",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 499113,
-          "type": "athlete",
-          "uid": "s:3301~a:4881999",
-          "guid": "640bd3e0-67af-3f11-8fbf-7859fd260f91",
-          "description": "Diego Lopes",
-          "sportId": 3301,
-          "athleteId": 4881999,
-          "athlete": {
-            "id": 4881999,
-            "description": "Diego Lopes",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 696374,
-          "type": "contributor",
-          "guid": "05fea946-05df-3d32-bb13-78576d434371",
-          "description": "Jeff Wagenheim",
-          "slug": "jeff-wagenheim",
-          "contributor": {
-            "id": 3331,
-            "description": "Jeff Wagenheim"
-          }
-        }
-      ],
-      "byline": "Jeff Wagenheim",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50724241"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50724241"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50724241"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50724241/ufc-belts-bmf-charles-oliveira-diego-lopes"
-        }
-      },
-      "premium": false,
-      "headlineEs": "El cinturón BMF necesita una renovación; aquí hay 5 ideas para nuevos títulos de UFC",
-      "descriptionEs": "El cinturón BMF se ha diluido. Vamos a proponer algunas sugerencias de títulos novedosos para UFC.",
-      "headlinePt": "O cinto BMF precisa de uma reforma; aqui estão 5 ideias para novos títulos do UFC",
-      "descriptionPt": "O cinturão BMF foi diluído. Vamos apresentar algumas sugestões de títulos inovadores para o UFC."
     }
   ]
 }
