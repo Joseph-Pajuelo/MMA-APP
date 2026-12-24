@@ -1,6 +1,159 @@
 {
-  "savedAt": "2026-12-23T17:55:43.506Z",
+  "savedAt": "2026-12-24T17:47:36.853Z",
   "articles": [
+    {
+      "id": 50867706,
+      "nowId": "1-50867706",
+      "contentKey": "50867706-1-5-1",
+      "dataSourceIdentifier": "f910a72ddf1f9",
+      "type": "HeadlineNews",
+      "headline": "Retired UFC star Dustin Poirier says he has 'irreversible damage' to his brain",
+      "description": "Retired UFC star Dustin Poirier says he has \"irreversible damage\" to his brain as a result of his MMA fighting career.",
+      "lastModified": "2026-12-23T19:32:40Z",
+      "published": "2026-12-23T19:32:40Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "ee0c02cc83af6",
+          "id": 40285812,
+          "type": "header",
+          "name": "Dustin Poirier [600x400]",
+          "caption": "A bloodied Dustin Poirier defended multiple takedown and submission attempts by lightweight champion Islam Makhachev before tapping out from a D'arce choke in the fifth and final round of Saturday's title bout at UFC 302 in Newark, N.J.",
+          "credit": "Jeff Bottari/Zuffa LLC via Getty Images",
+          "height": 400,
+          "width": 600,
+          "url": "https://a.espncdn.com/photo/2024/0605/r1342138_600x400_3-2.jpg"
+        },
+        {
+          "type": "Media",
+          "name": "Dustin Poirier leaves gloves in Octagon for final time",
+          "caption": "Dustin Poirier thanks the fans and the UFC for his career and leaves his gloves in the Octagon for the final time.",
+          "height": 324,
+          "width": 576,
+          "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2025/0720/dm_250720_mma_poirier_gloves/dm_250720_mma_poirier_gloves.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 409224,
+          "type": "topic",
+          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+          "description": "news",
+          "sportId": 0,
+          "topicId": 781
+        },
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 96653,
+          "type": "athlete",
+          "uid": "s:3301~a:2506549",
+          "guid": "d2f9674e-3717-5a71-8681-95fd39f91d46",
+          "description": "Dustin Poirier",
+          "sportId": 3301,
+          "athleteId": 2506549,
+          "athlete": {
+            "id": 2506549,
+            "description": "Dustin Poirier",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2506549/dustin-poirier"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2506549/dustin-poirier"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701464,
+          "type": "contributor",
+          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
+          "description": "Brett Okamoto",
+          "slug": "brett-okamoto",
+          "contributor": {
+            "id": 1936,
+            "description": "Brett Okamoto"
+          }
+        }
+      ],
+      "byline": "Brett Okamoto",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50867706"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50867706"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50867706"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50867706/ex-ufc-star-poirier-says-irreversible-brain-damage"
+        }
+      },
+      "premium": false,
+      "headlineEs": "La estrella retirada de UFC, Dustin Poirier, dice que tiene un \"daño irreversible\" en su cerebro",
+      "descriptionEs": "La estrella retirada de UFC, Dustin Poirier, dice que tiene un \"daño irreversible\" en su cerebro como resultado de su carrera como luchador de MMA.",
+      "headlinePt": "A estrela aposentada do UFC, Dustin Poirier, diz que tem 'danos irreversíveis' em seu cérebro",
+      "descriptionPt": "O astro aposentado do UFC, Dustin Poirier, diz que sofreu “danos irreversíveis” no cérebro como resultado de sua carreira de lutador de MMA."
+    },
     {
       "id": 50853372,
       "nowId": "1-50853372",
@@ -3319,242 +3472,6 @@
       "descriptionEs": "Alex Pereira habla sobre su próxima pelea en UFC 335 y la posibilidad de regresar al peso semipesado.",
       "headlinePt": "Prévia do UFC 335, escolhas de Oliveira x Lopes e Pereira x Pavlovich",
       "descriptionPt": "Alex Pereira fala sobre sua próxima luta no UFC 335 e a possibilidade de retornar aos meio-pesados."
-    },
-    {
-      "id": 50742200,
-      "nowId": "1-50742200",
-      "contentKey": "50742200-1-5-1",
-      "dataSourceIdentifier": "f055da3c38ba5",
-      "type": "HeadlineNews",
-      "headline": "Ex-UFC fighters, trainer indicted, accused of rigging fights",
-      "description": "Multiple former UFC fighters, a trainer, a bookmaker and a professional bettor have been accused of conspiring in a gambling scheme that included rigged fights and attempts to bribe UFC judges, according to an indictment unsealed Thursday.",
-      "lastModified": "2026-12-10T22:23:42Z",
-      "published": "2026-12-10T22:23:42Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "ede3387a7b0ec",
-          "id": 50742242,
-          "type": "header",
-          "name": "Darrick Minner [1296x729]",
-          "caption": "UFC fighter Darrick Minner went down with an apparent knee injury in the first round of a Nov. 5, 2022 fight after attempting a leg kick and lost by TKO.",
-          "credit": "Photo by Chris Unger/Zuffa LLC",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1210/r1758163_1296x729_16-9.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 409224,
-          "type": "topic",
-          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-          "description": "news",
-          "sportId": 0,
-          "topicId": 781
-        },
-        {
-          "id": 137817,
-          "type": "topic",
-          "guid": "14f579db-79ec-a898-9405-8fec63e16063",
-          "description": "news – sports betting",
-          "sportId": 0,
-          "topicId": 179
-        },
-        {
-          "id": 129414,
-          "type": "topic",
-          "guid": "be725d55-c429-0a13-fa80-d4dcf114b9d3",
-          "description": "news - mma",
-          "sportId": 0,
-          "topicId": 133
-        },
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 101056,
-          "type": "athlete",
-          "uid": "s:3301~a:2486970",
-          "guid": "6c07e10e-36a6-6ed0-6912-eea644a0edd6",
-          "description": "James Krause",
-          "sportId": 3301,
-          "athleteId": 2486970,
-          "athlete": {
-            "id": 2486970,
-            "description": "James Krause",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2486970/james-krause"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2486970/james-krause"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 129378,
-          "type": "athlete",
-          "uid": "s:3301~a:3121961",
-          "guid": "14096fe5-b3d5-78e6-35b6-b3e465969ea2",
-          "description": "Darrick Minner",
-          "sportId": 3301,
-          "athleteId": 3121961,
-          "athlete": {
-            "id": 3121961,
-            "description": "Darrick Minner",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3121961/darrick-minner"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3121961/darrick-minner"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 438067,
-          "type": "athlete",
-          "uid": "s:3301~a:4684238",
-          "guid": "db1c115b-578c-3476-ae57-b8eb3cd31707",
-          "description": "Jeff Molina",
-          "sportId": 3301,
-          "athleteId": 4684238,
-          "athlete": {
-            "id": 4684238,
-            "description": "Jeff Molina",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4684238/jeff-molina"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4684238/jeff-molina"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 522625,
-          "type": "athlete",
-          "uid": "s:3301~a:4918083",
-          "guid": "0eeeb735-e600-3070-805e-019a7b0561d3",
-          "description": "Isaac Dulgarian",
-          "sportId": 3301,
-          "athleteId": 4918083,
-          "athlete": {
-            "id": 4918083,
-            "description": "Isaac Dulgarian",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4918083/isaac-dulgarian"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4918083/isaac-dulgarian"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 701818,
-          "type": "contributor",
-          "guid": "f8c6cade-d20b-3941-9e88-d78b2a6b7920",
-          "description": "David Purdum",
-          "slug": "david-purdum",
-          "contributor": {
-            "id": 2373,
-            "description": "David Purdum"
-          }
-        }
-      ],
-      "byline": "David Purdum",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50742200"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50742200"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50742200"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50742200/ufc-krause-dulgarian-minner-rigged-fights-indicted-gambling"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Ex peleadores de UFC y entrenador acusados ​​de manipular peleas",
-      "descriptionEs": "Varios ex peleadores de UFC, un entrenador, un corredor de apuestas y un apostador profesional han sido acusados ​​de conspirar en un plan de apuestas que incluía peleas amañadas e intentos de sobornar a los jueces de UFC, según una acusación revelada el jueves.",
-      "headlinePt": "Ex-lutadores do UFC, treinador indiciado e acusado de fraudar lutas",
-      "descriptionPt": "Vários ex-lutadores do UFC, um treinador, um agente de apostas e um apostador profissional foram acusados ​​de conspirar em um esquema de jogos de azar que incluía lutas fraudulentas e tentativas de subornar juízes do UFC, de acordo com uma acusação divulgada quinta-feira."
     }
   ]
 }
