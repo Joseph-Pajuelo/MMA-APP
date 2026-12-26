@@ -7,7 +7,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -180,91 +180,6 @@
         "tacticalAngleEn": "Projected favorite Soldić (-180) faces an action-heavy target in D-Rod (+150); look closely at Under 2.5."
       },
       {
-        "id": "neal-vs-curtis",
-        "slotEs": "MAIN CARD • WÉLTER • 3R",
-        "slotEn": "MAIN CARD • WELTERWEIGHT • 3R",
-        "division": "Welterweight",
-        "weightLb": "170 lb",
-        "rounds": 3,
-        "isMainEvent": false,
-        "isTitleOrSpecialEs": "Guerra de Boxeo Zurdo",
-        "isTitleOrSpecialEn": "Southpaw Boxing War",
-        "overUnderRounds": 2.5,
-        "overOdds": -120,
-        "underOdds": -110,
-        "styleMatchupTitleEs": "Manos Pesadas (88% TDD) vs. Volumen Clínico de Presión",
-        "styleMatchupTitleEn": "Handz of Steel Power vs. Action Man Volume",
-        "styleAdvantageFighterId": "chris-curtis",
-        "styleAdvantageReasonEs": "Ambos conectan >5.0 SLpM y absorben >5.5 SApM en boxeo puro de media distancia. Neal fue noqueado en R1 en sus dos últimas salidas, favoreciendo la durabilidad histórica de Curtis.",
-        "styleAdvantageReasonEn": "Both exceed 5.0 SLpM and absorb >5.5 SApM. Neal suffered consecutive R1 KOs, leaning slightly toward Curtis pocket durability.",
-        "keyFactorsEs": [
-          "Geoff Neal (16-8) cayó en el primer round ante Medić (Feb 2026) y Prates (Ago 2025).",
-          "Chris Curtis (32-13) promedia 13:00 y busca presión al cuerpo desde el primer minuto.",
-          "Cero lucha esperada (0.54 vs 0.00 TD): pelea 100% de pie."
-        ],
-        "keyFactorsEn": [
-          "Geoff Neal suffered R1 KOs vs Medić (Feb 2026) & Prates (Aug 2025).",
-          "Chris Curtis (32-13) thrives in 13-minute pocket boxing grinders.",
-          "Virtually zero wrestling expected (0.54 vs 0.00 TD)."
-        ],
-        "fighterA": {
-          "fighterId": "geoff-neal",
-          "americanOdds": -125,
-          "koOdds": 195,
-          "subOdds": 1600,
-          "decOdds": 290,
-          "slpm": 5.02,
-          "strAccPct": 51,
-          "sapm": 5.5,
-          "strDefPct": 57,
-          "tdAvg": 0.54,
-          "tdDefPct": 88,
-          "avgFightTime": "09:17",
-          "campPrepEs": "Campamento en Fortis MMA (Dallas) peleando en casa tras dos KOs tempranos.",
-          "campPrepEn": "Home camp at Fortis MMA (Dallas) tightening R1 chin defense.",
-          "layoffEs": "11 meses • Peleó el 21 Feb 2026",
-          "layoffEn": "11 months • Last fought Feb 21, 2026",
-          "lastFightEs": "Noqueado en R1 (1:19) por Uroš Medić tras caer ante Carlos Prates.",
-          "lastFightEn": "Stopped in R1 (1:19) by Uroš Medić after falling to Carlos Prates.",
-          "lastFive": [
-            "L",
-            "L",
-            "W",
-            "L",
-            "L"
-          ]
-        },
-        "fighterB": {
-          "fighterId": "chris-curtis",
-          "americanOdds": 105,
-          "koOdds": 310,
-          "subOdds": 1800,
-          "decOdds": 210,
-          "slpm": 5.52,
-          "strAccPct": 51,
-          "sapm": 5.75,
-          "strDefPct": 54,
-          "tdAvg": 0,
-          "tdDefPct": 65,
-          "avgFightTime": "13:00",
-          "campPrepEs": "Campamento en Xtreme Couture (Las Vegas) enfocándose en defensa al cuerpo.",
-          "campPrepEn": "Xtreme Couture camp dialing up pocket body-ripping boxing.",
-          "layoffEs": "10 meses • Peleó el 14 Mar 2026",
-          "layoffEn": "10 months • Fought Mar 14, 2026",
-          "lastFightEs": "Perdió decisión unánime ante Orolbai tras vencer por dividida a Max Griffin.",
-          "lastFightEn": "Dropped UD to Myktybek Orolbai after edging Max Griffin.",
-          "lastFive": [
-            "W",
-            "L",
-            "L",
-            "W",
-            "L"
-          ]
-        },
-        "tacticalAngleEs": "Pelea muy cerrada (-125 / +105 proyectado). Si Curtis evita el recto izquierdo en R1, suele ganar ritmo en R2-R3.",
-        "tacticalAngleEn": "Projected coin flip (-125 / +105); Curtis durability & Round 2-3 output play well as small dog."
-      },
-      {
         "id": "njokuani-vs-bahamondes",
         "slotEs": "MAIN CARD • WÉLTER • 3R",
         "slotEn": "MAIN CARD • WELTERWEIGHT • 3R",
@@ -348,6 +263,91 @@
         },
         "tacticalAngleEs": "Gran duelo técnico de kickboxing (-135 / +115 proyectado) entre dos finalizadores en pie de largo alcance.",
         "tacticalAngleEn": "High-level kickboxing chess (-135 / +115 projected) between long, accurate Welterweight strikers."
+      },
+      {
+        "id": "neal-vs-curtis",
+        "slotEs": "MAIN CARD • WÉLTER • 3R",
+        "slotEn": "MAIN CARD • WELTERWEIGHT • 3R",
+        "division": "Welterweight",
+        "weightLb": "170 lb",
+        "rounds": 3,
+        "isMainEvent": false,
+        "isTitleOrSpecialEs": "Guerra de Boxeo Zurdo",
+        "isTitleOrSpecialEn": "Southpaw Boxing War",
+        "overUnderRounds": 2.5,
+        "overOdds": -120,
+        "underOdds": -110,
+        "styleMatchupTitleEs": "Manos Pesadas (88% TDD) vs. Volumen Clínico de Presión",
+        "styleMatchupTitleEn": "Handz of Steel Power vs. Action Man Volume",
+        "styleAdvantageFighterId": "chris-curtis",
+        "styleAdvantageReasonEs": "Ambos conectan >5.0 SLpM y absorben >5.5 SApM en boxeo puro de media distancia. Neal fue noqueado en R1 en sus dos últimas salidas, favoreciendo la durabilidad histórica de Curtis.",
+        "styleAdvantageReasonEn": "Both exceed 5.0 SLpM and absorb >5.5 SApM. Neal suffered consecutive R1 KOs, leaning slightly toward Curtis pocket durability.",
+        "keyFactorsEs": [
+          "Geoff Neal (16-8) cayó en el primer round ante Medić (Feb 2026) y Prates (Ago 2025).",
+          "Chris Curtis (32-13) promedia 13:00 y busca presión al cuerpo desde el primer minuto.",
+          "Cero lucha esperada (0.54 vs 0.00 TD): pelea 100% de pie."
+        ],
+        "keyFactorsEn": [
+          "Geoff Neal suffered R1 KOs vs Medić (Feb 2026) & Prates (Aug 2025).",
+          "Chris Curtis (32-13) thrives in 13-minute pocket boxing grinders.",
+          "Virtually zero wrestling expected (0.54 vs 0.00 TD)."
+        ],
+        "fighterA": {
+          "fighterId": "geoff-neal",
+          "americanOdds": -125,
+          "koOdds": 195,
+          "subOdds": 1600,
+          "decOdds": 290,
+          "slpm": 5.02,
+          "strAccPct": 51,
+          "sapm": 5.5,
+          "strDefPct": 57,
+          "tdAvg": 0.54,
+          "tdDefPct": 88,
+          "avgFightTime": "09:17",
+          "campPrepEs": "Campamento en Fortis MMA (Dallas) peleando en casa tras dos KOs tempranos.",
+          "campPrepEn": "Home camp at Fortis MMA (Dallas) tightening R1 chin defense.",
+          "layoffEs": "11 meses • Peleó el 21 Feb 2026",
+          "layoffEn": "11 months • Last fought Feb 21, 2026",
+          "lastFightEs": "Noqueado en R1 (1:19) por Uroš Medić tras caer ante Carlos Prates.",
+          "lastFightEn": "Stopped in R1 (1:19) by Uroš Medić after falling to Carlos Prates.",
+          "lastFive": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        "fighterB": {
+          "fighterId": "chris-curtis",
+          "americanOdds": 105,
+          "koOdds": 310,
+          "subOdds": 1800,
+          "decOdds": 210,
+          "slpm": 5.52,
+          "strAccPct": 51,
+          "sapm": 5.75,
+          "strDefPct": 54,
+          "tdAvg": 0,
+          "tdDefPct": 65,
+          "avgFightTime": "13:00",
+          "campPrepEs": "Campamento en Xtreme Couture (Las Vegas) enfocándose en defensa al cuerpo.",
+          "campPrepEn": "Xtreme Couture camp dialing up pocket body-ripping boxing.",
+          "layoffEs": "10 meses • Peleó el 14 Mar 2026",
+          "layoffEn": "10 months • Fought Mar 14, 2026",
+          "lastFightEs": "Perdió decisión unánime ante Orolbai tras vencer por dividida a Max Griffin.",
+          "lastFightEn": "Dropped UD to Myktybek Orolbai after edging Max Griffin.",
+          "lastFive": [
+            "W",
+            "L",
+            "L",
+            "W",
+            "L"
+          ]
+        },
+        "tacticalAngleEs": "Pelea muy cerrada (-125 / +105 proyectado). Si Curtis evita el recto izquierdo en R1, suele ganar ritmo en R2-R3.",
+        "tacticalAngleEn": "Projected coin flip (-125 / +105); Curtis durability & Round 2-3 output play well as small dog."
       },
       {
         "id": "ryan-spann-vs-louie-sutherland",
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -626,7 +626,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -658,7 +658,7 @@
         ],
         "fighterA": {
           "fighterId": "joshua-van",
-          "americanOdds": -148,
+          "americanOdds": -142,
           "koOdds": 270,
           "subOdds": 900,
           "decOdds": 165,
@@ -685,7 +685,7 @@
         },
         "fighterB": {
           "fighterId": "manel-kape",
-          "americanOdds": 124,
+          "americanOdds": 120,
           "koOdds": 230,
           "subOdds": 1100,
           "decOdds": 340,
@@ -1063,7 +1063,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1245,7 +1245,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",
@@ -1427,7 +1427,7 @@
     "shortTabEn": "Feb 20 • Orlando 337",
     "dateIso": "2027-02-20",
     "venue": "Kia Center, Orlando, USA",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-26",
     "bouts": [
       {
         "id": "sean-strickland-vs-nassourdine-imavov",
@@ -1459,7 +1459,7 @@
         ],
         "fighterA": {
           "fighterId": "sean-strickland",
-          "americanOdds": -125,
+          "americanOdds": -118,
           "koOdds": 357,
           "subOdds": 1271,
           "decOdds": 266,
@@ -1486,7 +1486,7 @@
         },
         "fighterB": {
           "fighterId": "nassourdine-imavov",
-          "americanOdds": 105,
+          "americanOdds": -102,
           "koOdds": 410,
           "subOdds": 793,
           "decOdds": 495,

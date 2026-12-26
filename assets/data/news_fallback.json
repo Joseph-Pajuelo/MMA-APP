@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-25T17:49:17.675Z",
+  "savedAt": "2026-12-26T16:52:56.969Z",
   "articles": [
     {
       "id": 50867706,
@@ -243,17 +243,6 @@
           "description": "news – sports betting",
           "sportId": 0,
           "topicId": 179
-        },
-        {
-          "id": 701818,
-          "type": "contributor",
-          "guid": "f8c6cade-d20b-3941-9e88-d78b2a6b7920",
-          "description": "David Purdum",
-          "slug": "david-purdum",
-          "contributor": {
-            "id": 2373,
-            "description": "David Purdum"
-          }
         }
       ],
       "byline": "David Purdum",
@@ -3079,7 +3068,7 @@
       },
       "premium": false,
       "headlineEs": "Sergei Pavlovich de Alex Pereira KO en UFC 335, de vuelta en la búsqueda del título de peso pesado",
-      "descriptionEs": "Alex Pereira volvió a estar en la imagen del título de peso pesado con un devastador nocaut en el segundo asalto sobre Sergei Pavlovich en UFC 335.",
+      "descriptionEs": "Alex Pereira volvió a la escena del título de peso pesado con un devastador nocaut en el segundo asalto sobre Sergei Pavlovich en UFC 335.",
       "headlinePt": "Alex Pereira nocauteia Sergei Pavlovich no UFC 335 e volta à luta pelo título dos pesos pesados",
       "descriptionPt": "Alex Pereira se colocou de volta na disputa pelo título dos pesos pesados ​​com um nocaute devastador no segundo round sobre Sergei Pavlovich no UFC 335."
     },
