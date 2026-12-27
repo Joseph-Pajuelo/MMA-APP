@@ -7,7 +7,7 @@
     "shortTabEn": "Jan 16 • Dallas",
     "dateIso": "2027-01-16",
     "venue": "American Airlines Center, Dallas, EE. UU.",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "bouts": [
       {
         "id": "yair-vs-garcia",
@@ -529,7 +529,7 @@
     "shortTabEn": "Jan 23 • Vegas APEX",
     "dateIso": "2027-01-23",
     "venue": "Meta APEX, Las Vegas, EE. UU.",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "bouts": [
       {
         "id": "brady-vs-bonfim",
@@ -615,6 +615,91 @@
         },
         "tacticalAngleEs": "Línea real -130 / +110. Con Bonfim #5 del mundo y probado a 5 asaltos en junio, su +110 underdog tiene enorme valor estadístico.",
         "tacticalAngleEn": "Official -130 / +110 line: #5 Bonfim +110 underdog stands out after his 5-round win over Belal Muhammad."
+      },
+      {
+        "id": "curtis-blaydes-vs-tyrell-fortune",
+        "slotEs": "CO-MAIN EVENT • 3 ROUNDS",
+        "slotEn": "CO-MAIN EVENT • 3 ROUNDS",
+        "division": "Heavyweight",
+        "weightLb": "265 lb",
+        "rounds": 3,
+        "isMainEvent": false,
+        "isTitleOrSpecialEs": "Choque en Heavyweight",
+        "isTitleOrSpecialEn": "Heavyweight Clash",
+        "overUnderRounds": 2.5,
+        "overOdds": -115,
+        "underOdds": -110,
+        "styleMatchupTitleEs": "Wrestler vs. Striker",
+        "styleMatchupTitleEn": "Wrestler vs. Striker",
+        "styleAdvantageFighterId": "curtis-blaydes",
+        "styleAdvantageReasonEs": "Curtis Blaydes llega con ventaja estadística en ritmo (3.99 SLpM) y defensa de derribo (35%) frente a Tyrell Fortune.",
+        "styleAdvantageReasonEn": "Curtis Blaydes brings stronger statistical output (3.99 SLpM) and 35% takedown defense into this matchup against Tyrell Fortune.",
+        "keyFactorsEs": [
+          "Volumen de golpeo: Curtis Blaydes (3.99 SLpM) vs Tyrell Fortune (1.91 SLpM).",
+          "Lucha y defensa: 35% vs 100% de defensa de derribos.",
+          "Envergadura: 203 cm frente a 192 cm en 3 asaltos."
+        ],
+        "keyFactorsEn": [
+          "Striking volume: Curtis Blaydes (3.99 SLpM) vs Tyrell Fortune (1.91 SLpM).",
+          "Grappling defense: 35% vs 100% takedown defense.",
+          "Reach battle: 203 cm vs 192 cm scheduled for 3 rounds."
+        ],
+        "fighterA": {
+          "fighterId": "curtis-blaydes",
+          "americanOdds": -156,
+          "koOdds": 173,
+          "subOdds": 2115,
+          "decOdds": 406,
+          "slpm": 3.99,
+          "strAccPct": 51,
+          "sapm": 2.7,
+          "strDefPct": 55,
+          "tdAvg": 5.04,
+          "tdDefPct": 35,
+          "avgFightTime": "09:29",
+          "campPrepEs": "Campamento en Dutch Style MMA/ UFC Gym Lombard IL enfocado en Wrestler.",
+          "campPrepEn": "Training camp at Dutch Style MMA/ UFC Gym Lombard IL sharpening Wrestler.",
+          "layoffEs": "Activo en la cartelera actual • Récord 20-6",
+          "layoffEn": "Active roster contender • Record 20-6",
+          "lastFightEs": "Récord profesional 20-6 (13 KO, 0 SUB, 7 DEC).",
+          "lastFightEn": "Pro record 20-6 (13 KO, 0 SUB, 7 DEC).",
+          "lastFive": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "fighterB": {
+          "fighterId": "tyrell-fortune",
+          "americanOdds": 132,
+          "koOdds": 289,
+          "subOdds": 2400,
+          "decOdds": 613,
+          "slpm": 1.91,
+          "strAccPct": 49,
+          "sapm": 4.31,
+          "strDefPct": 51,
+          "tdAvg": 1.72,
+          "tdDefPct": 100,
+          "avgFightTime": "13:06",
+          "campPrepEs": "Campamento en Arizona Combat Sports enfocado en Striker.",
+          "campPrepEn": "Training camp at Arizona Combat Sports sharpening Striker.",
+          "layoffEs": "Activo en la cartelera actual • Récord 18-4",
+          "layoffEn": "Active roster contender • Record 18-4",
+          "lastFightEs": "Récord profesional 18-4 (11 KO, 1 SUB, 6 DEC).",
+          "lastFightEn": "Pro record 18-4 (11 KO, 1 SUB, 6 DEC).",
+          "lastFive": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "tacticalAngleEs": "Cuota en vivo: Curtis Blaydes (-156) vs Tyrell Fortune (+132). Con línea O/U en 2.5 rounds, el ritmo de golpeo y los intentos de derribo marcarán el valor en vivo.",
+        "tacticalAngleEn": "Live line: Curtis Blaydes (-156) vs Tyrell Fortune (+132). With the total set at 2.5 rounds, pace and takedown defense will dictate the edge."
       }
     ]
   },
@@ -626,7 +711,7 @@
     "shortTabEn": "Jan 30 • Toronto 336",
     "dateIso": "2027-01-30",
     "venue": "Scotiabank Arena, Toronto, Canadá",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "bouts": [
       {
         "id": "van-vs-kape",
@@ -658,7 +743,7 @@
         ],
         "fighterA": {
           "fighterId": "joshua-van",
-          "americanOdds": -142,
+          "americanOdds": -135,
           "koOdds": 270,
           "subOdds": 900,
           "decOdds": 165,
@@ -685,7 +770,7 @@
         },
         "fighterB": {
           "fighterId": "manel-kape",
-          "americanOdds": 120,
+          "americanOdds": 114,
           "koOdds": 230,
           "subOdds": 1100,
           "decOdds": 340,
@@ -1063,7 +1148,7 @@
     "shortTabEn": "Feb 6 • Sydney",
     "dateIso": "2027-02-06",
     "venue": "Afterpay Arena, Sydney, Australia",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "bouts": [
       {
         "id": "benoit-saint-denis-vs-quillan-salkilld",
@@ -1245,7 +1330,7 @@
     "shortTabEn": "Feb 13 • Cleveland",
     "dateIso": "2027-02-13",
     "venue": "Rocket Arena, Cleveland, USA",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "bouts": [
       {
         "id": "joe-pyfer-vs-bo-nickal",
@@ -1427,7 +1512,7 @@
     "shortTabEn": "Feb 20 • Orlando 337",
     "dateIso": "2027-02-20",
     "venue": "Kia Center, Orlando, USA",
-    "updatedAt": "2026-12-26",
+    "updatedAt": "2026-12-27",
     "bouts": [
       {
         "id": "sean-strickland-vs-nassourdine-imavov",
@@ -1459,7 +1544,7 @@
         ],
         "fighterA": {
           "fighterId": "sean-strickland",
-          "americanOdds": -118,
+          "americanOdds": -122,
           "koOdds": 357,
           "subOdds": 1271,
           "decOdds": 266,
@@ -1486,7 +1571,7 @@
         },
         "fighterB": {
           "fighterId": "nassourdine-imavov",
-          "americanOdds": -102,
+          "americanOdds": 102,
           "koOdds": 410,
           "subOdds": 793,
           "decOdds": 495,

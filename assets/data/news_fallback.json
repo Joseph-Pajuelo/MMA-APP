@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-26T16:52:56.969Z",
+  "savedAt": "2026-12-27T17:24:50.290Z",
   "articles": [
     {
       "id": 50867706,
@@ -243,6 +243,17 @@
           "description": "news – sports betting",
           "sportId": 0,
           "topicId": 179
+        },
+        {
+          "id": 701818,
+          "type": "contributor",
+          "guid": "f8c6cade-d20b-3941-9e88-d78b2a6b7920",
+          "description": "David Purdum",
+          "slug": "david-purdum",
+          "contributor": {
+            "id": 2373,
+            "description": "David Purdum"
+          }
         }
       ],
       "byline": "David Purdum",
