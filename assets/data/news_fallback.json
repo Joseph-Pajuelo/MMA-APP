@@ -1,6 +1,602 @@
 {
-  "savedAt": "2026-12-29T18:53:54.263Z",
+  "savedAt": "2026-12-30T18:30:09.896Z",
   "articles": [
+    {
+      "id": 50920787,
+      "nowId": "1-50920787",
+      "contentKey": "50920787-1-6-1",
+      "dataSourceIdentifier": "6d38051541e20",
+      "type": "Story",
+      "headline": "Ronda Rousey announces she's expecting her third child, a son",
+      "description": "Rousey and her husband, Travis Browne, already have two daughters together.",
+      "lastModified": "2026-12-30T18:03:25Z",
+      "published": "2026-12-30T18:03:25Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "1fb5608f9e5e2",
+          "id": 50920765,
+          "type": "header",
+          "name": "Ronda Rousey [1296x729]",
+          "caption": "Rousey and her husband Travis Browne already have two daughters together.",
+          "credit": "Paul Archuleta/FilmMagic",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1230/r1765655_1296x729_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 98112,
+          "type": "athlete",
+          "uid": "s:3301~a:2563796",
+          "guid": "7beafe4f-6c05-b668-a5b2-12875e5e9902",
+          "description": "Ronda Rousey",
+          "sportId": 3301,
+          "athleteId": 2563796,
+          "athlete": {
+            "id": 2563796,
+            "description": "Ronda Rousey",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2563796/ronda-rousey"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2563796/ronda-rousey"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 153965,
+          "type": "league",
+          "uid": "s:21098~l:1652",
+          "guid": "b4bf8588-2a54-3ba5-7cbb-c6406e765f30",
+          "description": "WWE",
+          "sportId": 1652,
+          "leagueId": 1652,
+          "league": {
+            "id": 1652,
+            "description": "WWE",
+            "abbreviation": "WWE"
+          }
+        },
+        {
+          "id": 96589,
+          "type": "athlete",
+          "uid": "s:3301~a:2504648",
+          "guid": "3b902503-ce0a-a469-c1f9-706417d71adb",
+          "description": "Travis Browne",
+          "sportId": 3301,
+          "athleteId": 2504648,
+          "athlete": {
+            "id": 2504648,
+            "description": "Travis Browne",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2504648/travis-browne"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2504648/travis-browne"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 701887,
+          "type": "contributor",
+          "guid": "3139123a-2bc7-3127-b40d-448cdb859378",
+          "description": "ESPN Staff Profile",
+          "slug": "espn-staff-profile",
+          "contributor": {
+            "id": 2462,
+            "description": "ESPN Staff Profile"
+          }
+        }
+      ],
+      "byline": "ESPN Staff",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50920787"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50920787"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50920787"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50920787/ronda-rousey-travis-browne-pregnancy-son"
+        }
+      },
+      "premium": false,
+      "headlineEs": "Ronda Rousey anuncia que espera su tercer hijo, un varón",
+      "descriptionEs": "Rousey y su esposo, Travis Browne, ya tienen dos hijas juntas.",
+      "headlinePt": "Ronda Rousey anuncia que está esperando seu terceiro filho, um menino",
+      "descriptionPt": "Rousey e seu marido, Travis Browne, já têm duas filhas juntos."
+    },
+    {
+      "id": 50902564,
+      "nowId": "1-50902564",
+      "contentKey": "50902564-1-6-1",
+      "dataSourceIdentifier": "c16fb33f2c885",
+      "type": "Story",
+      "headline": "Which fighters will hold the 11 UFC championships at the end of 2027?",
+      "description": "Jeff Wagenheim makes his annual predictions on the UFC stars who will end 2027 wearing gold.",
+      "lastModified": "2026-12-30T13:14:12Z",
+      "published": "2026-12-30T13:14:12Z",
+      "images": [
+        {
+          "dataSourceIdentifier": "3f14b7fc77375",
+          "id": 50902435,
+          "type": "header",
+          "name": "Alexander Volkanovski [1296x729]",
+          "caption": "Alexander Volkanovski beat Movsar Evloev by second-round TKO at UFC 333 to retain the UFC featherweight championship.",
+          "credit": "Jeff Bottari/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1228/r1765016_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "fe0b424f44064",
+          "id": 50902518,
+          "type": "header",
+          "name": "Joshua Van [1296x729]",
+          "caption": "Joshua Van will put the UFC men's flyweight championship on the line against Manel Kape on the first UFC numbered event of 2027, UFC 336.",
+          "credit": "Luke Hales/Getty Images",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1228/r1765020_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "2dc02a492f856",
+          "id": 50902492,
+          "type": "header",
+          "name": "Arman Tsarukyan [1296x729]",
+          "caption": "Arman Tsarukyan could be next in line to challenge for the UFC lightweight championship in 2027.",
+          "credit": "Chris Unger/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1228/r1765019_1296x729_16-9.jpg"
+        },
+        {
+          "dataSourceIdentifier": "3373802a1f387",
+          "id": 50902547,
+          "type": "header",
+          "name": "Zhang Weili [1296x729]",
+          "caption": "Zhang Weili could compete for a UFC title at 125 or 115 pounds in 2027.",
+          "credit": "Jeff Bottari/Zuffa LLC",
+          "height": 729,
+          "width": 1296,
+          "url": "https://a.espncdn.com/photo/2026/1228/r1765022_1296x729_16-9.jpg"
+        }
+      ],
+      "categories": [
+        {
+          "id": 32201,
+          "type": "league",
+          "uid": "s:3301",
+          "guid": "d90f1251-c770-4548-a685-808319e21728",
+          "description": "MMA",
+          "sportId": 3301,
+          "leagueId": 3301,
+          "league": {
+            "id": 3301,
+            "description": "MMA",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 30932,
+          "type": "league",
+          "uid": "s:3301~l:3321",
+          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
+          "description": "UFC",
+          "sportId": 3321,
+          "leagueId": 3321,
+          "league": {
+            "id": 3321,
+            "description": "UFC",
+            "abbreviation": "UFC",
+            "links": {
+              "mobile": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              },
+              "web": {
+                "leagues": {
+                  "href": "https://www.espn.com/mma/"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 135934,
+          "type": "athlete",
+          "uid": "s:3301~a:3332412",
+          "guid": "0307627d-bc0e-007f-26b4-11aa3895374d",
+          "description": "Islam Makhachev",
+          "sportId": 3301,
+          "athleteId": 3332412,
+          "athlete": {
+            "id": 3332412,
+            "description": "Islam Makhachev",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3332412/islam-makhachev"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 155330,
+          "type": "athlete",
+          "uid": "s:3301~a:3949584",
+          "guid": "94b3fe95-8304-7f5e-7183-57daf49a5c0e",
+          "description": "Alexander Volkanovski",
+          "sportId": 3301,
+          "athleteId": 3949584,
+          "athlete": {
+            "id": 3949584,
+            "description": "Alexander Volkanovski",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3949584/alexander-volkanovski"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/3949584/alexander-volkanovski"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 181016,
+          "type": "athlete",
+          "uid": "s:3301~a:4293517",
+          "guid": "f67bc380-5325-fd23-7d99-0482c042bfce",
+          "description": "Petr Yan",
+          "sportId": 3301,
+          "athleteId": 4293517,
+          "athlete": {
+            "id": 4293517,
+            "description": "Petr Yan",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4293517/petr-yan"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4293517/petr-yan"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 584707,
+          "type": "athlete",
+          "uid": "s:3301~a:5120301",
+          "guid": "a04722cf-f3ca-33b5-ba39-7ea64211de1e",
+          "description": "Joshua Van",
+          "sportId": 3301,
+          "athleteId": 5120301,
+          "athlete": {
+            "id": 5120301,
+            "description": "Joshua Van",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/5120301/joshua-van"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/5120301/joshua-van"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 158156,
+          "type": "athlete",
+          "uid": "s:3301~a:4010976",
+          "guid": "29cb2c31-92b0-e697-4443-f5e6a48171d1",
+          "description": "Tom Aspinall",
+          "sportId": 3301,
+          "athleteId": 4010976,
+          "athlete": {
+            "id": 4010976,
+            "description": "Tom Aspinall",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4010976/tom-aspinall"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4010976/tom-aspinall"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 180259,
+          "type": "athlete",
+          "uid": "s:3301~a:4273399",
+          "guid": "02e3d734-5f5a-7784-cdc9-2fc5ee7fe093",
+          "description": "Magomed Ankalaev",
+          "sportId": 3301,
+          "athleteId": 4273399,
+          "athlete": {
+            "id": 4273399,
+            "description": "Magomed Ankalaev",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4273399/magomed-ankalaev"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4273399/magomed-ankalaev"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 438236,
+          "type": "athlete",
+          "uid": "s:3301~a:4684751",
+          "guid": "f2279330-6f8d-3d4c-895b-a11754c99a33",
+          "description": "Khamzat Chimaev",
+          "sportId": 3301,
+          "athleteId": 4684751,
+          "athlete": {
+            "id": 4684751,
+            "description": "Khamzat Chimaev",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4684751/khamzat-chimaev"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4684751/khamzat-chimaev"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 378604,
+          "type": "athlete",
+          "uid": "s:3301~a:4419372",
+          "guid": "82ae5838-e9af-fcd5-2d96-2bf2c9a44c4d",
+          "description": "Arman Tsarukyan",
+          "sportId": 3301,
+          "athleteId": 4419372,
+          "athlete": {
+            "id": 4419372,
+            "description": "Arman Tsarukyan",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4419372/arman-tsarukyan"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4419372/arman-tsarukyan"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 100852,
+          "type": "athlete",
+          "uid": "s:3301~a:2554705",
+          "guid": "bb07b0c7-13d2-f930-7cf6-89bec33801d6",
+          "description": "Valentina Shevchenko",
+          "sportId": 3301,
+          "athleteId": 2554705,
+          "athlete": {
+            "id": 2554705,
+            "description": "Valentina Shevchenko",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2554705/valentina-shevchenko"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/2554705/valentina-shevchenko"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 187153,
+          "type": "athlete",
+          "uid": "s:3301~a:4350762",
+          "guid": "77ae5224-14a4-578f-55d6-b0a9f230a6f1",
+          "description": "Zhang Weili",
+          "sportId": 3301,
+          "athleteId": 4350762,
+          "athlete": {
+            "id": 4350762,
+            "description": "Zhang Weili",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4350762/zhang-weili"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4350762/zhang-weili"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 153956,
+          "type": "athlete",
+          "uid": "s:3301~a:4020435",
+          "guid": "bae284cc-4c87-4593-1904-3a518c3be32b",
+          "description": "Tatiana Suarez",
+          "sportId": 3301,
+          "athleteId": 4020435,
+          "athlete": {
+            "id": 4020435,
+            "description": "Tatiana Suarez",
+            "links": {
+              "mobile": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4020435/tatiana-suarez"
+                }
+              },
+              "web": {
+                "athletes": {
+                  "href": "https://www.espn.com/mma/fighter/_/id/4020435/tatiana-suarez"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": 696374,
+          "type": "contributor",
+          "guid": "05fea946-05df-3d32-bb13-78576d434371",
+          "description": "Jeff Wagenheim",
+          "slug": "jeff-wagenheim",
+          "contributor": {
+            "id": 3331,
+            "description": "Jeff Wagenheim"
+          }
+        }
+      ],
+      "byline": "Jeff Wagenheim",
+      "links": {
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/sports/news/50902564"
+          }
+        },
+        "app": {
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showStory?uid=50902564"
+          }
+        },
+        "mobile": {
+          "href": "http://m.espn.go.com/extra/mma/story?storyId=50902564"
+        },
+        "web": {
+          "href": "https://www.espn.com/mma/story/_/id/50902564/predicting-11-ufc-champions-end-2027"
+        }
+      },
+      "premium": false,
+      "headlineEs": "¿Qué peleadores ostentarán los 11 campeonatos de UFC a finales de 2027?",
+      "descriptionEs": "Jeff Wagenheim hace sus predicciones anuales sobre las estrellas de UFC que terminarán el 2027 vistiendo oro.",
+      "headlinePt": "Quais lutadores vão conquistar os 11 campeonatos do UFC no final de 2027?",
+      "descriptionPt": "Jeff Wagenheim faz suas previsões anuais sobre as estrelas do UFC que terminarão 2027 com ouro."
+    },
     {
       "id": 50867706,
       "nowId": "1-50867706",
@@ -149,7 +745,7 @@
         }
       },
       "premium": false,
-      "headlineEs": "La estrella retirada de UFC Dustin Poirier dice que tiene un \"daño irreversible\" en su cerebro",
+      "headlineEs": "La estrella retirada de UFC, Dustin Poirier, dice que tiene un \"daño irreversible\" en su cerebro",
       "descriptionEs": "La estrella retirada de UFC, Dustin Poirier, dice que tiene un \"daño irreversible\" en su cerebro como resultado de su carrera como luchador de MMA.",
       "headlinePt": "A estrela aposentada do UFC, Dustin Poirier, diz que tem 'danos irreversíveis' em seu cérebro",
       "descriptionPt": "O astro aposentado do UFC, Dustin Poirier, diz que sofreu “danos irreversíveis” no cérebro como resultado de sua carreira de lutador de MMA."
@@ -2183,8 +2779,8 @@
       "type": "HeadlineNews",
       "headline": "Ciryl Gane to become first active UFC champion to compete in RAF",
       "description": "Ciryl Gane will become the first active UFC champion to compete in an RAF match when he debuts against Cain Velasquez in February.",
-      "lastModified": "2026-12-17T11:13:18Z",
-      "published": "2026-12-17T11:13:18Z",
+      "lastModified": "2026-12-30T13:16:59Z",
+      "published": "2026-12-30T13:16:59Z",
       "images": [
         {
           "dataSourceIdentifier": "f3f9c7167a1f0",
@@ -3079,399 +3675,9 @@
       },
       "premium": false,
       "headlineEs": "Sergei Pavlovich de Alex Pereira KO en UFC 335, de vuelta en la búsqueda del título de peso pesado",
-      "descriptionEs": "Alex Pereira volvió a estar en la imagen del título de peso pesado con un devastador nocaut en el segundo asalto sobre Sergei Pavlovich en UFC 335.",
+      "descriptionEs": "Alex Pereira volvió a la escena del título de peso pesado con un devastador nocaut en el segundo asalto sobre Sergei Pavlovich en UFC 335.",
       "headlinePt": "Alex Pereira nocauteia Sergei Pavlovich no UFC 335 e volta à luta pelo título dos pesos pesados",
       "descriptionPt": "Alex Pereira se colocou de volta na disputa pelo título dos pesos pesados ​​com um nocaute devastador no segundo round sobre Sergei Pavlovich no UFC 335."
-    },
-    {
-      "id": 50767036,
-      "nowId": "1-50767036",
-      "contentKey": "50767036-1-5-1",
-      "dataSourceIdentifier": "f1a4279d9a3ee",
-      "type": "HeadlineNews",
-      "headline": "Sean Strickland to defend middleweight title vs. Nassourdine Imavov at UFC 337",
-      "description": "Sean Strickland, who publicly threatened to vacate his middleweight belt in October, will defend his title against Nassourdine Imavov at UFC 337.",
-      "lastModified": "2026-12-13T19:23:05Z",
-      "published": "2026-12-13T19:23:05Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "8d09a91055c5e",
-          "id": 48743516,
-          "type": "header",
-          "name": "Sean Strickland [600x400]",
-          "caption": "Sean Strickland reigns in the middleweight division for a second time after beating Khamzat Chimaev at UFC 328.",
-          "credit": "Chris Unger/Zuffa LLC",
-          "height": 400,
-          "width": 600,
-          "url": "https://a.espncdn.com/photo/2026/0511/r1656848_600x400_3-2.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 124365,
-          "type": "athlete",
-          "uid": "s:3301~a:3093653",
-          "guid": "979d91c2-6fbf-ac10-e9f9-5d2ab043c70e",
-          "description": "Sean Strickland",
-          "sportId": 3301,
-          "athleteId": 3093653,
-          "athlete": {
-            "id": 3093653,
-            "description": "Sean Strickland",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3093653/sean-strickland"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/3093653/sean-strickland"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 444131,
-          "type": "athlete",
-          "uid": "s:3301~a:4690539",
-          "guid": "7a7891ed-93f8-3d8c-9c3f-90e63317e5f0",
-          "description": "Nassourdine Imavov",
-          "sportId": 3301,
-          "athleteId": 4690539,
-          "athlete": {
-            "id": 4690539,
-            "description": "Nassourdine Imavov",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4690539/nassourdine-imavov"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4690539/nassourdine-imavov"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 409224,
-          "type": "topic",
-          "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-          "description": "news",
-          "sportId": 0,
-          "topicId": 781
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50767036"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50767036"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50767036"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50767036/sean-strickland-defend-title-vs-nassourdine-imavov-ufc-337"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Sean Strickland defenderá el título de peso mediano contra Nassourdine Imavov en UFC 337",
-      "descriptionEs": "Sean Strickland, quien públicamente amenazó con dejar vacante su cinturón de peso mediano en octubre, defenderá su título contra Nassourdine Imavov en UFC 337.",
-      "headlinePt": "Sean Strickland defenderá o título dos médios contra Nassourdine Imavov no UFC 337",
-      "descriptionPt": "Sean Strickland, que ameaçou publicamente desocupar o cinturão dos médios em outubro, defenderá o título contra Nassourdine Imavov no UFC 337."
-    },
-    {
-      "id": 50743666,
-      "nowId": "1-50743666",
-      "contentKey": "50743666-1-6-1",
-      "dataSourceIdentifier": "5cdbc7c6cf7ad",
-      "type": "Story",
-      "headline": "UFC 335 preview, picks for Oliveira vs. Lopes and Pereira vs. Pavlovich",
-      "description": "Alex Pereira discusses his next fight at UFC 335 and the possibility of returning to light heavyweight.",
-      "lastModified": "2026-12-11T12:45:07Z",
-      "published": "2026-12-11T12:45:07Z",
-      "images": [
-        {
-          "dataSourceIdentifier": "b77a42f95a0b2",
-          "id": 50743596,
-          "type": "header",
-          "name": "Alex Pereira [1296x729]",
-          "caption": "Alex Pereira squares off with fellow heavyweight contender Serghei Pavlovich in the UFC 335 co-main event on Saturday.",
-          "credit": "Cooper Neill/Zuffa LLC",
-          "height": 729,
-          "width": 1296,
-          "url": "https://a.espncdn.com/photo/2026/1210/r1758261_1296x729_16-9.jpg"
-        }
-      ],
-      "categories": [
-        {
-          "id": 32201,
-          "type": "league",
-          "uid": "s:3301",
-          "guid": "d90f1251-c770-4548-a685-808319e21728",
-          "description": "MMA",
-          "sportId": 3301,
-          "leagueId": 3301,
-          "league": {
-            "id": 3301,
-            "description": "MMA",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 30932,
-          "type": "league",
-          "uid": "s:3301~l:3321",
-          "guid": "394dad60-8a1a-31a8-912c-a207555bc939",
-          "description": "UFC",
-          "sportId": 3321,
-          "leagueId": 3321,
-          "league": {
-            "id": 3321,
-            "description": "UFC",
-            "abbreviation": "UFC",
-            "links": {
-              "mobile": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              },
-              "web": {
-                "leagues": {
-                  "href": "https://www.espn.com/mma/"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 167392,
-          "type": "athlete",
-          "uid": "s:3301~a:4217395",
-          "guid": "130d21e4-35fd-d15c-7a91-6566d8d28f55",
-          "description": "Sergei Pavlovich",
-          "sportId": 3301,
-          "athleteId": 4217395,
-          "athlete": {
-            "id": 4217395,
-            "description": "Sergei Pavlovich",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4217395/sergei-pavlovich"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4217395/sergei-pavlovich"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 457927,
-          "type": "athlete",
-          "uid": "s:3301~a:4705658",
-          "guid": "69596ae1-6dea-3b39-8fcb-a6333019ca68",
-          "description": "Alex Pereira",
-          "sportId": 3301,
-          "athleteId": 4705658,
-          "athlete": {
-            "id": 4705658,
-            "description": "Alex Pereira",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4705658/alex-pereira"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 499113,
-          "type": "athlete",
-          "uid": "s:3301~a:4881999",
-          "guid": "640bd3e0-67af-3f11-8fbf-7859fd260f91",
-          "description": "Diego Lopes",
-          "sportId": 3301,
-          "athleteId": 4881999,
-          "athlete": {
-            "id": 4881999,
-            "description": "Diego Lopes",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/4881999/diego-lopes"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 92150,
-          "type": "athlete",
-          "uid": "s:3301~a:2504169",
-          "guid": "8989cfe6-e393-a834-a54b-9de5d5a26e44",
-          "description": "Charles Oliveira",
-          "sportId": 3301,
-          "athleteId": 2504169,
-          "athlete": {
-            "id": 2504169,
-            "description": "Charles Oliveira",
-            "links": {
-              "mobile": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
-                }
-              },
-              "web": {
-                "athletes": {
-                  "href": "https://www.espn.com/mma/fighter/_/id/2504169/charles-oliveira"
-                }
-              }
-            }
-          }
-        },
-        {
-          "id": 409222,
-          "type": "topic",
-          "guid": "b66e959d-b64e-9bd6-7d5c-1bcb0d53c0cb",
-          "description": "daily",
-          "sportId": 0,
-          "topicId": 779
-        },
-        {
-          "id": 701464,
-          "type": "contributor",
-          "guid": "55be22f9-09e7-3864-8bce-01b352e48141",
-          "description": "Brett Okamoto",
-          "slug": "brett-okamoto",
-          "contributor": {
-            "id": 1936,
-            "description": "Brett Okamoto"
-          }
-        }
-      ],
-      "byline": "Brett Okamoto",
-      "links": {
-        "api": {
-          "self": {
-            "href": "https://content.core.api.espn.com/v1/sports/news/50743666"
-          }
-        },
-        "app": {
-          "sportscenter": {
-            "href": "sportscenter://x-callback-url/showStory?uid=50743666"
-          }
-        },
-        "mobile": {
-          "href": "http://m.espn.go.com/extra/mma/story?storyId=50743666"
-        },
-        "web": {
-          "href": "https://www.espn.com/mma/story/_/id/50743666/ufc-335-preview-picks-oliveira-lopes-pereira"
-        }
-      },
-      "premium": false,
-      "headlineEs": "Avance de UFC 335, selecciones para Oliveira vs. Lopes y Pereira vs. Pavlovich",
-      "descriptionEs": "Alex Pereira habla sobre su próxima pelea en UFC 335 y la posibilidad de regresar al peso semipesado.",
-      "headlinePt": "Prévia do UFC 335, escolhas de Oliveira x Lopes e Pereira x Pavlovich",
-      "descriptionPt": "Alex Pereira fala sobre sua próxima luta no UFC 335 e a possibilidade de retornar aos meio-pesados."
     }
   ]
 }
